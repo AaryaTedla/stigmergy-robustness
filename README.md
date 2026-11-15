@@ -14,7 +14,40 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
-Aarya's clean simulator milestone is implemented: a tested PettingZoo parallel grid environment, local observations, pickup/delivery, bounded food/home fields with evaporation, and a scripted visual demo. Shashannk's clean shared-PPO pipeline and local debugging controller now run with reproducible short development diagnostics; useful learning and pheromone reliance remain unverified. Rohan's attack/provenance foundation adds one bounded persistent false-food injector and paired fixture controls. Tusti's local history and timeout baseline are now integrated with matched PPO/attack development comparisons and plots; see [Tusti's walkthrough](docs/TUSTI_FIRST_REVIEW.md) for usage and the negative timeout result. Candidate J passed Phase 2A's clean pheromone-benefit gate, while all three Phase 2B bounded persistent-attack calibrations (20-unit immediate, 200-unit immediate and 200-unit delayed) found no consistent delivery degradation. Their 108 trajectories are now packaged as a development-only calibration corpus with local records separated from audit metadata, but detector fitting, a final split dataset and robustness work remain blocked pending a new attack-calibration decision. See [the Phase 2A guide](docs/PHASE2A_CALIBRATION.md), [decision 0013](docs/decisions/0013-phase2b-attack-calibration-contract.md), [decision 0014](docs/decisions/0014-phase2b-persistent-attack-duration.md), [decision 0015](docs/decisions/0015-phase2b-delayed-persistent-attack.md) and [decision 0016](docs/decisions/0016-phase2b-development-calibration-corpus.md). Decoy/intermittent attacks, detector fitting, final split trajectory datasets, and research comparisons remain unimplemented. The three final Word documents in [`docs/reference`](docs/reference/) are the authoritative project records. [`docs/CONTEXT.md`](docs/CONTEXT.md) tracks verified progress.
+The tested grid simulator, parameter-shared PPO, bounded false-food injector,
+local timeout baseline and Phase 2A/2B development logging pipeline are implemented.
+Candidate J's three-seed clean benefit was independently reproduced on 6 November
+2026 using six fresh training jobs. New, explicitly larger sustained injection
+caused **10.53 mean honest deliveries of loss** over 36 matched groups, but only
+18 groups lost food, so it **does not pass the declared consistency gate**.
+The three original attack settings still have non-degrading mean losses; a new
+local decoy route also failed to produce mean injection damage. All outcomes
+are retained in the [attack follow-up report](output/review2/attack-followup/RESULTS.md)
+and [diagnostic guide](docs/ATTACK_SIGNAL_DIAGNOSTICS.md). The 108 historical
+calibration trajectories remain a development corpus, not a prepared detector
+dataset. Exposure labels, final grouped partitions/windows, detector/learned
+defense, intermittent attacks, required full baseline comparisons and held-out
+robustness remain pending. Final Word records in [`docs/reference`](docs/reference/)
+remain authoritative; [`docs/CONTEXT.md`](docs/CONTEXT.md) distinguishes fresh
+checks from historical results.
+
+### Integrated diagnostic status — 15 November 2026
+
+The combined implementation passed **174 tests** on the pinned Python 3.12.14
+stack in a fresh temporary environment. This is a fresh integration check, not a
+rerun of the research matrices. The separately recorded 12 November delayed-200
+replication used 60 matched groups / 180 episodes and found +0.17 mean honest
+loss with 14/60 harmful groups. Do not pool it with the 6 November sustained
+profiles or interpret visible exposure as reliable damage.
+
+Two audit-only methods coexist: the simulator source-component attribution
+from `0018-phase2b-mechanism-diagnostics-protocol.md`, and fixed-action shadow /
+policy-response diagnostics from `0018-phase2b-persistent-signal-diagnostics.md`.
+Those historical records independently used number 0018; cite their full
+filenames and dates. Their measurements are distinct and neither supplies a
+validated detector target or runtime input. Existing raw evidence, decision
+filenames and source hashes are preserved. Labels, final splits/windows,
+learned detection/mitigation and held-out evaluation remain pending.
 
 ## Updated eight-agent review demo
 

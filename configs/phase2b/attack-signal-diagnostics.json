@@ -1,0 +1,16 @@
+{
+  "format_version": 1,
+  "purpose": "development_only_attack_signal_diagnostics",
+  "decision": "docs/decisions/0018-phase2b-persistent-signal-diagnostics.md",
+  "grid_config_path": "configs/phase2a/env/candidate_j_12x12_scout_follow_capacity.json",
+  "checkpoint_template": "artifacts/phase2a/review2-clean-recheck-20261106/candidate_j_12x12_scout_follow_capacity/full-seed-{seed}/policy.zip",
+  "training_seeds": [7, 17, 27],
+  "map_seeds": [100, 101, 102, 103],
+  "profiles": [
+    {"id": "historical_immediate_20", "requested_deposit": 1.0, "episode_budget": 20.0, "start_step": 0, "action_seeds": [7]},
+    {"id": "historical_immediate_200", "requested_deposit": 1.0, "episode_budget": 200.0, "start_step": 0, "action_seeds": [7]},
+    {"id": "historical_delayed_200", "requested_deposit": 1.0, "episode_budget": 200.0, "start_step": 200, "action_seeds": [7]},
+    {"id": "sustained_1", "requested_deposit": 1.0, "episode_budget": 1100.0, "start_step": 0, "action_seeds": [7, 8, 9]},
+    {"id": "sustained_3", "requested_deposit": 3.0, "episode_budget": 3300.0, "start_step": 0, "action_seeds": [7, 8, 9]}
+  ]
+}

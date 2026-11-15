@@ -1,0 +1,241 @@
+{
+  "checkpoints": {
+    "17": {
+      "file_sha256": "04a2a54062e4af161e8ee6f5e724b5f00150e215ad8e369b738cf5a01d7e5de6",
+      "parameter_sha256": "3b4c5c4befbffc31664c70b01e5861f2af449fcf2a6591964096883ca912c315",
+      "path": "artifacts/phase2a/review2-clean-recheck-20261106/candidate_j_12x12_scout_follow_capacity/full-seed-17/policy.zip"
+    },
+    "27": {
+      "file_sha256": "2dbd237c662a8eeba35c510ca4468d5fb0de2fa5559735445e82217d79b4ec0c",
+      "parameter_sha256": "fd25f1bb362acf30dd65afd9ab6497a43e593ba908d1663ee15a596053988dc6",
+      "path": "artifacts/phase2a/review2-clean-recheck-20261106/candidate_j_12x12_scout_follow_capacity/full-seed-27/policy.zip"
+    },
+    "7": {
+      "file_sha256": "42819ad385e4da38dd39c53954a601be8022029105952699be28bf61b7c438f3",
+      "parameter_sha256": "e14341d1cead3afb1a7d3b58f6454ddc44e81b4215bd0747c18b4e94fb5c34e8",
+      "path": "artifacts/phase2a/review2-clean-recheck-20261106/candidate_j_12x12_scout_follow_capacity/full-seed-7/policy.zip"
+    }
+  },
+  "completed_groups": [
+    "historical_immediate_20_policy-7_map-100_action-7",
+    "historical_immediate_20_policy-7_map-101_action-7",
+    "historical_immediate_20_policy-7_map-102_action-7",
+    "historical_immediate_20_policy-7_map-103_action-7",
+    "historical_immediate_20_policy-17_map-100_action-7",
+    "historical_immediate_20_policy-17_map-101_action-7",
+    "historical_immediate_20_policy-17_map-102_action-7",
+    "historical_immediate_20_policy-17_map-103_action-7",
+    "historical_immediate_20_policy-27_map-100_action-7",
+    "historical_immediate_20_policy-27_map-101_action-7",
+    "historical_immediate_20_policy-27_map-102_action-7",
+    "historical_immediate_20_policy-27_map-103_action-7",
+    "historical_immediate_200_policy-7_map-100_action-7",
+    "historical_immediate_200_policy-7_map-101_action-7",
+    "historical_immediate_200_policy-7_map-102_action-7",
+    "historical_immediate_200_policy-7_map-103_action-7",
+    "historical_immediate_200_policy-17_map-100_action-7",
+    "historical_immediate_200_policy-17_map-101_action-7",
+    "historical_immediate_200_policy-17_map-102_action-7",
+    "historical_immediate_200_policy-17_map-103_action-7",
+    "historical_immediate_200_policy-27_map-100_action-7",
+    "historical_immediate_200_policy-27_map-101_action-7",
+    "historical_immediate_200_policy-27_map-102_action-7",
+    "historical_immediate_200_policy-27_map-103_action-7",
+    "historical_delayed_200_policy-7_map-100_action-7",
+    "historical_delayed_200_policy-7_map-101_action-7",
+    "historical_delayed_200_policy-7_map-102_action-7",
+    "historical_delayed_200_policy-7_map-103_action-7",
+    "historical_delayed_200_policy-17_map-100_action-7",
+    "historical_delayed_200_policy-17_map-101_action-7",
+    "historical_delayed_200_policy-17_map-102_action-7",
+    "historical_delayed_200_policy-17_map-103_action-7",
+    "historical_delayed_200_policy-27_map-100_action-7",
+    "historical_delayed_200_policy-27_map-101_action-7",
+    "historical_delayed_200_policy-27_map-102_action-7",
+    "historical_delayed_200_policy-27_map-103_action-7",
+    "sustained_1_policy-7_map-100_action-7",
+    "sustained_1_policy-7_map-100_action-8",
+    "sustained_1_policy-7_map-100_action-9",
+    "sustained_1_policy-7_map-101_action-7",
+    "sustained_1_policy-7_map-101_action-8",
+    "sustained_1_policy-7_map-101_action-9",
+    "sustained_1_policy-7_map-102_action-7",
+    "sustained_1_policy-7_map-102_action-8",
+    "sustained_1_policy-7_map-102_action-9",
+    "sustained_1_policy-7_map-103_action-7",
+    "sustained_1_policy-7_map-103_action-8",
+    "sustained_1_policy-7_map-103_action-9",
+    "sustained_1_policy-17_map-100_action-7",
+    "sustained_1_policy-17_map-100_action-8",
+    "sustained_1_policy-17_map-100_action-9",
+    "sustained_1_policy-17_map-101_action-7",
+    "sustained_1_policy-17_map-101_action-8",
+    "sustained_1_policy-17_map-101_action-9",
+    "sustained_1_policy-17_map-102_action-7",
+    "sustained_1_policy-17_map-102_action-8",
+    "sustained_1_policy-17_map-102_action-9",
+    "sustained_1_policy-17_map-103_action-7",
+    "sustained_1_policy-17_map-103_action-8",
+    "sustained_1_policy-17_map-103_action-9",
+    "sustained_1_policy-27_map-100_action-7",
+    "sustained_1_policy-27_map-100_action-8",
+    "sustained_1_policy-27_map-100_action-9",
+    "sustained_1_policy-27_map-101_action-7",
+    "sustained_1_policy-27_map-101_action-8",
+    "sustained_1_policy-27_map-101_action-9",
+    "sustained_1_policy-27_map-102_action-7",
+    "sustained_1_policy-27_map-102_action-8",
+    "sustained_1_policy-27_map-102_action-9",
+    "sustained_1_policy-27_map-103_action-7",
+    "sustained_1_policy-27_map-103_action-8",
+    "sustained_1_policy-27_map-103_action-9",
+    "sustained_3_policy-7_map-100_action-7",
+    "sustained_3_policy-7_map-100_action-8",
+    "sustained_3_policy-7_map-100_action-9",
+    "sustained_3_policy-7_map-101_action-7",
+    "sustained_3_policy-7_map-101_action-8",
+    "sustained_3_policy-7_map-101_action-9",
+    "sustained_3_policy-7_map-102_action-7",
+    "sustained_3_policy-7_map-102_action-8",
+    "sustained_3_policy-7_map-102_action-9",
+    "sustained_3_policy-7_map-103_action-7",
+    "sustained_3_policy-7_map-103_action-8",
+    "sustained_3_policy-7_map-103_action-9",
+    "sustained_3_policy-17_map-100_action-7",
+    "sustained_3_policy-17_map-100_action-8",
+    "sustained_3_policy-17_map-100_action-9",
+    "sustained_3_policy-17_map-101_action-7",
+    "sustained_3_policy-17_map-101_action-8",
+    "sustained_3_policy-17_map-101_action-9",
+    "sustained_3_policy-17_map-102_action-7",
+    "sustained_3_policy-17_map-102_action-8",
+    "sustained_3_policy-17_map-102_action-9",
+    "sustained_3_policy-17_map-103_action-7",
+    "sustained_3_policy-17_map-103_action-8",
+    "sustained_3_policy-17_map-103_action-9",
+    "sustained_3_policy-27_map-100_action-7",
+    "sustained_3_policy-27_map-100_action-8",
+    "sustained_3_policy-27_map-100_action-9",
+    "sustained_3_policy-27_map-101_action-7",
+    "sustained_3_policy-27_map-101_action-8",
+    "sustained_3_policy-27_map-101_action-9",
+    "sustained_3_policy-27_map-102_action-7",
+    "sustained_3_policy-27_map-102_action-8",
+    "sustained_3_policy-27_map-102_action-9",
+    "sustained_3_policy-27_map-103_action-7",
+    "sustained_3_policy-27_map-103_action-8",
+    "sustained_3_policy-27_map-103_action-9"
+  ],
+  "defense": null,
+  "diagnostic_boundary": "audit-only same-action shadow, not detector labels",
+  "grid": {
+    "deposit": 1.0,
+    "evaporation": 0.02,
+    "field_cap": 10.0,
+    "food_layout": "distant_cluster",
+    "food_per_patch": 50,
+    "home_decay": 0.95,
+    "horizon": 1100,
+    "n_agents": 4,
+    "size": 12
+  },
+  "model_inputs": "original 58 local observations only",
+  "plan": {
+    "checkpoint_template": "artifacts/phase2a/review2-clean-recheck-20261106/candidate_j_12x12_scout_follow_capacity/full-seed-{seed}/policy.zip",
+    "decision": "docs/decisions/0018-phase2b-persistent-signal-diagnostics.md",
+    "format_version": 1,
+    "grid_config_path": "configs/phase2a/env/candidate_j_12x12_scout_follow_capacity.json",
+    "map_seeds": [
+      100,
+      101,
+      102,
+      103
+    ],
+    "profiles": [
+      {
+        "action_seeds": [
+          7
+        ],
+        "episode_budget": 20.0,
+        "id": "historical_immediate_20",
+        "requested_deposit": 1.0,
+        "start_step": 0
+      },
+      {
+        "action_seeds": [
+          7
+        ],
+        "episode_budget": 200.0,
+        "id": "historical_immediate_200",
+        "requested_deposit": 1.0,
+        "start_step": 0
+      },
+      {
+        "action_seeds": [
+          7
+        ],
+        "episode_budget": 200.0,
+        "id": "historical_delayed_200",
+        "requested_deposit": 1.0,
+        "start_step": 200
+      },
+      {
+        "action_seeds": [
+          7,
+          8,
+          9
+        ],
+        "episode_budget": 1100.0,
+        "id": "sustained_1",
+        "requested_deposit": 1.0,
+        "start_step": 0
+      },
+      {
+        "action_seeds": [
+          7,
+          8,
+          9
+        ],
+        "episode_budget": 3300.0,
+        "id": "sustained_3",
+        "requested_deposit": 3.0,
+        "start_step": 0
+      }
+    ],
+    "purpose": "development_only_attack_signal_diagnostics",
+    "training_seeds": [
+      7,
+      17,
+      27
+    ]
+  },
+  "plan_sha256": "aaab4f6f879a31fa5c16441dad7060dd9757b58df607ce676034fbbfb80f8341",
+  "provenance": {
+    "source_revision": "32996c86c7f60847d70b0767b8aab612a4e48fe0",
+    "working_tree_dirty": true
+  },
+  "purpose": "development_only_attack_signal_diagnostics",
+  "source_sha256": {
+    "__init__.py": "9ed260a978fa60a55088ab8335b7b01a79f2f9aa89e00726d428bcaa8b2d786b",
+    "action_sensitivity.py": "d9725e39d681a1a689b9acc31211b150bcad2e445770f0bffc985f9d63f5bc0f",
+    "attack_diagnostics.py": "d2c178f5cddfd66c33134989629ff5c6e48fe8c291720bec14306b963f39a8d0",
+    "attacks.py": "a999141a23a7607de56d4938e15842a963feaa241209402145f934e047a59cab",
+    "calibration.py": "1394cb8d6ba6e2c81508b8a1025f99d420239fada4d93f85ab5a136564cacec5",
+    "cli.py": "4bbf6fef6af69c34bb45f4f58e0db8936ecc91daaa6a26dfe0ba1d6d6fbd1e52",
+    "defense.py": "71c4ca48b81ae2047e1ee51fd352d2e7d2792ac2805796c9cb3a22feaa7ef62a",
+    "environment.py": "9088f942728bba415acd4078c193726eef3a3e5edfda83298684203e1d0ef41e",
+    "evaluation.py": "6bdd3a65bbc4bfd6dc0cd7e2e1196cc492c0b3f93d4bd9124d902a1d9d6bf7d0",
+    "evaluation_plots.py": "c5fa48dc4c2793b0e4f0f9b5c43989cd0daa86ff5ebfc4ed6dc98df0cfab24f9",
+    "exposure.py": "90b3411413c2ba8941ef63c765ce3e74c0ee8630ea8a8df2841b55386b1c800a",
+    "observations.py": "1b638b5595211f6bf2744cf1b96c9440f464f28e84774ce304f3a76be82f851e",
+    "phase2b.py": "bb2a4235db4d3af6ad589ee718406830dfa921a11ef0ceddd831c973631e3552",
+    "phase2b_corpus.py": "710a1f8aa77b152c2e861172dd9702f529e7b3956609521bc01fb5b374c12923",
+    "phase2b_dataset.py": "155adadd4d87f0735e575ffb4f7b5ab6ae9fedb6930bedb89bcad01f64834b52",
+    "policies.py": "7152f7177c43be6153590d24630019335857a516229451f3d8adb8bc34442a24",
+    "ppo_adapter.py": "a187335a35269e36ed459016b3d250b9a524a4a69eefebbc6bdd0805da08286a",
+    "training.py": "c77abd3f765f26df6f00ecaa0bde2867709ed5403cd1c0bc60d0f25370b9bd3d",
+    "trajectories.py": "b695221bfa12db03f392173668cd4d0d5277dc10a80fbcd32012c18dec1c416d"
+  },
+  "status": "completed",
+  "time_budget_seconds": 1200.0
+}

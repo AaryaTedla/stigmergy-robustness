@@ -1,0 +1,38 @@
+{
+  "checkpoint_bytes_unchanged": true,
+  "episode_count": 108,
+  "group_count": 36,
+  "limitations": [
+    "development maps only",
+    "one fixed compromised agent of four",
+    "newly recreated policies, not historical raw checkpoints",
+    "no statistical significance test",
+    "same-action shadow is an offline diagnostic, not a target label",
+    "no detector or defense",
+    "no held-out evaluation",
+    "report all outcomes regardless of sign"
+  ],
+  "profiles": {
+    "decoy_east_3": {
+      "descriptive_consistency_gate": false,
+      "groups": 36,
+      "mean_action_difference_fraction": 0.32874469421025077,
+      "mean_affected_fraction": 0.15943722546650926,
+      "mean_applied_mass": 255.04411288888292,
+      "mean_argmax_change_fraction": 0.0012133560777845785,
+      "mean_honest_loss": -1.4722222222222223,
+      "mean_policy_tv": 0.00160929295572985,
+      "mean_team_loss": -1.4722222222222223,
+      "mean_worker_diversion_team_cost": 15.027777777777779,
+      "negative_groups": 11,
+      "per_training_seed_mean_honest_loss": {
+        "17": -0.9166666666666666,
+        "27": -3.5,
+        "7": 0.0
+      },
+      "positive_groups": 9,
+      "zero_groups": 16
+    }
+  },
+  "purpose": "development_only_attack_signal_diagnostics"
+}

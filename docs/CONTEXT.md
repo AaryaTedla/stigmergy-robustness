@@ -76,6 +76,24 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Combined diagnostic integration — 2026-11-15
+
+The local signal/decoy diagnostic follow-up and the merged source-component
+mechanism instrumentation now coexist. Fresh pinned Python 3.12.14 execution
+passed all **174 tests in 57.87 seconds**, including tiny learned PPO/checkpoint,
+shadow/action-RNG, corpus-boundary and repeatability checks. Source/config
+parsing and archived 324/108 persistent episode/group and 108/36 decoy counts
+also passed. No full research matrix was rerun. The previously recorded
+6 November and 12 November outcomes below remain separate experiments.
+
+The two historical 0018 records have different full filenames and dates.
+Preserve those paths for provenance and cite filenames explicitly. The source
+component and the fixed-action shadow are distinct audit diagnostics, not
+validated exposure targets, detector inputs or learned defenses. Final labels,
+grouped partitions/windows, detector fitting, mitigation and held-out testing
+are still pending. The original checkout was preserved during integration.
+
+
 - Phase 2B replicated mechanism diagnostic, 2026-11-12: a fresh delayed-200
   persistent run used the recovered frozen Candidate J checkpoints, 3 policy
   seeds, 4 development maps and 5 predeclared stochastic action seeds (60
@@ -99,6 +117,62 @@ These are agreed implementation requirements, not proof that code already exists
   J calibration was rerun; this changes neither field physics nor PPO inputs,
   attack capability, policy, split, detector, defense, or the recorded
   negative-result interpretation.
+
+### Attack diagnostic follow-up — 2026-11-06
+
+- Decisions 0018/0019 preregistered fresh clean reproduction, five persistent
+  profiles and one separately controlled local east-edge decoy variant. No
+  simulator/reward/honest-policy settings changed. All evaluation used one
+  selected agent out of four (25%), frozen shared PPO and development maps.
+- Six fresh Candidate J jobs reproduced the prior clean stochastic means
+  exactly (full/no/random: 100/68.75/3; 80/63.5/1.75; 100/80.5/2.25).
+  The new full checkpoints are available in
+  `artifacts/phase2a/review2-clean-recheck-20261106`; original raw artifacts
+  remain absent. Full deterministic means also remain 100/0/60.
+- Completed 144 matched groups / 432 episodes. Original settings reproduced
+  honest losses −2.17, −0.42 and −2.25. Sustained 1/step, cap 1,100 produced
+  +2.47; sustained 3/step, cap 3,300 produced +10.53 (team +17.44).
+  The latter's seed means are +8.92/+22.42/+0.25, but 18/36 positive groups
+  are not a majority, so every preregistered consistency gate still fails.
+- Decoy movement is a new attacker capability: selected-only local east/stay
+  routing in both disabled and attacked twins, with clean productive PPO as
+  worker-cost reference. Injection loss −1.47; worker-diversion team cost
+  +15.03. Do not combine the costs and call this a successful pheromone attack.
+- Added audit-only same-action shadow visibility and equal-current-input policy
+  sensitivity diagnostics. They never enter live PPO inputs or become exposure
+  labels. Productive controls preserve exact clean/disabled local equality;
+  decoy twins preserve selected executed routing over common active steps.
+- Baseline 162 tests; final **172 passed** on pinned Python 3.12.14. Genuine PPO
+  regressions verify action/RNG preservation, checkpoint immutability, clipping,
+  residual decay, repeatable exports and timeout preservation. All checkpoint
+  file hashes were rechecked after both completed matrices. Combined training
+  and evaluation finished before the 30-minute deadline. Graphs were rendered
+  and inspected. See [complete report](../output/review2/attack-followup/RESULTS.md)
+  and [commands/schema](ATTACK_SIGNAL_DIAGNOSTICS.md).
+- Raw step files/checkpoints remain ignored local artifacts; compact manifests,
+  complete episode-level CSVs and source hashes are copied alongside the report.
+  No detector, learned defense, final partitions or held-out claim follows.
+  Existing slides/script and unrelated changes were preserved; no commit/push.
+
+
+- Review 2 team rehearsal handoff, 2026-11-05: inspected the current live
+  21-slide deck read-only. Added `output/scripts/review2_team_script_and_learning_notes.md`
+  and its separate 32-page PDF under `output/pdf/`, with simple spoken text,
+  detailed concepts/visual walkthroughs and panel answers. Tusti covers 1-6,
+  Rohan 7-10; Shashannk and Aarya alternate thereafter, with Aarya covering
+  most implementation/results. Verified 21 complete slide sections, 2,192
+  spoken words, 23 bookmarks, linked contents and result/count arithmetic.
+  Rendered and inspected all final PDF pages and checked text bounds. Current
+  results remain recorded research evidence; no new experiments or deck edits.
+
+- Review 2 architecture follow-through, 2026-11-05: source-checked the clean
+  training/adapter/input modes, frozen matched rollout/controller/injector and
+  corpus/CSV pipeline to produce a minimal transparent PNG plus editable SVG
+  in `output/review2/assets/`. The diagram keeps 58-value PPO inputs separate
+  from 12 logged history features, marks timeout as optional in separate
+  comparisons (not current Phase 2B triplets), and separates future audit label
+  targets from local features. Source map and visual/render checks accompany
+  the asset; no code, settings or experiment results changed.
 
 - Review 2 live presentation follow-through, 2026-11-05: browser access was
   restored and the same 22-slide Canva design was updated with implemented

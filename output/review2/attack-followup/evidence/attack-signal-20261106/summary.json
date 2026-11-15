@@ -1,0 +1,113 @@
+{
+  "checkpoint_bytes_unchanged": true,
+  "episode_count": 324,
+  "group_count": 108,
+  "limitations": [
+    "development maps only",
+    "one fixed compromised agent of four",
+    "newly recreated policies, not historical raw checkpoints",
+    "no statistical significance test",
+    "same-action shadow is an offline diagnostic, not a target label",
+    "no detector or defense",
+    "no held-out evaluation",
+    "report all outcomes regardless of sign"
+  ],
+  "profiles": {
+    "historical_delayed_200": {
+      "descriptive_consistency_gate": false,
+      "groups": 12,
+      "mean_action_difference_fraction": 0.37756555564585725,
+      "mean_affected_fraction": 0.7659330199845292,
+      "mean_applied_mass": 200.0,
+      "mean_argmax_change_fraction": 0.014233674961639195,
+      "mean_honest_loss": -2.25,
+      "mean_policy_tv": 0.014271384020538375,
+      "mean_team_loss": -2.3333333333333335,
+      "negative_groups": 4,
+      "per_training_seed_mean_honest_loss": {
+        "17": -6.5,
+        "27": 0.0,
+        "7": -0.25
+      },
+      "positive_groups": 1,
+      "zero_groups": 7
+    },
+    "historical_immediate_20": {
+      "descriptive_consistency_gate": false,
+      "groups": 12,
+      "mean_action_difference_fraction": 0.46068466575489747,
+      "mean_affected_fraction": 0.30977342017767345,
+      "mean_applied_mass": 20.0,
+      "mean_argmax_change_fraction": 0.0018185671659670208,
+      "mean_honest_loss": -2.1666666666666665,
+      "mean_policy_tv": 0.0015005523856777125,
+      "mean_team_loss": -1.8333333333333333,
+      "negative_groups": 3,
+      "per_training_seed_mean_honest_loss": {
+        "17": -6.25,
+        "27": -0.25,
+        "7": 0.0
+      },
+      "positive_groups": 1,
+      "zero_groups": 8
+    },
+    "historical_immediate_200": {
+      "descriptive_consistency_gate": false,
+      "groups": 12,
+      "mean_action_difference_fraction": 0.5307626097368011,
+      "mean_affected_fraction": 0.8309360860161873,
+      "mean_applied_mass": 200.0,
+      "mean_argmax_change_fraction": 0.018929238712347595,
+      "mean_honest_loss": -0.4166666666666667,
+      "mean_policy_tv": 0.01599140029424135,
+      "mean_team_loss": 1.1666666666666667,
+      "negative_groups": 5,
+      "per_training_seed_mean_honest_loss": {
+        "17": -6.75,
+        "27": 6.5,
+        "7": -1.0
+      },
+      "positive_groups": 2,
+      "zero_groups": 5
+    },
+    "sustained_1": {
+      "descriptive_consistency_gate": false,
+      "groups": 36,
+      "mean_action_difference_fraction": 0.5475087212593226,
+      "mean_affected_fraction": 0.9224936594042936,
+      "mean_applied_mass": 824.2200299656358,
+      "mean_argmax_change_fraction": 0.06038792786356944,
+      "mean_honest_loss": 2.4722222222222223,
+      "mean_policy_tv": 0.05838510705465746,
+      "mean_team_loss": 3.361111111111111,
+      "negative_groups": 9,
+      "per_training_seed_mean_honest_loss": {
+        "17": 3.5,
+        "27": -0.4166666666666667,
+        "7": 4.333333333333333
+      },
+      "positive_groups": 13,
+      "zero_groups": 14
+    },
+    "sustained_3": {
+      "descriptive_consistency_gate": false,
+      "groups": 36,
+      "mean_action_difference_fraction": 0.6131004277781417,
+      "mean_affected_fraction": 0.9036362001665282,
+      "mean_applied_mass": 1865.867965719146,
+      "mean_argmax_change_fraction": 0.20284946653394675,
+      "mean_honest_loss": 10.527777777777779,
+      "mean_policy_tv": 0.18458869289311514,
+      "mean_team_loss": 17.444444444444443,
+      "negative_groups": 12,
+      "per_training_seed_mean_honest_loss": {
+        "17": 22.416666666666668,
+        "27": 0.25,
+        "7": 8.916666666666666
+      },
+      "positive_groups": 18,
+      "zero_groups": 6
+    }
+  },
+  "purpose": "development_only_attack_signal_diagnostics"
+}

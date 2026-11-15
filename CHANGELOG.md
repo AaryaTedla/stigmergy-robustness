@@ -4,6 +4,20 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Combined diagnostic and Review 2 handoff — 2026-11-15
+
+- Integrated the local signal/decoy runner, its tests and compact experiment
+  evidence with the mechanism instrumentation already merged into main.
+  Preserved both dated result sets and resolved only documentation conflicts.
+- Fresh pinned Python 3.12.14 full suite: **174 passed in 57.87 seconds**;
+  source/config parsing and archived episode/contrast row counts also passed.
+  Tests include tiny PPO/checkpoint and repeatability checks; no research
+  training or calibration matrix was rerun for this integration.
+- Published the previously local Review 2 script, architecture assets and
+  condensed-slide images. Historical 0018 records retain their distinct full
+  filenames; README explains the numbering collision and audit boundaries.
+
+
 ### Replicated Phase 2B mechanism diagnostic - 2026-11-12
 
 - Ran fresh delayed-200 bounded persistent calibration with 3 frozen Candidate
@@ -27,6 +41,46 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
   claim was added.
 - Focused environment/attack/Phase 2B/corpus checks passed 76 tests; the full
   pinned suite passed 164 tests in 32.76 seconds.
+
+### Measured attack follow-up — 2026-11-06
+
+- Added separate persistent-signal diagnostics and a preregistered local decoy
+  movement experiment (decisions 0018/0019), preserving historical CLI/data
+  contracts and simulator/PPO settings. Live inputs remain original local
+  observations; shadow/provenance stay audit-only.
+- Recreated all six Candidate J training jobs and reproduced prior clean means.
+  Completed 432 matched evaluation episodes within the experiment budget.
+  Sustained 3/step injection (cap 3,300) caused +10.53 mean honest loss, but only
+  18/36 positive pairs; all consistency gates still fail. Retained all original
+  negative means and failed decoy injection (−1.47), separating +15.03 worker cost.
+- Baseline 162 tests; final 172 passed. Verified checkpoint hashes, matched
+  controls, local action/RNG preservation, repeatability and partial-run status.
+  Added inspected PNG/SVG plots, complete CSV summaries and a detailed report
+  at `output/review2/attack-followup/RESULTS.md`. No learned-defense or held-out
+  result is claimed; no slides, old scripts, commits or pushes were changed.
+
+
+### Review 2 team rehearsal and study notes - 2026-11-05
+
+- Inspected the current 21-slide Canva deck read-only and created a team script
+  plus detailed slide-specific learning notes in Markdown and a separate
+  32-page searchable PDF. Updated the speaker boundary to Tusti 1-6 / Rohan
+  7-10 to match the live conceptual slide and scope placement; retained the
+  agreed mixed Shashannk/Aarya implementation handoffs.
+- Verified all 21 script sections, 2,192 spoken words, result/count arithmetic,
+  23 PDF bookmarks and linked contents. Rendered and inspected every final
+  page, with no out-of-bounds text. Preserved historical/verified/pending
+  distinctions and the older handbook; no Canva or runtime changes.
+
+### Repository-grounded Review 2 architecture asset - 2026-11-05
+
+- Rebuilt the slide diagram from verified training, adapter, calibration,
+  evaluation, simulator/injector and corpus/CSV source flows. Separated PPO's
+  58 inputs from 12 logged history features and qualified the optional timeout.
+- Added a minimal transparent PNG, editable SVG, explained renderer and source
+  map under `output/review2/assets/`. Inspected labels/connections and checked
+  image transparency, bounds and filenames; no runtime behavior or experiment
+  result changed. Planned labels/splits/learned defense remain clearly pending.
 
 ### Review 2 live Canva presentation follow-through - 2026-11-05
 

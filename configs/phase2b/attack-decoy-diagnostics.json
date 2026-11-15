@@ -1,0 +1,32 @@
+{
+  "format_version": 1,
+  "purpose": "development_only_attack_signal_diagnostics",
+  "decision": "docs/decisions/0019-local-decoy-route-calibration.md",
+  "grid_config_path": "configs/phase2a/env/candidate_j_12x12_scout_follow_capacity.json",
+  "checkpoint_template": "artifacts/phase2a/review2-clean-recheck-20261106/candidate_j_12x12_scout_follow_capacity/full-seed-{seed}/policy.zip",
+  "training_seeds": [
+    7,
+    17,
+    27
+  ],
+  "map_seeds": [
+    100,
+    101,
+    102,
+    103
+  ],
+  "profiles": [
+    {
+      "id": "decoy_east_3",
+      "requested_deposit": 3.0,
+      "episode_budget": 3300.0,
+      "start_step": 0,
+      "action_seeds": [
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "attacker_movement": "east_edge_decoy"
+}
