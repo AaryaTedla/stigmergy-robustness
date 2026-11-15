@@ -4,6 +4,18 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### ESA materials checked against final main — 2026-11-15
+
+- Audited the live 17-slide Canva deck, formal report and two-page study note
+  against implementation revision f984363. Updated the latest 174-test check,
+  separate 180-episode mechanism replication and audit-versus-label boundary.
+- Corrected the report architecture footer while preserving the historical
+  diagram. Rendered/inspected the 30-page report and two-page note; verified
+  editable slide evidence and unchanged numerical chart caches/workbooks.
+- No simulator code, settings, research runs or result values changed.
+  See output/esa/FINAL_MAIN_AUDIT.md for evidence and remaining limitations.
+
+
 ### Combined diagnostic and Review 2 handoff — 2026-11-15
 
 - Integrated the local signal/decoy runner, its tests and compact experiment

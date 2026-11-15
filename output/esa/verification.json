@@ -1,33 +1,47 @@
 {
-  "BJD21.pdf": {
-    "pages": 17,
-    "searchable_text": true,
-    "sha256": "806bd381d7cf598be1781961cc1155d8e0ae7e02d9f541f788e71248a162edd7"
+  "source_revision": "f98436340f3fe96b495ef863fca54f8242195529",
+  "audit_date": "2026-11-15",
+  "research_matrices_rerun": false,
+  "files": {
+    "BJD21.pdf": {
+      "pages": 17,
+      "searchable_text": true,
+      "sha256": "53145260439b9e903fdb3ba63e42c1bfd539a453925c72dbf9d56fc807c78f2e"
+    },
+    "BJD21_Phase1_Report.pdf": {
+      "pages": 30,
+      "searchable_text": true,
+      "sha256": "352140422744e0853880f73947807cb1e32c29a7235ffd9b2df97fe87dfd567d"
+    },
+    "BJD21_Two_Page_Study_Note.pdf": {
+      "pages": 2,
+      "searchable_text": true,
+      "sha256": "c6f5de532e94e5be1cb8f215dbd74b8bf9e3b61f1b8fa6121df38fb698539553"
+    },
+    "BJD21_Phase1_Report.docx": {
+      "a4": true,
+      "margins_cm": 2,
+      "sha256": "a6bd1bdc49c51ee2d17ec6b6528fd9e655a83324d54420be222a34dc4ab34d44",
+      "changed_parts": [
+        "word/document.xml",
+        "word/media/image2.png"
+      ]
+    },
+    "BJD21_Two_Page_Study_Note.docx": {
+      "a4": true,
+      "margins_cm": 2,
+      "only_document_text_part_changed": true,
+      "sha256": "486359574a3dba958b97c845945a657c948d5e74ec7d8776c756467fd04ef00b"
+    },
+    "BJD21.pptx": {
+      "slides": 17,
+      "native_charts": 2,
+      "original_chart_workbooks_preserved": true,
+      "speaker_note_pages": 17,
+      "sha256": "8b945e2e5a565b242bdabb7be433639c2eafb1ab64dc4abd908b6ebd2a6ecf06"
+    }
   },
-  "BJD21_Phase1_Report.pdf": {
-    "pages": 30,
-    "searchable_text": true,
-    "sha256": "cef494984e1104eef15e2bf1b703781e8ed0a61d4b25c6d3f4d0dc8330723007"
-  },
-  "BJD21_Two_Page_Study_Note.pdf": {
-    "pages": 2,
-    "searchable_text": true,
-    "sha256": "f19fb78375eb7ecc3a3e3589919f2d6b930ddfaeed38ec4e0a1e97fd0a7a3fa0"
-  },
-  "BJD21_Phase1_Report.docx": {
-    "a4": true,
-    "margins_cm": 2,
-    "sha256": "e4fe5278a20928b6323710a7116f7f56ad308c7654114b15e2d44493b27b586e"
-  },
-  "BJD21_Two_Page_Study_Note.docx": {
-    "a4": true,
-    "margins_cm": 2,
-    "sha256": "ce910d0c37657477abf36db28363182eda77da491ea748d564033095e696f3ba"
-  },
-  "BJD21.pptx": {
-    "slides": 17,
-    "native_charts": 2,
-    "speaker_note_pages": 17,
-    "sha256": "5385c3a2c77154cb8ecf3122973d638ac7c0d69ca19944ce458a1ea66b4efac9"
-  }
+  "canva_saved_state_verified": true,
+  "pptx_package_findings": 0,
+  "pptx_layout_findings": 0
 }

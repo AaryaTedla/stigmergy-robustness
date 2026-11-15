@@ -76,6 +76,18 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Final-main ESA material audit — 2026-11-15
+
+Checked the current Canva deck and ESA report/study note against remote main
+f984363. Refreshed the latest 174-test integration count, the separate 12 November
+180-episode delayed-200 result (+0.17, 14/60 harmful), and the audit-only source
+component/shadow distinction. The historical corpus count and all prior results
+remain separate. Corrected an outdated future-work footer in an ESA copy of the
+architecture image. Document outputs remain 17 slides, 30 report pages and two
+study-note pages after rendering and fit checks. No new research runs or runtime
+changes. The full audit is output/esa/FINAL_MAIN_AUDIT.md.
+
+
 ### Combined diagnostic integration — 2026-11-15
 
 The local signal/decoy diagnostic follow-up and the merged source-component
