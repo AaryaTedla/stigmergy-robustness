@@ -49,6 +49,42 @@ validated detector target or runtime input. Existing raw evidence, decision
 filenames and source hashes are preserved. Labels, final splits/windows,
 learned detection/mitigation and held-out evaluation remain pending.
 
+## Watch the video or open the demo website
+
+- **[Watch or download the 2½-minute demo video](output/demo/capstone_demo.mp4)** — silent, captioned, 1080p.
+- **[Demo instructions and troubleshooting](output/demo/DEMO_GUIDE.md)** — colours, controls, setup and presentation walkthrough.
+
+### Open the interactive website
+
+From the repository root, run:
+
+```bash
+bash output/demo/launch_demo.sh
+```
+
+Keep that terminal open, then open **http://127.0.0.1:8765** in your browser.
+The website runs locally on your computer. Start with **Saved replay (offline)**
+and press **Play**. Use **Clean run** or **Matched comparison**, and adjust the
+speed, pause or restart. **Load live PPO** runs the saved trained checkpoint
+when the pinned training environment and checkpoint are available.
+
+If the port is occupied:
+
+```bash
+bash output/demo/launch_demo.sh --port 8766
+```
+
+Then open **http://127.0.0.1:8766**. Stop the website with Ctrl+C in the terminal.
+For another Python environment, set `DEMO_PYTHON=/path/to/python3.12` before
+the launch command. See the guide for dependencies and checkpoint locations.
+
+The video and replay files are included in `output/demo/`. Live execution uses
+an existing checkpoint in the main project's artifacts folder. The selected
+illustrative case loses 13 honest deliveries. The video also reports the full
+recorded study's 10.53 mean loss and 18/36 harmful cases. Preparation verified
+3,300 archived transitions and matching live PPO frames with unchanged
+checkpoint hashes.
+
 ## Updated eight-agent review demo
 
 Decision [0005](docs/decisions/0005-nest-anchored-home-review.md) corrects home

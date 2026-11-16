@@ -1,5 +1,21 @@
 # Project Context
 
+## Short demo verified on 16 November 2026
+
+Created `output/demo/capstone_demo.mp4` (150 seconds, 1080p, silent captions),
+a shared-renderer localhost PPO viewer and an offline replay fallback. The
+fixed median-positive selection chose sustained-three policy 17/map 102/action
+7: 37 disabled versus 24 attacked honest deliveries. All 3,300 archived steps
+were checked against the simulator, and live frozen PPO matched all 3,300
+frames exactly. Checkpoint and parameter hashes were unchanged. The video
+retains the full 10.53 mean loss and 18/36 harmful-case limitation. Four focused
+tests passed with exit 0; the full suite printed 178 passed in 90.47 seconds
+but its process wrapper returned 143 after the summary. Full MP4 decode and
+visual samples passed. The small CSV is a reconstructed local inspection
+extract, not a finalized corpus or detector dataset. No mechanics, training,
+attack settings, Canva content or research conclusions changed. See the demo
+guide and verification.json for evidence and runtime requirements.
+
 ## Purpose and authority
 
 This is the agent-readable source of truth for the capstone. It consolidates the finalized documents while preserving the difference between established literature, design commitments, and unimplemented plans.

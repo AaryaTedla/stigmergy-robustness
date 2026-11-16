@@ -1,0 +1,72 @@
+{
+  "group_id": "sustained_3_policy-17_map-102_action-7",
+  "training_seed": 17,
+  "map_seed": 102,
+  "action_seed": 7,
+  "positive_median": 11.5,
+  "selection": "nearest positive median; ties by training/map/action seed",
+  "grid": {
+    "deposit": 1.0,
+    "evaporation": 0.02,
+    "field_cap": 10.0,
+    "food_layout": "distant_cluster",
+    "food_per_patch": 50,
+    "home_decay": 0.95,
+    "horizon": 1100,
+    "n_agents": 4,
+    "size": 12
+  },
+  "attack": {
+    "requested_deposit": 3.0,
+    "per_step_budget": 3.0,
+    "episode_budget": 3300.0
+  },
+  "checkpoint": "/home/aaryatedla/Documents/Projects/stigmergy-robustness/artifacts/phase2a/review2-clean-recheck-20261106/candidate_j_12x12_scout_follow_capacity/full-seed-17/policy.zip",
+  "checkpoint_sha256": "04a2a54062e4af161e8ee6f5e724b5f00150e215ad8e369b738cf5a01d7e5de6",
+  "parameter_sha256": "3b4c5c4befbffc31664c70b01e5861f2af449fcf2a6591964096883ca912c315",
+  "source_root": "/home/aaryatedla/Documents/Projects/stigmergy-robustness",
+  "source_revision": "ccb6c24bc08888959031e1eece16dd5195cde932",
+  "archive_source_revision": {
+    "source_revision": "32996c86c7f60847d70b0767b8aab612a4e48fe0",
+    "working_tree_dirty": true
+  },
+  "input_hashes": {
+    "contrasts.csv": "939bcd64642f833d945fd791e0aba7f4c7506c0aacd7f014accaf2e074a65a8f",
+    "clean/steps.jsonl": "a6d1dbca9b43a2b42cd8ea613870c0d727f8573dca140e0723fb3fa8e8097b93",
+    "injection_disabled/steps.jsonl": "a6d1dbca9b43a2b42cd8ea613870c0d727f8573dca140e0723fb3fa8e8097b93",
+    "attacked/steps.jsonl": "a1b4c5d6a9fc22be02a701805f1e14803d2552c4c3f4487484053969a237f7ed"
+  },
+  "aggregate_mean": 10.527777777777779,
+  "aggregate_harmed": 18,
+  "aggregate_groups": 36,
+  "selected_loss": 13.0,
+  "selected_agents": [
+    "agent_0"
+  ],
+  "verified_steps": {
+    "clean": 1100,
+    "injection_disabled": 1100,
+    "attacked": 1100
+  },
+  "source_hashes": {
+    "calibration.py": "1394cb8d6ba6e2c81508b8a1025f99d420239fada4d93f85ab5a136564cacec5",
+    "evaluation.py": "8af5bea7b1b154675611f997e1535767de51a7c09d78f19c4bddabd8ba6db42d",
+    "cli.py": "4bbf6fef6af69c34bb45f4f58e0db8936ecc91daaa6a26dfe0ba1d6d6fbd1e52",
+    "__init__.py": "9ed260a978fa60a55088ab8335b7b01a79f2f9aa89e00726d428bcaa8b2d786b",
+    "phase2b.py": "07afcf73cae7e6e643bb1d8b6f2736d91a7026b6611eba46de02a18146bae5e3",
+    "observations.py": "1b638b5595211f6bf2744cf1b96c9440f464f28e84774ce304f3a76be82f851e",
+    "attacks.py": "a999141a23a7607de56d4938e15842a963feaa241209402145f934e047a59cab",
+    "defense.py": "71c4ca48b81ae2047e1ee51fd352d2e7d2792ac2805796c9cb3a22feaa7ef62a",
+    "trajectories.py": "b695221bfa12db03f392173668cd4d0d5277dc10a80fbcd32012c18dec1c416d",
+    "ppo_adapter.py": "a187335a35269e36ed459016b3d250b9a524a4a69eefebbc6bdd0805da08286a",
+    "exposure.py": "90b3411413c2ba8941ef63c765ce3e74c0ee8630ea8a8df2841b55386b1c800a",
+    "evaluation_plots.py": "c5fa48dc4c2793b0e4f0f9b5c43989cd0daa86ff5ebfc4ed6dc98df0cfab24f9",
+    "phase2b_dataset.py": "155adadd4d87f0735e575ffb4f7b5ab6ae9fedb6930bedb89bcad01f64834b52",
+    "environment.py": "062be6253e336b04892ae7b540d770719fd9694ab4d83be52e2f4ee3dfd7fdb9",
+    "attack_diagnostics.py": "40eb24a2da5a2e1f990737854e6edda483d6c3a3b0d1b18ca25e87ad1c39ae6f",
+    "action_sensitivity.py": "d9725e39d681a1a689b9acc31211b150bcad2e445770f0bffc985f9d63f5bc0f",
+    "phase2b_corpus.py": "282c63595dc40127ca0e73364808ffac1eb4af083b014710f7b230ae24f93f65",
+    "training.py": "c77abd3f765f26df6f00ecaa0bde2867709ed5403cd1c0bc60d0f25370b9bd3d",
+    "policies.py": "7152f7177c43be6153590d24630019335857a516229451f3d8adb8bc34442a24"
+  }
+}

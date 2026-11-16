@@ -4,6 +4,25 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Demo discovery instructions — 2026-11-16
+
+- Added direct video links, local website launch commands and controls to the
+  main README, with a short README inside output/demo. Checked linked files
+  and launcher syntax.
+
+### Verified short video and live demo — 2026-11-16
+
+- Added a 150-second caption-only 1080p MP4 and localhost frozen-PPO viewer
+  with clean/comparison modes, pause, restart, speed controls and saved replay.
+- Verified 3,300 archived transitions and exact live-PPO parity; checkpoint
+  and parameter hashes stayed unchanged. Included provenance and a four-row
+  local-input inspection CSV with separate audit/schema information.
+- Four focused tests passed; full pytest output reported 178 passed (wrapper
+  returned 143 after completion). Decoded all 1,500 video frames without errors,
+  inspected every section and exercised browser controls.
+- Preserved the historical aggregate and negative findings; no new training,
+  threat change, learned defense or final dataset claim.
+
 ### ESA materials checked against final main — 2026-11-15
 
 - Audited the live 17-slide Canva deck, formal report and two-page study note

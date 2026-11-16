@@ -1,0 +1,65 @@
+{
+  "date": "2026-11-16",
+  "scope": "Presentation adapter only; no training or new research matrix",
+  "archived_replay": {
+    "scenarios": 3,
+    "verified_transitions": 3300,
+    "checks": [
+      "all pre-action local observations",
+      "rewards",
+      "terminations/truncations",
+      "infos",
+      "world step",
+      "honest/team delivery",
+      "clean/disabled equality",
+      "checkpoint SHA-256"
+    ]
+  },
+  "live_checkpoint_integration": {
+    "matched_frames": 3300,
+    "result": "Every live PPO state matched archived replay exactly",
+    "checkpoint_and_parameter_hashes": "unchanged"
+  },
+  "tests": {
+    "focused": "4 passed in 0.86s; exit 0",
+    "full_suite": "pytest reported 178 passed in 90.47s; process wrapper returned 143 after the completed summary",
+    "initial_invocation": "collection failed without PYTHONPATH=src; corrected for full run"
+  },
+  "browser_checks": [
+    "live checkpoint load",
+    "play/pause",
+    "clean view",
+    "matched view",
+    "speed selector",
+    "restart resets to step zero",
+    "restart button label",
+    "explicit offline replay fallback"
+  ],
+  "video": {
+    "duration_seconds": 150,
+    "width": 1920,
+    "height": 1080,
+    "fps": 10,
+    "decoded_frames": 1500,
+    "audio": false,
+    "codec": "H.264",
+    "full_decode": "passed without errors",
+    "visual_review": "15 evenly spaced decoded samples covering every section plus full-size clean/comparison/results/data frames"
+  },
+  "limitations": [
+    "Live execution needs the external saved checkpoint and pinned stack",
+    "Linux font paths and shell launcher",
+    "Illustrative harmful case is selected, not representative",
+    "CSV sample is a reconstructed local-input extract, not a complete corpus export"
+  ],
+  "output_sha256": {
+    "launch_demo.sh": "9fd8538e59a9bff35d7d025e5b893aeaebd65af42c04d461846bcda7ab01ae0b",
+    "local_inputs_sample.csv": "80ce6134e5b73c54c612449a5c7070fc3508abb11a8c4da43641ea512efbd287",
+    "demo.py": "ac0d6c6fd82893c64732dd38aee3aee24862a99eb6a9d5650135caea0e4406d0",
+    "provenance.json": "67079664e7679a9d87b701b557a1431ed397675c34e6f5271e2f333f1b2f6082",
+    "record_example.json": "6ae60f13fdaf3ff2f62517ec5814da4191a993c199c60c1dfceecdf09db3cc37",
+    "capstone_demo.mp4": "567c65265b63677cc8426e5fedebb263c3b2ea7d01e035caee1f4b4635e636f2",
+    "replay.json.gz": "640d5eb83bad83dfb37a68bb322230123c7f17cc636ea2f0de0a944c2112c332",
+    "sample_schema.json": "9c38c3fa724fde7324688312f3b833cd89753fc970c1419f849fe9a2720cde09"
+  }
+}
