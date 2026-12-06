@@ -14,6 +14,11 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The Candidate J entropy screen recovered food search on seeds 67 and 77.
+Both tested settings reduced seed 97's mean delivery by more than the
+five-unit guard, so neither advanced. The next clean comparison is
+boundary-action masking. See the [entropy screen and replay evidence](output/review2/candidate-j-entropy-screen/README.md).
+
 The five-seed Candidate J budget comparison found a mean full PPO gain of
 4.58 deliveries at 600k, with improvement on two of five seeds. Both the
 budget-improvement and all-seed clean gates failed. The detector dataset

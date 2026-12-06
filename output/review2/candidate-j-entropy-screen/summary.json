@@ -1,0 +1,1042 @@
+{
+  "protocol_sha256": "91cce53c5201228bd5458d82de3de682c02bd344d0e58cbbc7739f44682490fe",
+  "analyzer_sha256": "2f66f74aadc6bfe360536fe487ea57de268686b22f1a5663ca79746bfde3639b",
+  "selected_entropy_coefficient": null,
+  "coefficients": {
+    "0.01": {
+      "passes": false,
+      "seed_97_delta": -21.05555555555555,
+      "weaker_seed_mean_deliveries": 77.61111111111111,
+      "three_seed_mean_deliveries": 77.18518518518519
+    },
+    "0.03": {
+      "passes": false,
+      "seed_97_delta": -23.80555555555555,
+      "weaker_seed_mean_deliveries": 44.75,
+      "three_seed_mean_deliveries": 48.55555555555555
+    }
+  },
+  "screen_episodes": 648,
+  "zero_baseline_episodes_verified": 216,
+  "replay_episodes": 40,
+  "screen": {
+    "seed-67_entropy-0.00_full": {
+      "episode_count": 36,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9640277777777777,
+      "mean_distinct_cells": 11.63888888888889,
+      "first_food_sighting": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-67_entropy-0.00_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 22.166666666666668,
+      "mean_blocked_fraction": 0.0013762626262626262,
+      "mean_distinct_cells": 99.30555555555556,
+      "first_food_sighting": {
+        "reached": 33,
+        "rate": 0.9166666666666666,
+        "median_step_if_reached": 14
+      },
+      "first_pickup": {
+        "reached": 33,
+        "rate": 0.9166666666666666,
+        "median_step_if_reached": 16
+      },
+      "first_delivery": {
+        "reached": 33,
+        "rate": 0.9166666666666666,
+        "median_step_if_reached": 31
+      },
+      "delivery_50": {
+        "reached": 6,
+        "rate": 0.16666666666666666,
+        "median_step_if_reached": 863.0
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-67_entropy-0.01_full": {
+      "episode_count": 36,
+      "mean_deliveries": 96.97222222222223,
+      "mean_blocked_fraction": 0.010362155231343513,
+      "mean_distinct_cells": 111.55555555555556,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 16.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 18.0
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 36.0
+      },
+      "delivery_50": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 486.5
+      },
+      "delivery_100": {
+        "reached": 27,
+        "rate": 0.75,
+        "median_step_if_reached": 915
+      }
+    },
+    "seed-67_entropy-0.01_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 50.583333333333336,
+      "mean_blocked_fraction": 0.07229166666666667,
+      "mean_distinct_cells": 141.16666666666666,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 17.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 19.0
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 38.0
+      },
+      "delivery_50": {
+        "reached": 18,
+        "rate": 0.5,
+        "median_step_if_reached": 690.5
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-67_entropy-0.03_full": {
+      "episode_count": 36,
+      "mean_deliveries": 46.69444444444444,
+      "mean_blocked_fraction": 0.03712752525252525,
+      "mean_distinct_cells": 107.33333333333333,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 33.5
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 38.0
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 59.0
+      },
+      "delivery_50": {
+        "reached": 17,
+        "rate": 0.4722222222222222,
+        "median_step_if_reached": 691
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-67_entropy-0.03_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 31.194444444444443,
+      "mean_blocked_fraction": 0.15350378787878788,
+      "mean_distinct_cells": 129.36111111111111,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 26.5
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 29.0
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 57.0
+      },
+      "delivery_50": {
+        "reached": 3,
+        "rate": 0.08333333333333333,
+        "median_step_if_reached": 990
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-77_entropy-0.00_full": {
+      "episode_count": 36,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9250505050505051,
+      "mean_distinct_cells": 37.833333333333336,
+      "first_food_sighting": {
+        "reached": 7,
+        "rate": 0.19444444444444445,
+        "median_step_if_reached": 19
+      },
+      "first_pickup": {
+        "reached": 1,
+        "rate": 0.027777777777777776,
+        "median_step_if_reached": 13
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-77_entropy-0.00_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 62.138888888888886,
+      "mean_blocked_fraction": 0.10359945532918285,
+      "mean_distinct_cells": 123.80555555555556,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 24.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 26.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 49.0
+      },
+      "delivery_50": {
+        "reached": 24,
+        "rate": 0.6666666666666666,
+        "median_step_if_reached": 703.0
+      },
+      "delivery_100": {
+        "reached": 8,
+        "rate": 0.2222222222222222,
+        "median_step_if_reached": 986.0
+      }
+    },
+    "seed-77_entropy-0.01_full": {
+      "episode_count": 36,
+      "mean_deliveries": 77.61111111111111,
+      "mean_blocked_fraction": 0.016669528596985485,
+      "mean_distinct_cells": 128.63888888888889,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 30.5
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 31.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 49.0
+      },
+      "delivery_50": {
+        "reached": 30,
+        "rate": 0.8333333333333334,
+        "median_step_if_reached": 607.0
+      },
+      "delivery_100": {
+        "reached": 13,
+        "rate": 0.3611111111111111,
+        "median_step_if_reached": 973
+      }
+    },
+    "seed-77_entropy-0.01_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 44.02777777777778,
+      "mean_blocked_fraction": 0.017064393939393938,
+      "mean_distinct_cells": 123.30555555555556,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 16.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 17.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 33.0
+      },
+      "delivery_50": {
+        "reached": 13,
+        "rate": 0.3611111111111111,
+        "median_step_if_reached": 923
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-77_entropy-0.03_full": {
+      "episode_count": 36,
+      "mean_deliveries": 44.75,
+      "mean_blocked_fraction": 0.1024810606060606,
+      "mean_distinct_cells": 121.41666666666667,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 19.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 21.0
+      },
+      "first_delivery": {
+        "reached": 35,
+        "rate": 0.9722222222222222,
+        "median_step_if_reached": 42
+      },
+      "delivery_50": {
+        "reached": 18,
+        "rate": 0.5,
+        "median_step_if_reached": 680.5
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-77_entropy-0.03_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 24.694444444444443,
+      "mean_blocked_fraction": 0.1419760101010101,
+      "mean_distinct_cells": 139.19444444444446,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 25.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 31.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 53.5
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-97_entropy-0.00_full": {
+      "episode_count": 36,
+      "mean_deliveries": 78.02777777777777,
+      "mean_blocked_fraction": 0.021566598305342216,
+      "mean_distinct_cells": 114.16666666666667,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 22.5
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 24.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 40.0
+      },
+      "delivery_50": {
+        "reached": 30,
+        "rate": 0.8333333333333334,
+        "median_step_if_reached": 506.0
+      },
+      "delivery_100": {
+        "reached": 16,
+        "rate": 0.4444444444444444,
+        "median_step_if_reached": 962.0
+      }
+    },
+    "seed-97_entropy-0.00_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 58.69444444444444,
+      "mean_blocked_fraction": 0.0423911106897218,
+      "mean_distinct_cells": 133.13888888888889,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 15.5
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 17.0
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 33.0
+      },
+      "delivery_50": {
+        "reached": 21,
+        "rate": 0.5833333333333334,
+        "median_step_if_reached": 636
+      },
+      "delivery_100": {
+        "reached": 2,
+        "rate": 0.05555555555555555,
+        "median_step_if_reached": 1086.0
+      }
+    },
+    "seed-97_entropy-0.01_full": {
+      "episode_count": 36,
+      "mean_deliveries": 56.97222222222222,
+      "mean_blocked_fraction": 0.05700757575757576,
+      "mean_distinct_cells": 141.02777777777777,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 20.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 24.0
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 41.5
+      },
+      "delivery_50": {
+        "reached": 21,
+        "rate": 0.5833333333333334,
+        "median_step_if_reached": 791
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-97_entropy-0.01_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 60.666666666666664,
+      "mean_blocked_fraction": 0.025126347040747225,
+      "mean_distinct_cells": 134.30555555555554,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 15.5
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 18.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 39.0
+      },
+      "delivery_50": {
+        "reached": 23,
+        "rate": 0.6388888888888888,
+        "median_step_if_reached": 606
+      },
+      "delivery_100": {
+        "reached": 3,
+        "rate": 0.08333333333333333,
+        "median_step_if_reached": 1064
+      }
+    },
+    "seed-97_entropy-0.03_full": {
+      "episode_count": 36,
+      "mean_deliveries": 54.22222222222222,
+      "mean_blocked_fraction": 0.02625,
+      "mean_distinct_cells": 139.58333333333334,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 22.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 24.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 46.5
+      },
+      "delivery_50": {
+        "reached": 25,
+        "rate": 0.6944444444444444,
+        "median_step_if_reached": 878
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    },
+    "seed-97_entropy-0.03_no_pheromone": {
+      "episode_count": 36,
+      "mean_deliveries": 28.88888888888889,
+      "mean_blocked_fraction": 0.12335227272727273,
+      "mean_distinct_cells": 127.16666666666667,
+      "first_food_sighting": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 27.0
+      },
+      "first_pickup": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 33.5
+      },
+      "first_delivery": {
+        "reached": 36,
+        "rate": 1.0,
+        "median_step_if_reached": 57.0
+      },
+      "delivery_50": {
+        "reached": 11,
+        "rate": 0.3055555555555556,
+        "median_step_if_reached": 981
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      }
+    }
+  },
+  "replay": {
+    "67-full-original": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9775568181818182,
+      "mean_distinct_cells": 29.5,
+      "first_food_sighting": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "north",
+      "dominant_fraction": 0.9832386363636364
+    },
+    "67-full-home_zero": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9768181818181818,
+      "mean_distinct_cells": 38.5,
+      "first_food_sighting": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "north",
+      "dominant_fraction": 0.9823863636363637
+    },
+    "67-full-food_zero": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9775568181818182,
+      "mean_distinct_cells": 29.5,
+      "first_food_sighting": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "north",
+      "dominant_fraction": 0.9832386363636364
+    },
+    "67-full-both_zero": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9768181818181818,
+      "mean_distinct_cells": 38.5,
+      "first_food_sighting": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "north",
+      "dominant_fraction": 0.9823863636363637
+    },
+    "67-no_pheromone-original": {
+      "episode_count": 4,
+      "mean_deliveries": 71.0,
+      "mean_blocked_fraction": 0.0010641492066275095,
+      "mean_distinct_cells": 103.25,
+      "first_food_sighting": {
+        "reached": 4,
+        "rate": 1.0,
+        "median_step_if_reached": 13.5
+      },
+      "first_pickup": {
+        "reached": 4,
+        "rate": 1.0,
+        "median_step_if_reached": 15.0
+      },
+      "first_delivery": {
+        "reached": 4,
+        "rate": 1.0,
+        "median_step_if_reached": 29.5
+      },
+      "delivery_50": {
+        "reached": 3,
+        "rate": 0.75,
+        "median_step_if_reached": 537
+      },
+      "delivery_100": {
+        "reached": 1,
+        "rate": 0.25,
+        "median_step_if_reached": 1037
+      },
+      "dominant_action": "south",
+      "dominant_fraction": 0.2771501037583583
+    },
+    "77-full-original": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9857386363636363,
+      "mean_distinct_cells": 33.0,
+      "first_food_sighting": {
+        "reached": 1,
+        "rate": 0.25,
+        "median_step_if_reached": 19
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "south",
+      "dominant_fraction": 0.98875
+    },
+    "77-full-home_zero": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9861931818181818,
+      "mean_distinct_cells": 30.75,
+      "first_food_sighting": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "south",
+      "dominant_fraction": 0.9889772727272728
+    },
+    "77-full-food_zero": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9857386363636363,
+      "mean_distinct_cells": 33.0,
+      "first_food_sighting": {
+        "reached": 1,
+        "rate": 0.25,
+        "median_step_if_reached": 19
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "south",
+      "dominant_fraction": 0.98875
+    },
+    "77-full-both_zero": {
+      "episode_count": 4,
+      "mean_deliveries": 0.0,
+      "mean_blocked_fraction": 0.9861931818181818,
+      "mean_distinct_cells": 30.75,
+      "first_food_sighting": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_pickup": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "first_delivery": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_50": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "delivery_100": {
+        "reached": 0,
+        "rate": 0.0,
+        "median_step_if_reached": null
+      },
+      "dominant_action": "south",
+      "dominant_fraction": 0.9889772727272728
+    },
+    "77-no_pheromone-original": {
+      "episode_count": 4,
+      "mean_deliveries": 63.5,
+      "mean_blocked_fraction": 0.0016907755178856615,
+      "mean_distinct_cells": 83.25,
+      "first_food_sighting": {
+        "reached": 3,
+        "rate": 0.75,
+        "median_step_if_reached": 15
+      },
+      "first_pickup": {
+        "reached": 3,
+        "rate": 0.75,
+        "median_step_if_reached": 16
+      },
+      "first_delivery": {
+        "reached": 3,
+        "rate": 0.75,
+        "median_step_if_reached": 32
+      },
+      "delivery_50": {
+        "reached": 3,
+        "rate": 0.75,
+        "median_step_if_reached": 415
+      },
+      "delivery_100": {
+        "reached": 2,
+        "rate": 0.5,
+        "median_step_if_reached": 802.0
+      },
+      "dominant_action": "south",
+      "dominant_fraction": 0.3221608832807571
+    }
+  },
+  "checkpoints": {
+    "seed-67_entropy-0.00_full": {
+      "policy_sha256": "3bfbc1388f8300bc08c1d35c90cf870accf351885c9fc267beb39b3de470e528",
+      "parameter_sha256": "965f0ccf95dfa32d185916cd763f89a4ee48c62aa6a03d88d1fd978e0d2f4eff",
+      "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+      "episodes_sha256": "0cc2395481a87c54a97e32495cccbb5d60dd3ef51a7de8aa39f559702478ee9c",
+      "mean_last_24_rollout_entropy": 0.12921959040492462
+    },
+    "seed-67_entropy-0.00_no_pheromone": {
+      "policy_sha256": "e9486dc5b5cb1910eb3ebb11b5b8101892d4bab90506863099333612c271dc02",
+      "parameter_sha256": "8d427b9e42968c2227911c19bd1f5f784b4684b8ece9eda55e1f6ac4dcc70095",
+      "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+      "episodes_sha256": "00bf7be1f5b6e6e2218904e6bdac4c5b51366ed3bf1671b3937874a003e25f18",
+      "mean_last_24_rollout_entropy": 0.6880275775523236
+    },
+    "seed-67_entropy-0.01_full": {
+      "policy_sha256": "dc847acf47d3a637cc770f0607faa8fccb25ff410cce142cb3624dc7db175862",
+      "parameter_sha256": "72c04e68b5c79f5cbc62985a4511cec7668fc4ca6f066db7ca7f97a6dbe5fb82",
+      "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+      "episodes_sha256": "7482c4319656416548c83b4f906b0aff0de07757302e654e8d7aec2c5b8d45ce",
+      "mean_last_24_rollout_entropy": 0.574841954279691
+    },
+    "seed-67_entropy-0.01_no_pheromone": {
+      "policy_sha256": "9530310cadc92c03745aa728f4e42f75473c21407e3a766f31c4f9e195b18b2e",
+      "parameter_sha256": "7ab09291d8b745453abfec9103ccae150ab8a2679e652c0b19aa97c524c5e652",
+      "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+      "episodes_sha256": "5296ca7c9e45ff32f294db8ca2f5b89f281fe21f63c70dd5a08ea21eda4611f7",
+      "mean_last_24_rollout_entropy": 0.859531932665656
+    },
+    "seed-67_entropy-0.03_full": {
+      "policy_sha256": "b8896bcd53a0c53f4adb41acf0dffe9626fff92de6835ccddf0ab3300385db74",
+      "parameter_sha256": "700e8960fb1fbcd0532ea71029aaf7dd3e67db1d8dfdf48c62ede7dd162c8305",
+      "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+      "episodes_sha256": "64ca084550254975204c8b1939effc19cf6dc67337c80f65a6d5ed141bc037ec",
+      "mean_last_24_rollout_entropy": 1.2581368680888165
+    },
+    "seed-67_entropy-0.03_no_pheromone": {
+      "policy_sha256": "01b2f8bbbe4f520d53c0cb2b5baeb1fa71bbbfc901117db481b342ea9e2c55d9",
+      "parameter_sha256": "cd10550e7b3c8b4e8bf4578d405e8b87a02b584e833045894c6b22fe73a02199",
+      "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+      "episodes_sha256": "62225ff76d6fc5f4b4cad0534163830e34b136c5742d6beb08cdbeed9dc1429b",
+      "mean_last_24_rollout_entropy": 1.3471988143088918
+    },
+    "seed-77_entropy-0.00_full": {
+      "policy_sha256": "dd7de58c7d9c433ce63b68d25e4e99dba5ed20a486a63103a19c47125a3caec2",
+      "parameter_sha256": "69c295eae7b746d327a384b8b3435d38884427a3eebd2e1131e5ac959a2a2a92",
+      "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+      "episodes_sha256": "6dc8ba383c53c64e2fe6117af35d72b1ddff8630c9279a472e9e779bbe822ed6",
+      "mean_last_24_rollout_entropy": 0.6436002042222148
+    },
+    "seed-77_entropy-0.00_no_pheromone": {
+      "policy_sha256": "237bb0e9ac4922dc198b792d1d3ffc6a440ad6bec606ae22e21f8a3864144361",
+      "parameter_sha256": "62d13ced1c47c6b3102ed0e4c2459b7f309e3044b2d97b7c2f12e1048a211fb0",
+      "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+      "episodes_sha256": "40905c95b1e4e334dfef3b7fc8f7a87fbf1534197e2de1186d5ea4674106c4ab",
+      "mean_last_24_rollout_entropy": 0.5687172475348538
+    },
+    "seed-77_entropy-0.01_full": {
+      "policy_sha256": "f5d6762496e7f2bdf022ea74f2db09058f7963448bfa52443177aaa098539a41",
+      "parameter_sha256": "468e5327335e60da969f1daf83d3feacbc7cb7165069ba198875e025b32100ca",
+      "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+      "episodes_sha256": "8cb5134fa557e993739c10c9da505e79c8dda779673590e6df5321fe2c0e3c4c",
+      "mean_last_24_rollout_entropy": 0.6772513984857748
+    },
+    "seed-77_entropy-0.01_no_pheromone": {
+      "policy_sha256": "8310ccfb6ad48f0ac6d934498e2296188ed675734b0c34ac86e2763b2608dd01",
+      "parameter_sha256": "70dd6f23f27ee536fe0c5dba2627c404ee563152e8f6f6f9f783f9b67606ce36",
+      "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+      "episodes_sha256": "e141bcfaa3634a8ec89cc7732ec41383287d84e7b21258a9ceae1b6caf9ac84c",
+      "mean_last_24_rollout_entropy": 0.8469295238610357
+    },
+    "seed-77_entropy-0.03_full": {
+      "policy_sha256": "c9f6f9ef2c27c33d440dff9928d13db3ad67dbc25ba98ceb8c8e7ae0aa43e062",
+      "parameter_sha256": "3017ce6d1fc9a857cafd659b56dd9ffc8cfdc2f9a6d0a04f75f6a878cdbb1cbb",
+      "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+      "episodes_sha256": "cddcfb0359fa584aa6f4e4f486aa0c3e9eca19799d555ee5aa7524245de5bd7d",
+      "mean_last_24_rollout_entropy": 1.1316735939277958
+    },
+    "seed-77_entropy-0.03_no_pheromone": {
+      "policy_sha256": "028832f208d56f18377dc4b141dc2a5278377d83ad2c20c9012007db8a7060dd",
+      "parameter_sha256": "b3ce1b0da6c17124780e45e6ed6100250e4805d8530b3a5db4c14fb18476ca8c",
+      "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+      "episodes_sha256": "bead3d317f340ba6e6b3c48fded56b37b7d810fcc48f62b1fa8ecd0ae6adbba4",
+      "mean_last_24_rollout_entropy": 1.4029584635669987
+    },
+    "seed-97_entropy-0.00_full": {
+      "policy_sha256": "7d54c897be58bab3ac3773eb1a2c847abb493ce885436069bcb6d5fcdecf7734",
+      "parameter_sha256": "eb7b7b2d2e8bdfaaa342cf1e3880281bcf876a1fd5631ed9dda96e82ce45593d",
+      "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+      "episodes_sha256": "0b903337351d22ceb5c1ef2966a613596b766d0824a7120cda3688988883870a",
+      "mean_last_24_rollout_entropy": 0.5158169533436497
+    },
+    "seed-97_entropy-0.00_no_pheromone": {
+      "policy_sha256": "1c4d12dca874523c7a8dca3d07de2031b7c684e7f6cd4c994631fadb2bba6e88",
+      "parameter_sha256": "2e23497f7956f230e98aa49fd413f9b87c2da4c67f0d7500160592cbf373c58f",
+      "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+      "episodes_sha256": "e16e83c4933d0ed269fd4cb1136d973eb01a7fc1e2af5861d8dbadcb8e059745",
+      "mean_last_24_rollout_entropy": 0.7338664699345827
+    },
+    "seed-97_entropy-0.01_full": {
+      "policy_sha256": "f768faf76a107fbeceef6ebbf7b1bd0c200dc7df0073f79f86c863f202c05454",
+      "parameter_sha256": "b87cd4ad037dee49ba45d7009a32aacef9121b83b0d84da2367119ff3112181f",
+      "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+      "episodes_sha256": "f4d7df0b1fd701e0d545c2c8148647ac220895c18327e720d079c34e9551af38",
+      "mean_last_24_rollout_entropy": 0.9665043824352324
+    },
+    "seed-97_entropy-0.01_no_pheromone": {
+      "policy_sha256": "045402214aa40880e4c81ea6d2ee8fdf57b8cdb5a426d7565f5c3f1bf59ac629",
+      "parameter_sha256": "6ba4a286528cbd689bc3fdb0e3ee4fbcf50f917dfb81694ad13e967ee369f7c2",
+      "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+      "episodes_sha256": "37dc4471d55042de1482bc74a2f332e23e1f8816d5cb39e731ff12f650a97aef",
+      "mean_last_24_rollout_entropy": 0.5954475423398738
+    },
+    "seed-97_entropy-0.03_full": {
+      "policy_sha256": "a7fb97529aa499a8c92cbe167bab4604b52ee7328d3faa181bbb21472a7a6b1b",
+      "parameter_sha256": "71d036616bc59f7d5f91d3a66d3301bba8e42610a3d4724e0ce4a593b1c83e6e",
+      "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+      "episodes_sha256": "9b966bd0ae5aaf2c4dc81451fbd7f4b46687870479cd83bf1299d5d218186c05",
+      "mean_last_24_rollout_entropy": 1.2384618936727445
+    },
+    "seed-97_entropy-0.03_no_pheromone": {
+      "policy_sha256": "69416241efa7076a55193e8dc54c0530d08951ee3838128eed87923b7bee07c4",
+      "parameter_sha256": "09cbf8ce4df83d9cda1e126de309d7aef084abf711ccb03891fdceec986d13fc",
+      "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+      "episodes_sha256": "ba5f60ec1d39fbfd851a1f1f78f051a7e80b6dfc0c9c4285c1381179b0421f41",
+      "mean_last_24_rollout_entropy": 1.3907350678928196
+    }
+  }
+}

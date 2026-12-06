@@ -92,6 +92,25 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J clean entropy screen — 2026-12-06
+
+- [Decision 0023](decisions/0023-candidate-j-entropy-screen.md) compared
+  coefficients 0.01 and 0.03 with the archived zero-coefficient controls.
+  Twelve new checkpoints passed roundtrip verification. All 648 sampled
+  episode keys were verified and all 216 zero-coefficient results
+  reproduced. The 40 replay episodes reproduced the archived controls
+  and showed persistent wall pushing for the three frozen channel ablations.
+- Both coefficients restored pickups in all 36 episodes for each of
+  seeds 67 and 77. Full PPO with 0.01 averaged 96.97 and 77.61 deliveries
+  on those two seeds. Seed 97 averaged 56.97 versus 78.03 at zero entropy.
+  The 0.03 seed-97 result was 54.22. Both exceeded the allowed five-unit
+  drop, so the screen advanced neither setting.
+- Boundary-action masking is the next clean development experiment.
+  Fresh confirmation, final evaluation, and the detector dataset remain
+  pending. The pinned CPU test suite passed 189 tests, including exact
+  zero-coefficient regression checks in both observation modes.
+  [Report, episode scores and replay](../output/review2/candidate-j-entropy-screen/README.md)
+
 ### Candidate J five-seed training-budget comparison — 2026-12-06
 
 - [Decision 0022](decisions/0022-candidate-j-multi-seed-budget-comparison.md)

@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J clean entropy screen — 2026-12-06
+
+- Added an opt-in entropy training and replay runner. Verified 12 fresh
+  checkpoints, 648 screen episodes, and 40 replay episodes. The pinned CPU
+  suite passed 189 tests.
+- Both coefficients recovered pickups for seeds 67 and 77. Both fell
+  short of the working-seed delivery guard. The report records the complete
+  comparison and reproduction commands.
+
 ### Candidate J five-seed budget comparison — 2026-12-06
 
 - Added the frozen 20-job training and scoring matrix with checkpoint
