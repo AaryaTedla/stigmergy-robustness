@@ -14,11 +14,16 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+Five new mixed-curriculum policies passed the clean pickup and return
+gates and beat their separately trained masked counterparts. The
+existing label and leakage checks reproduced. The every-step strength
+baseline still alarmed on all legitimate saturation decisions.
+Full labelled collection remains pending.
+[Independent clean comparison](output/review2/candidate-j-mixed-curriculum/README.md)
+
 The mixed curriculum restored seed 207's pickup and return on all 44
 development cases. Seed 217 cleared those rate checks and fell short of
-the additional delivery safeguard. An independent clean comparison was
-frozen to check transfer across five new seeds. Full labelled collection
-remains pending.
+the additional delivery safeguard.
 [Mixed curriculum screen](output/review2/candidate-j-mixed-curriculum/README.md)
 
 The timeout failure audit found that seed 207 reached no food view on

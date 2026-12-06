@@ -1,0 +1,63 @@
+{
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "labelled_pilot_checksums_sha256": "26b99211b79c88254f328a52e99dfd9c1db44724bb7f8b7131683d470e2cdf38",
+  "alarm_strata_sha256": "8b48bf75d4bc8f75aa512b4eccb8c69803945de0f3e450dc25812526a03374d0",
+  "label_timing_fixture": {
+    "illustrative_normalized_threshold": 0.01,
+    "first_exposed_decision": 1,
+    "first_unexposed_decision_after_exposure": 114,
+    "values": {
+      "clean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "injection_disabled": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attacked": [
+        0.0,
+        0.09799999743700027,
+        0.09604000300168991,
+        0.010198741219937801,
+        0.009994765743613243
+      ]
+    }
+  },
+  "benign_fixture_crops": 1136,
+  "benign_fixture_positive_labels": 0,
+  "existing_pilot_windows_checked": 576,
+  "train_validation_layout_overlap": 0,
+  "exact_cross_partition_window_matches": 0,
+  "previous_every_step_saturation_alarm_counts": {
+    "decisions": 15763,
+    "alarms": 15763
+  },
+  "every_step_clean_replay": {
+    "episodes": 60,
+    "agent_decisions": 177027,
+    "clean_alarms": 110812,
+    "strata": {
+      "legitimate_saturation": {
+        "decisions": 15763,
+        "alarms": 15763
+      },
+      "nest_crowding": {
+        "decisions": 686,
+        "alarms": 473
+      },
+      "depleted_patch_revisit": {
+        "decisions": 1368,
+        "alarms": 1361
+      }
+    },
+    "frozen_models_sha256": "8b5abdef8ad96afe703891bce63af933128a3eb79e2edae51ee0935f90be8d58",
+    "confirmation_protocol_sha256": "9e97f87298b3e4c1aa816e545dada3f66e00bade1f8969bb734349b6b0621101"
+  }
+}

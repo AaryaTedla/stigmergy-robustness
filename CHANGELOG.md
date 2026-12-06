@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J independent mixed-curriculum clean comparison — 2026-12-07
+
+- Verified five matched full and masked PPO pairs and reproduced 440
+  clean episode evaluations. Each full policy passed the clean gate
+  and scored above its masked counterpart on equal-band delivery.
+- Repeated residual and benign label checks and verified the existing
+  split windows. Reproduced the prior every-decision saturation alarms
+  using the frozen strength detector.
+
 ### Candidate J mixed curriculum screen — 2026-12-07
 
 - Reproduced two original PPO checkpoints and verified two mixed

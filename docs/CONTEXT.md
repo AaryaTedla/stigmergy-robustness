@@ -92,6 +92,23 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J independent mixed-curriculum clean comparison — 2026-12-07
+
+- [Decision 0037](decisions/0037-candidate-j-mixed-clean-confirmation.md)
+  trained five independent full and five matched masked PPO policies.
+  All five full policies passed pickup and conditional return checks on
+  both development bands. Each beat its separately trained masked
+  counterpart on equal-band mean deliveries.
+- Reproduced all 440 clean evaluations and passed 40 checkpoint
+  roundtrips. Rechecked 576 existing label windows, residual timing,
+  and zero positives in 1,136 benign fixture crops. The every-step
+  strength baseline alarmed on all 15,763 saturation decisions in a
+  reproducible replay of 60 archived clean episodes.
+- The independent clean gate passed. The original two-seed screen's
+  delivery safeguard result remains in its evidence record. Full
+  labelled collection remains pending.
+  [Clean and label results](../output/review2/candidate-j-mixed-curriculum/README.md)
+
 ### Candidate J mixed curriculum screen — 2026-12-07
 
 - [Decision 0036](decisions/0036-candidate-j-mixed-curriculum-screen.md)
