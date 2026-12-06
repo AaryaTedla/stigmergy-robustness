@@ -1,0 +1,8 @@
+{
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "model_bundle_sha256": "acba5d7e70aa6a357812a7dbe20bde939aab469de5d563c6a4e885ef36f72a71",
+  "episodes": 306,
+  "matched_families": 102,
+  "unique_local_trajectory_hashes": 204,
+  "published_benchmark_losses_reproduced": true
+}

@@ -92,6 +92,24 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J detector and retrieval audit — 2026-12-07
+
+- [Decision 0030](decisions/0030-candidate-j-pilot-detector-audit.md)
+  compared three local feature sets on the existing pilot. History
+  reached 65.35% precision and 94.32% recall over 192 validation windows
+  after keeping one representative per identical control twin.
+- Replayed 306 archived episodes and verified 100 published benchmark
+  contrasts. The 50-delivery milestone fell from 100 to 68 cases across
+  the benchmark. The history model flagged 331 of 687 anchors in two
+  complete clean validation episodes. This remains exploratory
+  detector evidence. Mitigation selection is pending.
+- Clean 16×16 transfer used the five verified checkpoints on four new
+  layouts. All 40 runs returned food and ten completed the task. The
+  12×12 grid remains primary. Reproduced the numerical artifacts byte
+  for byte and passed all 205 pinned tests.
+  [Audit and dataset card](../output/review2/candidate-j-evaluation-audit/README.md) ·
+  [Paper evaluation protocol](CANDIDATE_J_EVALUATION_PROTOCOL.md)
+
 ### Candidate J labelled exposure pilot — 2026-12-06
 
 - [Decision 0029](decisions/0029-candidate-j-labelled-pilot.md) freezes

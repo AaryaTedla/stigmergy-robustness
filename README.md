@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The local detector and retrieval audit replayed 306 complete archived
+episodes and found that 50 team deliveries were reached in 68 of 100
+perturbed runs versus all 100 disabled controls. History improved the
+pilot detector modestly, but it still alarmed on 48.2% of clean validation
+anchors across two complete episodes. The 16×16 clean transfer remains
+supplemental. [Evaluation audit](output/review2/candidate-j-evaluation-audit/README.md)
+
 Decision 0029 froze the 1% pre-action exposure rule and the 48/12/12
 physical layout split. The labelled pilot verified 12 episodes and
 576 windows, with zero positive labels in 1,136 benign crops and no

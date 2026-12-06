@@ -1,0 +1,15 @@
+{
+  "episodes": 40,
+  "mean_team_deliveries": 74.525,
+  "picked_up": 40,
+  "returned_food": 40,
+  "completed": 10,
+  "reached_deadline": 30,
+  "by_policy": {
+    "157": 42.0,
+    "167": 76.0,
+    "177": 89.25,
+    "187": 81.875,
+    "197": 83.5
+  }
+}

@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J detector and retrieval audit — 2026-12-07
+
+- Compared local exposure baselines on the existing pilot and verified
+  full retrieval, exposure and benign alarm summaries from 306 archived
+  episodes across 102 matched families.
+- Completed 40 clean 16×16 transfer episodes using five frozen policies.
+  Documented paper evaluation, pilot dataset scope and reproduction.
+- Reproduced the generated evidence byte for byte and passed 205 tests.
+
 ### Candidate J labelled exposure pilot — 2026-12-06
 
 - Froze decision-time source exposure at 1% and the physical layout

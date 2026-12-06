@@ -1,0 +1,83 @@
+{
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "grid_size": 16,
+  "layouts": [
+    {
+      "map_seed": 16000,
+      "food": [
+        [
+          11,
+          7
+        ],
+        [
+          12,
+          7
+        ]
+      ],
+      "distance_from_nest": 16,
+      "orientation": "vertical",
+      "distance_stratum": "near"
+    },
+    {
+      "map_seed": 16001,
+      "food": [
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "distance_from_nest": 17,
+      "orientation": "horizontal",
+      "distance_stratum": "near"
+    },
+    {
+      "map_seed": 16002,
+      "food": [
+        [
+          14,
+          14
+        ],
+        [
+          15,
+          14
+        ]
+      ],
+      "distance_from_nest": 26,
+      "orientation": "vertical",
+      "distance_stratum": "far"
+    },
+    {
+      "map_seed": 16004,
+      "food": [
+        [
+          11,
+          14
+        ],
+        [
+          11,
+          15
+        ]
+      ],
+      "distance_from_nest": 23,
+      "orientation": "horizontal",
+      "distance_stratum": "far"
+    }
+  ],
+  "action_seeds": [
+    801,
+    1801
+  ],
+  "policy_seeds": [
+    157,
+    167,
+    177,
+    187,
+    197
+  ],
+  "agent_density": 0.015625,
+  "reference_density": 0.027777777777777776
+}
