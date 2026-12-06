@@ -9,6 +9,8 @@ team outcomes using simulator provenance. Only aggregate CSVs and seed
 shards are written. A matching work directory can resume verified shards.
 The rollout helper also supports explicit food placement and an optional
 clean-only audit of the first override for the Decision 0034 follow-up.
+Decision 0035 can attach a read-only observer to count search and pickup
+events without feeding those audit counts into runtime decisions.
 
 Decision 0033 freezes the original timeout, the conditional exploration
 rule, all episode keys and the advancement criteria. This pilot uses
@@ -102,7 +104,7 @@ class GentleTimeout:
 
 
 def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_food=False,
-            audit_first_override=False, suppress_first_override=False):
+            audit_first_override=False, suppress_first_override=False, audit_observer=None):
     """Sample one matched episode and record the signed accounting inputs.
 
     Explicit food coordinates are for the fresh development panel. The
@@ -110,6 +112,8 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_
     A suppression diagnostic restores the chosen agent's PPO proposal and
     its timeout state for that decision, then resumes the ordinary rule.
     The audit's role labels and observations do not select the intervention.
+    A caller's optional audit observer sees executed transitions after the
+    environment advances, with no return value used by the controller.
     """
     if ((audit_first_override or suppress_first_override) and scenario != "clean"
             or (suppress_first_override and (not audit_first_override or arm != GENTLE))):
@@ -126,6 +130,8 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_
         if world.attack_injector and set(world.attack_injector.compromised_agents) != set(selected):
             raise ValueError("matched scenario changes the audit subset")
         honest = [i for i, a in enumerate(agents) if a not in selected]
+        if audit_observer is not None:
+            audit_observer.start(world.positions.copy(), honest, expected_food)
         rules = {UNDEFENDED: lambda: None, TIMEOUT: lambda: LocalTimeoutDefense(PATIENCE),
                  GENTLE: GentleTimeout}
         defenses = [rules[arm]() for _ in agents]
@@ -177,6 +183,9 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_
 
                 actions = dict(zip(agents, moves, strict=True))
                 after, rewards, terms, truncs, infos = world.step(actions)
+                if audit_observer is not None:
+                    audit_observer.observe(rows, proposals, moves,
+                                           np.stack([after[a] for a in agents]), world.positions)
                 local = {"observations_before": observations, "actions": actions, "rewards": rewards,
                          "terminations": terms, "truncations": truncs, "infos": infos}
                 local_hash.update(json.dumps(_json_value(local), sort_keys=True, separators=(",", ":")).encode())

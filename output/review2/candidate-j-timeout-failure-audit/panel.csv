@@ -1,0 +1,11 @@
+training_seed,panel,scenario,cases,mean_honest_before,mean_honest_after,mean_honest_change,improved,tied,worse,before_cases_with_sighting,after_cases_with_sighting,before_cases_with_pickup,after_cases_with_pickup,paired_pickup_timing_cases,mean_paired_first_pickup_delay,total_honest_pickup_change,total_unfinished_honest_trip_change
+157,original,attacked,20,40.1,52.25,12.15,17,2,1,20,20,20,20,20,-52.05,240,-3
+157,original,clean,20,64.25,56.85,-7.4,0,1,19,20,20,20,20,20,1.8,-139,9
+157,shorter,attacked,24,15.5,16.541666666666668,1.0416666666666667,10,6,8,24,24,24,24,24,-6.708333333333333,26,1
+157,shorter,clean,24,37.833333333333336,37.583333333333336,-0.25,11,3,10,24,24,23,24,23,-98.91304347826087,-4,2
+207,original,clean,20,0.0,0.0,0.0,0,20,0,0,0,0,0,0,,0,0
+207,shorter,clean,24,0.0,0.0,0.0,0,24,0,0,0,0,0,0,,0,0
+217,original,attacked,20,46.15,39.15,-7.0,2,9,9,16,14,15,13,13,-1.3076923076923077,-144,-4
+217,original,clean,20,72.7,75.15,2.45,8,12,0,20,20,20,20,20,-3.85,49,0
+217,shorter,attacked,24,44.041666666666664,34.291666666666664,-9.75,2,11,11,18,15,18,14,14,-1.0714285714285714,-233,1
+217,shorter,clean,24,74.08333333333333,74.66666666666667,0.5833333333333334,11,1,12,24,24,24,24,24,-19.375,13,-1

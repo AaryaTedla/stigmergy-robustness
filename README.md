@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The timeout failure audit found that seed 207 reached no food view on
+either development panel after its target-stage training stalled. Seed
+217 lost pickups with the gentler timeout under the fixed perturbation
+on both panels. The next proposed experiment tests a mixed late-stage
+curriculum. Full labelled collection remains pending.
+[Failure audit and next experiments](output/review2/candidate-j-timeout-failure-audit/README.md)
+
 The gentler timeout fell short on eight fresh shorter layouts with five
 new curriculum policies. It averaged 1.87 fewer honest deliveries under
 the fixed perturbation. Seed 157's earlier clean penalty came mostly

@@ -4,6 +4,16 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J search and timeout failure audit — 2026-12-07
+
+- Verified 440 development replays and matched 272 archived
+  trajectories. Seed 207 showed no target-stage training pickups
+  and remained almost entirely in the nest during clean replay.
+- Seed 217's timeout loss persisted across both layout panels. Its
+  shorter-panel loss came almost entirely from fewer pickups.
+- Reproduced all aggregate evidence and passed 220 pinned tests.
+  Recorded the proposed pre-dataset experiments and gates.
+
 ### Candidate J gentle timeout confirmation — 2026-12-07
 
 - Trained five independent curriculum policies, verified their

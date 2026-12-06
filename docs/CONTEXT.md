@@ -92,6 +92,25 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J search and timeout failure audit — 2026-12-07
+
+- [Decision 0035](decisions/0035-candidate-j-timeout-failure-audit.md)
+  evaluated 440 episodes and verified 272 existing trace hashes.
+  Seed 207 had pickups in 34/34 near and 25/30 medium training
+  episodes, then 0/67 target episodes. Its final policy never saw
+  food on either clean panel. The gentler timeout failed to restore
+  search on those layouts.
+- Under the fixed perturbation, seed 217 lost 7.00 honest deliveries
+  with the timeout on distant layouts and 9.75 on shorter layouts.
+  On shorter layouts, 233 fewer pickups plus one additional
+  unfinished trip accounted for the 234 fewer deliveries. Seed 157's
+  recovery fell from 12.15 on the original panel to 1.04 on the
+  shorter panel.
+- All aggregate artifacts reproduced byte for byte and all 220
+  pinned tests passed. The mixed curriculum, additional mitigation
+  comparisons and full labelled collection remain pending.
+  [Audit and pre-dataset plan](../output/review2/candidate-j-timeout-failure-audit/README.md)
+
 ### Candidate J gentle timeout confirmation — 2026-12-07
 
 - [Decision 0034](decisions/0034-candidate-j-timeout-confirmation.md)
