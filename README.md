@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The motion-aligned detector pilot replayed 220 archived episodes at every
+decision. Checking each step recovered coverage of 509 exposure periods
+that the eight-step schedule skipped. Neither new detector reduced clean
+alarm burden while preserving the fitted strength baseline's period
+coverage. Full labelled collection remains pending.
+[Motion-aligned detector results](output/review2/candidate-j-aligned-detector/README.md)
+
 The multi-seed detector pilot checked 220 archived episodes across ten PPO
 seeds, including 60 complete clean validation episodes. Weighted history
 reduced false alarms relative to plain history at its frozen threshold.

@@ -1,0 +1,4 @@
+model,shared_strength_values,clean_decisions,exposed_decisions,clean_on_shared_strength,exposed_on_shared_strength,matched_count_per_class,weighted_within_strength_auc
+strength,1309,177027,149536,21255,107883,18697,0.5
+aligned_change,1309,177027,149536,21255,107883,18697,0.5392394164019861
+aligned_change_progress,1309,177027,149536,21255,107883,18697,0.556944202243523

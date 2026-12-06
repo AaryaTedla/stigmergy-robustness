@@ -1,0 +1,110 @@
+{
+  "strength": {
+    "name": "strength",
+    "threshold": 0.13907801180987672,
+    "mean": [
+      0.6503915751988889
+    ],
+    "scale": [
+      0.3083920530180984
+    ],
+    "weights": [
+      -0.08833296410015021,
+      1.130378245856484
+    ],
+    "feature_order": [
+      "visible_max"
+    ],
+    "fit_feasible": true,
+    "fit_decision_recall": 0.9886324677158049,
+    "fit_period_recall": 0.9511002444987775
+  },
+  "aligned_change": {
+    "name": "aligned_change",
+    "threshold": 0.13345179747687375,
+    "mean": [
+      0.6503915751988889,
+      0.06616972536858,
+      0.014362174515212734,
+      0.04922437631048252
+    ],
+    "scale": [
+      0.30839205301838685,
+      0.07719008553204776,
+      0.01773629692757349,
+      0.06485776686918583
+    ],
+    "weights": [
+      -0.0828901217019731,
+      1.0796316809974709,
+      -0.034097629549768915,
+      -0.0761768493990306,
+      0.2725202727045278
+    ],
+    "feature_order": [
+      "visible_max",
+      "residual_max",
+      "residual_mean",
+      "visible_max_times_residual_max"
+    ],
+    "fit_feasible": true,
+    "fit_decision_recall": 0.9886593572067197,
+    "fit_period_recall": 0.9511002444987775
+  },
+  "aligned_change_progress": {
+    "name": "aligned_change_progress",
+    "threshold": 0.09226027954947912,
+    "mean": [
+      0.6503915751988889,
+      0.06616972536858,
+      0.014362174515212734,
+      0.04922437631048252,
+      0.5804198817444541,
+      0.8028040505190724,
+      0.38567056752799356,
+      0.547634023703513,
+      0.035668114593011536,
+      0.05274082152438854
+    ],
+    "scale": [
+      0.30839205301838685,
+      0.07719008553204776,
+      0.01773629692757349,
+      0.06485776686918583,
+      0.34112187559330415,
+      0.20294386242248347,
+      0.34426610181302675,
+      0.2936680049715843,
+      0.0511000558725319,
+      0.061812106864737336
+    ],
+    "weights": [
+      -0.03588164322449155,
+      0.6928561442419789,
+      0.03332128810893584,
+      -0.051012825844567754,
+      0.2346544392442516,
+      0.15740148499457712,
+      -0.1707633678277872,
+      0.41401521348075465,
+      0.533087661896852,
+      0.01688366072173013,
+      -0.11676180122208558
+    ],
+    "feature_order": [
+      "visible_max",
+      "residual_max",
+      "residual_mean",
+      "visible_max_times_residual_max",
+      "steps_without_progress",
+      "revisit_fraction",
+      "visible_max_times_steps_without_progress",
+      "visible_max_times_revisit_fraction",
+      "residual_max_times_steps_without_progress",
+      "residual_max_times_revisit_fraction"
+    ],
+    "fit_feasible": true,
+    "fit_decision_recall": 0.9899029961615252,
+    "fit_period_recall": 0.9511002444987775
+  }
+}

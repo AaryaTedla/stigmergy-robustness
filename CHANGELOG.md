@@ -4,6 +4,17 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J motion-aligned detector pilot — 2026-12-07
+
+- Replayed 220 archived episodes at every decision and compared local
+  same-cell pheromone change, progress and scoring cadence.
+- Neither candidate cleared the frozen false-alarm and coverage gate.
+  All-step scoring exposed 509 additional periods to a query relative
+  to eight-step scoring. Published matching-strength and benign controls.
+- Reproduced all new aggregates and model parameters byte for byte.
+  The original pilot's numerical outputs also reproduced. All 214
+  pinned tests passed.
+
 ### Candidate J multi-seed detector pilot — 2026-12-07
 
 - Verified 220 full archived episodes across ten frozen PPO seeds and

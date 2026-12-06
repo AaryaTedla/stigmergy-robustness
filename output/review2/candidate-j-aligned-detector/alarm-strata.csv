@@ -1,0 +1,16 @@
+model,stratum,decisions,alarms,alarm_rate
+strength,legitimate_saturation,15763,15763,1.0
+strength,nest_crowding,686,473,0.6895043731778425
+strength,depleted_patch_revisit,1368,1361,0.9948830409356725
+strength,exposed_with_fresh_local_deposit,51130,51130,1.0
+strength,exposed_without_fresh_local_deposit,98406,90461,0.91926305306587
+aligned_change,legitimate_saturation,15763,15763,1.0
+aligned_change,nest_crowding,686,475,0.6924198250728864
+aligned_change,depleted_patch_revisit,1368,1361,0.9948830409356725
+aligned_change,exposed_with_fresh_local_deposit,51130,51130,1.0
+aligned_change,exposed_without_fresh_local_deposit,98406,90549,0.9201573074812511
+aligned_change_progress,legitimate_saturation,15763,15763,1.0
+aligned_change_progress,nest_crowding,686,471,0.6865889212827988
+aligned_change_progress,depleted_patch_revisit,1368,1360,0.9941520467836257
+aligned_change_progress,exposed_with_fresh_local_deposit,51130,51129,0.9999804420105614
+aligned_change_progress,exposed_without_fresh_local_deposit,98406,92452,0.9394955592138691

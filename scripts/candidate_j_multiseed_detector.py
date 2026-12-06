@@ -4,6 +4,9 @@ The CLI takes the Decision 0027 curriculum archive, the Decision 0020
 confirmation archive and a fresh output directory. It checks matched
 families and replays the saved decisions. At every eighth decision it builds
 a 70-value local feature vector (58 observations plus 12 history features).
+Follow-up pilots may query at a different cadence and append features built
+from each agent's observations and executed actions. Audit strata are
+stored alongside the resulting features, outside the model input matrix.
 The simulator's 1% pre-action source label is an audit target. Only local
 features enter the logistic model. The archive and labels stay in memory.
 Published outputs are fitted parameters, metrics and source provenance.
@@ -55,6 +58,7 @@ class Episode:
     inputs: np.ndarray
     truth: np.ndarray
     strata: np.ndarray
+    visible_deposits: np.ndarray | None = None
 
 
 def verify_family(rows, archive, layout, actions, expected, contrast):
@@ -141,8 +145,13 @@ def archive_jobs(benchmark, confirmation):
                                   "confirmation_protocol_sha256": old_hash, "checkpoints": bindings}
 
 
-def extract(job, grid, config):
-    """Replay a full trace and sample causal inputs alongside audit-only targets."""
+def extract(job, grid, config, interval=WINDOW, feature_factory=None, track_visible_deposits=False):
+    """Verify one full trace and extract model inputs and audit reporting arrays.
+
+    Optional feature builders update on every decision and receive only the
+    current observation and own preceding executed action. Sample their
+    features on the same decisions as the ordinary local inputs.
+    """
     folder, saved, layout, selected, preflight = job
     exposed = saved["scenario"] == "attacked"
     world = ResourceRetrievalEnv(grid, attack_config=config if exposed else None)
@@ -153,12 +162,13 @@ def extract(job, grid, config):
         if len(honest) != 3 or np.argwhere(world.food > 0).tolist() != layout["food"]:
             raise ValueError(f"episode identity mismatch for {folder}")
         histories = [LocalHistoryFeatures() for _ in honest]
+        extra = [feature_factory() for _ in honest] if feature_factory else [None] * len(honest)
         previous = dict.fromkeys(agents)
         food_sites = set(map(tuple, np.argwhere(world.food > 0)))
         positions = [tuple(world.positions[i]) for i in honest]
         visits = [{pos} for pos in positions]
         revisited = set()
-        totals, inputs, truth, strata = Counter(), [], [], []
+        totals, inputs, truth, strata, deposit_visibility = Counter(), [], [], [], []
         local_hash, trace_hash = sha256(), sha256()
         with (folder / "steps.jsonl").open("rb") as stream:
             for step, raw in enumerate(stream, 1):
@@ -173,12 +183,13 @@ def extract(job, grid, config):
                 attribution = world.audit_attack_food_component_views() if exposed else {}
                 truth.append([exposure_label(observations[agents[i]], attribution[agents[i]]) if exposed else 0 for i in honest])
                 anchors, conditions = [], []
-                for index, history in zip(honest, histories, strict=True):
+                for index, history, auxiliary in zip(honest, histories, extra, strict=True):
                     a = agents[index]
                     obs = observations[a]
                     features = history.update(obs, previous[a])
-                    if step % WINDOW == 0:
-                        anchors.append(np.concatenate((obs, features)))
+                    extended = () if auxiliary is None else (auxiliary.update(obs, previous[a]),)
+                    if step % interval == 0:
+                        anchors.append(np.concatenate((obs, features, *extended)))
                         crop = obs[:54].reshape(9, 6)
                         conditions.append((float(crop[:, 2].max()) >= 0.90,
                                            bool(np.any((crop[:, 1] > 0) & (crop[:, 4] >= 0.50))),
@@ -186,6 +197,16 @@ def extract(job, grid, config):
                 if anchors:
                     inputs.append(anchors)
                     strata.append(conditions)
+                    if track_visible_deposits:
+                        # The world's most recent events are from the transition
+                        # preceding this decision. Keep the audit bit out of inputs.
+                        deposit_visibility.append([
+                            any(event.applied_mass > 0 and all(
+                                abs(cell - coord) <= 1
+                                for cell, coord in zip(event.position, pos, strict=True))
+                                for event in world.last_attack_events)
+                            for pos in positions
+                        ])
                 depleted = {p for p in food_sites if world.food[p] == 0}
                 previous = local["actions"]
                 observations, _, _, _, _ = world.step(previous)
@@ -211,29 +232,31 @@ def extract(job, grid, config):
         evidence = {k: saved[k] for k in ("training_seed", "group_id", "scenario", "map_seed", "action_seed",
                                           "steps", "total_delivered", "honest_delivered", "local_sha256")}
         return Episode({**evidence, "physical_layout_id": layout["layout_id"], "trace_sha256": trace,
-                        "exposed_decisions": int(target.sum())}, np.asarray(inputs), target, np.asarray(strata))
+                        "exposed_decisions": int(target.sum())}, np.asarray(inputs), target, np.asarray(strata),
+                       np.asarray(deposit_visibility, dtype=bool) if track_visible_deposits else None)
     finally:
         world.close()
 
 
-def extract_shard(jobs, grid, config):
+def extract_shard(jobs, grid, config, **options):
     """Extract one frozen PPO seed's archived complete episodes."""
-    return [extract(job, grid, config) for job in jobs]
+    return [extract(job, grid, config, **options) for job in jobs]
 
 
 class Panel:
     """Flatten temporary anchor arrays and retain per-agent exposure timing for analysis."""
 
-    def __init__(self, episodes):
-        self.inputs = np.concatenate([e.inputs.reshape(-1, 70) for e in episodes])
+    def __init__(self, episodes, interval=WINDOW):
+        self.inputs = np.concatenate([e.inputs.reshape(-1, e.inputs.shape[-1]) for e in episodes])
         self.strata = np.concatenate([e.strata.reshape(-1, 3) for e in episodes])
         info = [e.evidence for e in episodes for _ in range(e.inputs.shape[0] * 3)]
         self.layouts = np.array([int(r["map_seed"]) for r in info])
         self.groups = np.array([r["group_id"] for r in info])
         self.policies = np.array([int(r["training_seed"]) for r in info])
         self.clean = np.array([r["scenario"] == "clean" for r in info])
-        self.decisions = np.concatenate([np.repeat(np.arange(WINDOW - 1, len(e.truth), WINDOW), 3) for e in episodes])
-        self.first_anchor = self.decisions == WINDOW - 1
+        self.decisions = np.concatenate([np.repeat(np.arange(interval - 1, len(e.truth), interval), 3)
+                                         for e in episodes])
+        self.first_anchor = self.decisions == interval - 1
         # Zero means outside an exposure period. Positive IDs refer to each
         # contiguous run of pre-action labels, including runs between anchors.
         self.starts, self.lengths, anchor_ids = [0], [0], []
@@ -245,7 +268,7 @@ class Panel:
                     ids[start:end, i] = len(self.starts)
                     self.starts.append(int(start))
                     self.lengths.append(int(end - start))
-            anchor_ids.append(ids[WINDOW - 1::WINDOW].ravel())
+            anchor_ids.append(ids[interval - 1::interval].ravel())
         self.ids = np.concatenate(anchor_ids)
         self.targets = self.ids > 0
         self.starts = np.asarray(self.starts)

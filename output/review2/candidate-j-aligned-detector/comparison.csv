@@ -1,0 +1,4 @@
+model,threshold,exposed_decisions,decision_recall,exposure_periods,detected_periods,period_recall,median_delay_steps,p90_delay_steps,clean_episodes,clean_decisions,clean_alarm_queries,clean_alarm_steps,clean_alarm_fraction,clean_bursts,clean_bursts_per_episode,average_precision,newly_missed_periods,newly_detected_periods,median_added_delay_steps,cleared_gate
+strength,0.13907801180987672,149536,0.9468689813824096,1585,1265,0.7981072555205048,0.0,2.0,60,177027,110812,110812,0.625961011597101,2469,41.15,0.767870848488694,0,0,0.0,False
+aligned_change,0.13345179747687375,149536,0.9474574684356944,1585,1262,0.7962145110410095,0.0,2.0,60,177027,110374,110374,0.6234868127460783,2619,43.65,0.7904470981139813,3,0,0.0,False
+aligned_change_progress,0.09226027954947912,149536,0.9601768136101005,1585,1298,0.8189274447949527,0.0,1.0,60,177027,112132,112132,0.6334175012851146,2876,47.93333333333333,0.7798775392255134,21,54,0.0,False

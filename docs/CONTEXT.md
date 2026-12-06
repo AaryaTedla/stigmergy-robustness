@@ -92,6 +92,23 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J motion-aligned detector pilot — 2026-12-07
+
+- [Decision 0032](decisions/0032-candidate-j-motion-aligned-detector.md)
+  verified all 220 Decision 0031 traces at decision cadence. Fitted
+  strength detected 1,265 of 1,585 exposure periods when checked every step,
+  compared with 906 at eight-step cadence using the same threshold.
+- Aligned change saved 438 clean alarm steps at frozen thresholds,
+  added 150 clean alarm bursts and missed three periods caught by the
+  strength baseline. Adding progress improved aggregate exposure
+  coverage but increased clean alarm steps and missed 21 periods caught
+  by strength. All three alarmed on every legitimate saturation decision.
+- Neither candidate advanced to fresh confirmation. All generated
+  outputs reproduced byte for byte and all 214 pinned tests passed.
+  Full labelled collection, learned mitigation and final evaluation
+  remain pending.
+  [Pilot results](../output/review2/candidate-j-aligned-detector/README.md)
+
 ### Candidate J multi-seed detector pilot — 2026-12-07
 
 - [Decision 0031](decisions/0031-candidate-j-multiseed-detector-pilot.md)

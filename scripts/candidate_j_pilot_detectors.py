@@ -98,14 +98,23 @@ class Detector:
         values = model_inputs(anchors, self.name)
         if self.name == "fixed_strength_rule":
             return values[:, 0].astype(np.float64)
+        return self.score_values(values)
+
+    def score_values(self, values):
+        """Score a matrix already in the fitted local feature order."""
         standardized = (values - self.mean) / self.scale
         coefficients = np.asarray(self.weights)
         return sigmoid(standardized @ coefficients[1:] + coefficients[0])
 
 
 def fit(name, anchors, targets, threshold=0.5):
-    """Minimize mean logistic loss plus L2 with a damped Newton method."""
-    values = model_inputs(anchors, name).astype(np.float64)
+    """Fit one of the original pilot's declared feature families."""
+    return fit_values(name, model_inputs(anchors, name), targets, threshold)
+
+
+def fit_values(name, values, targets, threshold=0.5):
+    """Fit a preselected local feature matrix by damped Newton iteration."""
+    values = values.astype(np.float64)
     center = values.mean(axis=0)
     scale = values.std(axis=0)
     scale[scale < 1e-10] = 1.0
