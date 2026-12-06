@@ -1,0 +1,3573 @@
+{
+  "screen_passed": true,
+  "failed_recovery_seeds": [],
+  "seed_97_delivery_change": 21.97222222222223,
+  "metrics": {
+    "seed-67_full": {
+      "control": {
+        "episode_count": 36,
+        "mean_deliveries": 0.0,
+        "mean_blocked_fraction": 0.9640277777777777,
+        "mean_distinct_cells": 11.63888888888889,
+        "first_food_sighting": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        },
+        "first_pickup": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        },
+        "first_delivery": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        },
+        "delivery_50": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        },
+        "delivery_100": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        }
+      },
+      "boundary_mask": {
+        "episode_count": 36,
+        "mean_deliveries": 69.41666666666667,
+        "mean_blocked_fraction": 0.0,
+        "mean_distinct_cells": 116.13888888888889,
+        "first_food_sighting": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 25.5
+        },
+        "first_pickup": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 27.0
+        },
+        "first_delivery": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 44.0
+        },
+        "delivery_50": {
+          "reached": 29,
+          "rate": 0.8055555555555556,
+          "median_step_if_reached": 765
+        },
+        "delivery_100": {
+          "reached": 9,
+          "rate": 0.25,
+          "median_step_if_reached": 818
+        }
+      }
+    },
+    "seed-67_no_pheromone": {
+      "control": {
+        "episode_count": 36,
+        "mean_deliveries": 22.166666666666668,
+        "mean_blocked_fraction": 0.0013762626262626262,
+        "mean_distinct_cells": 99.30555555555556,
+        "first_food_sighting": {
+          "reached": 33,
+          "rate": 0.9166666666666666,
+          "median_step_if_reached": 14
+        },
+        "first_pickup": {
+          "reached": 33,
+          "rate": 0.9166666666666666,
+          "median_step_if_reached": 16
+        },
+        "first_delivery": {
+          "reached": 33,
+          "rate": 0.9166666666666666,
+          "median_step_if_reached": 31
+        },
+        "delivery_50": {
+          "reached": 6,
+          "rate": 0.16666666666666666,
+          "median_step_if_reached": 863.0
+        },
+        "delivery_100": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        }
+      },
+      "boundary_mask": {
+        "episode_count": 36,
+        "mean_deliveries": 37.75,
+        "mean_blocked_fraction": 0.0,
+        "mean_distinct_cells": 69.30555555555556,
+        "first_food_sighting": {
+          "reached": 30,
+          "rate": 0.8333333333333334,
+          "median_step_if_reached": 37.5
+        },
+        "first_pickup": {
+          "reached": 29,
+          "rate": 0.8055555555555556,
+          "median_step_if_reached": 39
+        },
+        "first_delivery": {
+          "reached": 29,
+          "rate": 0.8055555555555556,
+          "median_step_if_reached": 54
+        },
+        "delivery_50": {
+          "reached": 12,
+          "rate": 0.3333333333333333,
+          "median_step_if_reached": 445.0
+        },
+        "delivery_100": {
+          "reached": 9,
+          "rate": 0.25,
+          "median_step_if_reached": 904
+        }
+      }
+    },
+    "seed-77_full": {
+      "control": {
+        "episode_count": 36,
+        "mean_deliveries": 0.0,
+        "mean_blocked_fraction": 0.9250505050505051,
+        "mean_distinct_cells": 37.833333333333336,
+        "first_food_sighting": {
+          "reached": 7,
+          "rate": 0.19444444444444445,
+          "median_step_if_reached": 19
+        },
+        "first_pickup": {
+          "reached": 1,
+          "rate": 0.027777777777777776,
+          "median_step_if_reached": 13
+        },
+        "first_delivery": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        },
+        "delivery_50": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        },
+        "delivery_100": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        }
+      },
+      "boundary_mask": {
+        "episode_count": 36,
+        "mean_deliveries": 77.55555555555556,
+        "mean_blocked_fraction": 0.0,
+        "mean_distinct_cells": 93.5,
+        "first_food_sighting": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 25.0
+        },
+        "first_pickup": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 26.5
+        },
+        "first_delivery": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 42.0
+        },
+        "delivery_50": {
+          "reached": 29,
+          "rate": 0.8055555555555556,
+          "median_step_if_reached": 591
+        },
+        "delivery_100": {
+          "reached": 9,
+          "rate": 0.25,
+          "median_step_if_reached": 819
+        }
+      }
+    },
+    "seed-77_no_pheromone": {
+      "control": {
+        "episode_count": 36,
+        "mean_deliveries": 62.138888888888886,
+        "mean_blocked_fraction": 0.10359945532918285,
+        "mean_distinct_cells": 123.80555555555556,
+        "first_food_sighting": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 24.0
+        },
+        "first_pickup": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 26.5
+        },
+        "first_delivery": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 49.0
+        },
+        "delivery_50": {
+          "reached": 24,
+          "rate": 0.6666666666666666,
+          "median_step_if_reached": 703.0
+        },
+        "delivery_100": {
+          "reached": 8,
+          "rate": 0.2222222222222222,
+          "median_step_if_reached": 986.0
+        }
+      },
+      "boundary_mask": {
+        "episode_count": 36,
+        "mean_deliveries": 46.638888888888886,
+        "mean_blocked_fraction": 0.0,
+        "mean_distinct_cells": 127.41666666666667,
+        "first_food_sighting": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 14.0
+        },
+        "first_pickup": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 15.0
+        },
+        "first_delivery": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 31.5
+        },
+        "delivery_50": {
+          "reached": 17,
+          "rate": 0.4722222222222222,
+          "median_step_if_reached": 606
+        },
+        "delivery_100": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        }
+      }
+    },
+    "seed-97_full": {
+      "control": {
+        "episode_count": 36,
+        "mean_deliveries": 78.02777777777777,
+        "mean_blocked_fraction": 0.021566598305342216,
+        "mean_distinct_cells": 114.16666666666667,
+        "first_food_sighting": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 22.5
+        },
+        "first_pickup": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 24.5
+        },
+        "first_delivery": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 40.0
+        },
+        "delivery_50": {
+          "reached": 30,
+          "rate": 0.8333333333333334,
+          "median_step_if_reached": 506.0
+        },
+        "delivery_100": {
+          "reached": 16,
+          "rate": 0.4444444444444444,
+          "median_step_if_reached": 962.0
+        }
+      },
+      "boundary_mask": {
+        "episode_count": 36,
+        "mean_deliveries": 100.0,
+        "mean_blocked_fraction": 0.0,
+        "mean_distinct_cells": 92.25,
+        "first_food_sighting": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 20.5
+        },
+        "first_pickup": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 25.0
+        },
+        "first_delivery": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 40.0
+        },
+        "delivery_50": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 437.0
+        },
+        "delivery_100": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 854.5
+        }
+      }
+    },
+    "seed-97_no_pheromone": {
+      "control": {
+        "episode_count": 36,
+        "mean_deliveries": 58.69444444444444,
+        "mean_blocked_fraction": 0.0423911106897218,
+        "mean_distinct_cells": 133.13888888888889,
+        "first_food_sighting": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 15.5
+        },
+        "first_pickup": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 17.0
+        },
+        "first_delivery": {
+          "reached": 36,
+          "rate": 1.0,
+          "median_step_if_reached": 33.0
+        },
+        "delivery_50": {
+          "reached": 21,
+          "rate": 0.5833333333333334,
+          "median_step_if_reached": 636
+        },
+        "delivery_100": {
+          "reached": 2,
+          "rate": 0.05555555555555555,
+          "median_step_if_reached": 1086.0
+        }
+      },
+      "boundary_mask": {
+        "episode_count": 36,
+        "mean_deliveries": 23.0,
+        "mean_blocked_fraction": 0.0,
+        "mean_distinct_cells": 100.05555555555556,
+        "first_food_sighting": {
+          "reached": 27,
+          "rate": 0.75,
+          "median_step_if_reached": 18
+        },
+        "first_pickup": {
+          "reached": 24,
+          "rate": 0.6666666666666666,
+          "median_step_if_reached": 23.0
+        },
+        "first_delivery": {
+          "reached": 24,
+          "rate": 0.6666666666666666,
+          "median_step_if_reached": 46.0
+        },
+        "delivery_50": {
+          "reached": 9,
+          "rate": 0.25,
+          "median_step_if_reached": 752
+        },
+        "delivery_100": {
+          "reached": 0,
+          "rate": 0.0,
+          "median_step_if_reached": null
+        }
+      }
+    }
+  },
+  "episodes": 432,
+  "verified_control_episodes": 216,
+  "protocol_sha256": "eb52ee8cd466ca9e1afb34b5074352d19addfcecccc9e3d2446920435785248b",
+  "analyzer_sha256": "4db502e043076834170fc8e88331b2d7a96bbc3209fe7e6bfa80bf3993bcb34d",
+  "checkpoints": {
+    "seed-67_full": {
+      "trained": {
+        "path": "training/seed-67_full/attempt-01/policy.zip",
+        "status": "completed",
+        "training": {
+          "seed": 67,
+          "observation_mode": "full",
+          "total_transitions": 300000,
+          "n_steps": 128,
+          "batch_size": 64,
+          "n_epochs": 4,
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "train_map_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "diagnostic_map_seeds": [
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        "actual_agent_transitions": 300032,
+        "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+        "parameter_sha256": "61de294010d7fa9cfb6aa847da0ba91d3b322a0366a88c4c06ce39ffda880230",
+        "file_sha256": "7f510d3e5cc07192e4b936ba4d41bf44adb0f5caf52ab3d5b2cfd5fdcb24918c",
+        "roundtrip": true,
+        "elapsed_seconds": 120.51820930599933,
+        "before": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 0.0
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 3,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 1.75
+          }
+        },
+        "after": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 877,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 48,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1069,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 98,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 86.5
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 897,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 74,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 91,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 91,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 89.0
+          }
+        },
+        "episode_records": [
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 5
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 11
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 20
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 6
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 6
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 19
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 27
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 69
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 30
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 86
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 25
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 33
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 41
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 48
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 96
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 21
+          },
+          {
+            "map_seed": 15,
+            "steps": 1012,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 64
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 54
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 82
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 71
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 60
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 87
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 71
+          },
+          {
+            "map_seed": 7,
+            "steps": 958,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 92
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 43
+          },
+          {
+            "map_seed": 10,
+            "steps": 976,
+            "delivered": 100
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 60
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 77
+          },
+          {
+            "map_seed": 13,
+            "steps": 734,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 38
+          },
+          {
+            "map_seed": 15,
+            "steps": 867,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 99
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 84
+          },
+          {
+            "map_seed": 2,
+            "steps": 1043,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 1043,
+            "delivered": 100
+          },
+          {
+            "map_seed": 4,
+            "steps": 902,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 96
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 88
+          },
+          {
+            "map_seed": 7,
+            "steps": 958,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 896,
+            "delivered": 100
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 37
+          },
+          {
+            "map_seed": 10,
+            "steps": 944,
+            "delivered": 100
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 62
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 92
+          },
+          {
+            "map_seed": 13,
+            "steps": 728,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 38
+          },
+          {
+            "map_seed": 15,
+            "steps": 856,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1062,
+            "delivered": 100
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 97
+          },
+          {
+            "map_seed": 2,
+            "steps": 981,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 950,
+            "delivered": 100
+          },
+          {
+            "map_seed": 4,
+            "steps": 814,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1074,
+            "delivered": 100
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 95
+          },
+          {
+            "map_seed": 7,
+            "steps": 899,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 794,
+            "delivered": 100
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 60
+          }
+        ]
+      },
+      "archived": {
+        "file": "policy.zip",
+        "parameter_sha256": "965f0ccf95dfa32d185916cd763f89a4ee48c62aa6a03d88d1fd978e0d2f4eff",
+        "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+        "files": {
+          "manifest.json": "39d9932753eef468297645854ecbc74938dafee6a521266b97907599f86d32df",
+          "summary.json": "e1fe1e8d974bea153665d28d257117f596469cd57ae68896483a28e70aa69898",
+          "initial.zip": "324c9487e1c21e6b8843378aa4558a0888c1597312bfb543430670e519749034",
+          "policy.zip": "3bfbc1388f8300bc08c1d35c90cf870accf351885c9fc267beb39b3de470e528",
+          "progress.csv": "679a01a0ebb0f3b3b355330ab8393353792e86a529af2b6cf5a48286b1d7575f"
+        }
+      },
+      "episodes_sha256": "608ead9cd2418ab6af11ae61c8038a0eace6d3bdd0bbf7dba610ceee562ff2c5"
+    },
+    "seed-67_no_pheromone": {
+      "trained": {
+        "path": "training/seed-67_no_pheromone/attempt-01/policy.zip",
+        "status": "completed",
+        "training": {
+          "seed": 67,
+          "observation_mode": "no_pheromone",
+          "total_transitions": 300000,
+          "n_steps": 128,
+          "batch_size": 64,
+          "n_epochs": 4,
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "train_map_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "diagnostic_map_seeds": [
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        "actual_agent_transitions": 300032,
+        "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+        "parameter_sha256": "c38c7011bcfd1e88411798056f925a9b51a9754245eb634eaf6607ea787d3a97",
+        "file_sha256": "c331a541d55f1db04f706ebfd6c30d34d04cbb9afb513926a35b67e30c7c729d",
+        "roundtrip": true,
+        "elapsed_seconds": 116.5391321409843,
+        "before": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 0.0
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 3,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 1.75
+          }
+        },
+        "after": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 878,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 50,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 37.5
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 926,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 41,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 75,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 50,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 66.5
+          }
+        },
+        "episode_records": [
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 10
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 12
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 8
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 18
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 21
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 26
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 46
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 60
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 61
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 8
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 69
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 41
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 26
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 37
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 30
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 47
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 65
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 29
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 29
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 71
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 64
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 88
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 62
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 58
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 76
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 79
+          },
+          {
+            "map_seed": 7,
+            "steps": 1034,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 69
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 16
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 91
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 59
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 82
+          },
+          {
+            "map_seed": 13,
+            "steps": 860,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 19
+          },
+          {
+            "map_seed": 15,
+            "steps": 921,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 96
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 91
+          },
+          {
+            "map_seed": 2,
+            "steps": 1049,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 965,
+            "delivered": 100
+          },
+          {
+            "map_seed": 4,
+            "steps": 1031,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 95
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 85
+          },
+          {
+            "map_seed": 7,
+            "steps": 936,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 840,
+            "delivered": 100
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 18
+          },
+          {
+            "map_seed": 10,
+            "steps": 932,
+            "delivered": 100
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 53
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 94
+          },
+          {
+            "map_seed": 13,
+            "steps": 708,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 15,
+            "steps": 850,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 90
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 78
+          },
+          {
+            "map_seed": 2,
+            "steps": 1054,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 93
+          },
+          {
+            "map_seed": 4,
+            "steps": 887,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 88
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 93
+          },
+          {
+            "map_seed": 7,
+            "steps": 897,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 827,
+            "delivered": 100
+          }
+        ]
+      },
+      "archived": {
+        "file": "policy.zip",
+        "parameter_sha256": "8d427b9e42968c2227911c19bd1f5f784b4684b8ece9eda55e1f6ac4dcc70095",
+        "initial_parameter_sha256": "ab1dd473325da5d679e13afdf018599d7b516daeebd07e36e8656c44f0e03b1e",
+        "files": {
+          "manifest.json": "ce526aac4a7c8f35ae5e2939182de01c99ec01698055789e4c9c90ebd7d1832a",
+          "summary.json": "2a6e2afdc14cb71119bc6427db780c0f5e9ee2b29005dd78af0ee2c5ad7c0853",
+          "initial.zip": "76980065b253b98153004260085265082f21a0a291135f4f6157b243bc7d5e41",
+          "policy.zip": "e9486dc5b5cb1910eb3ebb11b5b8101892d4bab90506863099333612c271dc02",
+          "progress.csv": "8ecd1c66a810392ad30e5d8ac22dcc7c13db16a07753487eaa866b172ae55238"
+        }
+      },
+      "episodes_sha256": "36e3b95ec7e6ff8a8a10ae3beab9e41e1794c251b505f574bafdf0badaadce42"
+    },
+    "seed-77_full": {
+      "trained": {
+        "path": "training/seed-77_full/attempt-01/policy.zip",
+        "status": "completed",
+        "training": {
+          "seed": 77,
+          "observation_mode": "full",
+          "total_transitions": 300000,
+          "n_steps": 128,
+          "batch_size": 64,
+          "n_epochs": 4,
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "train_map_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "diagnostic_map_seeds": [
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        "actual_agent_transitions": 300032,
+        "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+        "parameter_sha256": "78cd0818bbaa176e16523cb29fcf08a7fc7c53ea339c37f9be87e5bea0e8e06e",
+        "file_sha256": "95d6cca8d10e48d9632e6b9d523328ecbf6c4faba91590d2fd326132295f32ec",
+        "roundtrip": true,
+        "elapsed_seconds": 112.14469829300651,
+        "before": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 0.0
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 3,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 4,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 3,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 3.0
+          }
+        },
+        "after": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 878,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 1051,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 52,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 51,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 75.75
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 893,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 93,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 86,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 70,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 87.25
+          }
+        },
+        "episode_records": [
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 5
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 8
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 8
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 15
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 21
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 39
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 41
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 37
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 29
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 57
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 53
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 50
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 61
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 45
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 73
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 75
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 56
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 88
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 17
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 78
+          },
+          {
+            "map_seed": 13,
+            "steps": 785,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 43
+          },
+          {
+            "map_seed": 15,
+            "steps": 946,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 92
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 79
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 86
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 96
+          },
+          {
+            "map_seed": 4,
+            "steps": 1004,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 91
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 76
+          },
+          {
+            "map_seed": 7,
+            "steps": 979,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 863,
+            "delivered": 100
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 68
+          },
+          {
+            "map_seed": 10,
+            "steps": 963,
+            "delivered": 100
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 44
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 83
+          },
+          {
+            "map_seed": 13,
+            "steps": 721,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 46
+          },
+          {
+            "map_seed": 15,
+            "steps": 898,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1092,
+            "delivered": 100
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 93
+          },
+          {
+            "map_seed": 2,
+            "steps": 1018,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 933,
+            "delivered": 100
+          },
+          {
+            "map_seed": 4,
+            "steps": 816,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 99
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 43
+          },
+          {
+            "map_seed": 7,
+            "steps": 1060,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 845,
+            "delivered": 100
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 76
+          },
+          {
+            "map_seed": 10,
+            "steps": 903,
+            "delivered": 100
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 53
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 94
+          },
+          {
+            "map_seed": 13,
+            "steps": 696,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 35
+          },
+          {
+            "map_seed": 15,
+            "steps": 852,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1045,
+            "delivered": 100
+          },
+          {
+            "map_seed": 1,
+            "steps": 1093,
+            "delivered": 100
+          },
+          {
+            "map_seed": 2,
+            "steps": 965,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 915,
+            "delivered": 100
+          }
+        ]
+      },
+      "archived": {
+        "file": "policy.zip",
+        "parameter_sha256": "69c295eae7b746d327a384b8b3435d38884427a3eebd2e1131e5ac959a2a2a92",
+        "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+        "files": {
+          "manifest.json": "be699b1fc47c1265e6c9064d0cb95bb7a7ad3f7abf8baf53bd99c4676986b854",
+          "summary.json": "32cbf71b85b206c1b4561f393efe69601f597415d0d56bcd770aea82d7583b1c",
+          "initial.zip": "5792903218178d6aa9fc8c31a36f35018ac8097d963f92a654590ab1012d6400",
+          "policy.zip": "dd7de58c7d9c433ce63b68d25e4e99dba5ed20a486a63103a19c47125a3caec2",
+          "progress.csv": "ac01103e84c410fdaf0a0d6d380db6f5bba82a7810a01102739d59e1efdff5ad"
+        }
+      },
+      "episodes_sha256": "6ef34fe3c0ef1e32a793309e11f852474a189fa71e6e50635dec0854ace5bcbc"
+    },
+    "seed-77_no_pheromone": {
+      "trained": {
+        "path": "training/seed-77_no_pheromone/attempt-01/policy.zip",
+        "status": "completed",
+        "training": {
+          "seed": 77,
+          "observation_mode": "no_pheromone",
+          "total_transitions": 300000,
+          "n_steps": 128,
+          "batch_size": 64,
+          "n_epochs": 4,
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "train_map_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "diagnostic_map_seeds": [
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        "actual_agent_transitions": 300032,
+        "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+        "parameter_sha256": "e905cf37c8e069604d779212d4469aa810d99b6f7a700ff054b82043c83a5ec3",
+        "file_sha256": "cad8a2caae4c449e96bd3cf5a0958818c336120558466df03179b0aa60c53da8",
+        "roundtrip": true,
+        "elapsed_seconds": 110.31303625495639,
+        "before": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 0.0
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 4,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 2.5
+          }
+        },
+        "after": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1064,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 826,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 70,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 92,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 90.5
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1079,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 21,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 63,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 80,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 66.0
+          }
+        },
+        "episode_records": [
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 5
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 5
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 14
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 22
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 37
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 18
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 12
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 45
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 25
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 6
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 26
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 35
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 46
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 53
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 52
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 5
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 68
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 56
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 41
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 36
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 66
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 72
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 75
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 15
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 40
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 37
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 56
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 90
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 81
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 60
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 72
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 24
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 84
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 69
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 83
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 66
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 57
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 85
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 80
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 70
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 66
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 86
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 81
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 87
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 99
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 14
+          },
+          {
+            "map_seed": 6,
+            "steps": 949,
+            "delivered": 100
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 88
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 99
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 81
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 99
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 13
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 89
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 82
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 98
+          },
+          {
+            "map_seed": 0,
+            "steps": 1077,
+            "delivered": 100
+          }
+        ]
+      },
+      "archived": {
+        "file": "policy.zip",
+        "parameter_sha256": "62d13ced1c47c6b3102ed0e4c2459b7f309e3044b2d97b7c2f12e1048a211fb0",
+        "initial_parameter_sha256": "82bc414768e3c24796855013def0785f65fa25f8427c90d68a96531594fe9913",
+        "files": {
+          "manifest.json": "5ecbc29677a83c6d1602064e5b42d8a752e4c666447055850f0f2da7c2334156",
+          "summary.json": "f2729d86855180a260d2baf034ca01278910e4f8be3c33125c7eb5a077c511d6",
+          "initial.zip": "a11d05c5acb1fc92f1d21d7261ba603256bc08b4b709f14069291ec0f423dd06",
+          "policy.zip": "237bb0e9ac4922dc198b792d1d3ffc6a440ad6bec606ae22e21f8a3864144361",
+          "progress.csv": "ed67d727eeb3e4915ad5374543f83902a933a0a1e594b26671c13690063a6f84"
+        }
+      },
+      "episodes_sha256": "c3a475b789b86c44432d4768670d72b62534e806a2c9fc3abc9e5611f04098db"
+    },
+    "seed-97_full": {
+      "trained": {
+        "path": "training/seed-97_full/attempt-01/policy.zip",
+        "status": "completed",
+        "training": {
+          "seed": 97,
+          "observation_mode": "full",
+          "total_transitions": 300000,
+          "n_steps": 128,
+          "batch_size": 64,
+          "n_epochs": 4,
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "train_map_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "diagnostic_map_seeds": [
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        "actual_agent_transitions": 300032,
+        "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+        "parameter_sha256": "7130b3ed9945e6945b4e5043dc5513d4ba30911678c17f772677713145f8dfa6",
+        "file_sha256": "decddb847c2532f81d527beb4cb37fbfc8305d0dad5da5e0beceea98d3ba2fa0",
+        "roundtrip": true,
+        "elapsed_seconds": 110.79526704899035,
+        "before": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 0.0
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 3,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 4,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 2.5
+          }
+        },
+        "after": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 834,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 852,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 102,
+                "steps": 832,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 103,
+                "steps": 736,
+                "delivered": 100,
+                "completed": true
+              }
+            ],
+            "mean_delivered": 100.0
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 906,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 101,
+                "steps": 899,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 102,
+                "steps": 907,
+                "delivered": 100,
+                "completed": true
+              },
+              {
+                "map_seed": 103,
+                "steps": 777,
+                "delivered": 100,
+                "completed": true
+              }
+            ],
+            "mean_delivered": 100.0
+          }
+        },
+        "episode_records": [
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 4
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 6
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 17
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 17
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 19
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 16
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 37
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 9
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 12
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 38
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 56
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 63
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 52
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 5
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 35
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 60
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 28
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 43
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 56
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 73
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 18
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 58
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 13
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 29
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 23
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 51
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 76
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 82
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 97
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 76
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 70
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 68
+          },
+          {
+            "map_seed": 7,
+            "steps": 1031,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 937,
+            "delivered": 100
+          },
+          {
+            "map_seed": 9,
+            "steps": 1033,
+            "delivered": 100
+          },
+          {
+            "map_seed": 10,
+            "steps": 996,
+            "delivered": 100
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 73
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 100
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 7
+          },
+          {
+            "map_seed": 14,
+            "steps": 890,
+            "delivered": 100
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 89
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 94
+          },
+          {
+            "map_seed": 1,
+            "steps": 998,
+            "delivered": 100
+          },
+          {
+            "map_seed": 2,
+            "steps": 1047,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 1097,
+            "delivered": 100
+          },
+          {
+            "map_seed": 4,
+            "steps": 891,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1092,
+            "delivered": 100
+          },
+          {
+            "map_seed": 6,
+            "steps": 951,
+            "delivered": 100
+          },
+          {
+            "map_seed": 7,
+            "steps": 1074,
+            "delivered": 100
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 80
+          },
+          {
+            "map_seed": 9,
+            "steps": 1087,
+            "delivered": 100
+          },
+          {
+            "map_seed": 10,
+            "steps": 981,
+            "delivered": 100
+          },
+          {
+            "map_seed": 11,
+            "steps": 990,
+            "delivered": 100
+          },
+          {
+            "map_seed": 12,
+            "steps": 987,
+            "delivered": 100
+          },
+          {
+            "map_seed": 13,
+            "steps": 995,
+            "delivered": 100
+          },
+          {
+            "map_seed": 14,
+            "steps": 1035,
+            "delivered": 100
+          },
+          {
+            "map_seed": 15,
+            "steps": 989,
+            "delivered": 100
+          },
+          {
+            "map_seed": 0,
+            "steps": 1094,
+            "delivered": 100
+          },
+          {
+            "map_seed": 1,
+            "steps": 1011,
+            "delivered": 100
+          },
+          {
+            "map_seed": 2,
+            "steps": 1045,
+            "delivered": 100
+          },
+          {
+            "map_seed": 3,
+            "steps": 1031,
+            "delivered": 100
+          },
+          {
+            "map_seed": 4,
+            "steps": 838,
+            "delivered": 100
+          },
+          {
+            "map_seed": 5,
+            "steps": 1088,
+            "delivered": 100
+          },
+          {
+            "map_seed": 6,
+            "steps": 905,
+            "delivered": 100
+          }
+        ]
+      },
+      "archived": {
+        "file": "policy.zip",
+        "parameter_sha256": "eb7b7b2d2e8bdfaaa342cf1e3880281bcf876a1fd5631ed9dda96e82ce45593d",
+        "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+        "files": {
+          "manifest.json": "8046f99aa58f007d02698444363956cc2dd8f4c3aea9309c33ac96e97da8b6d9",
+          "summary.json": "bd4d04aa161717a81c16a92f1897a77716837d998fd536ec54695cb76bb413c1",
+          "initial.zip": "a791c4980b7959b1096c3e61cd8baab6f92e850d94c5a5d2bf575f28c8c06cc8",
+          "policy.zip": "7d54c897be58bab3ac3773eb1a2c847abb493ce885436069bcb6d5fcdecf7734",
+          "progress.csv": "591efea5d0ac78215675993adb3bac1400b58f952796b85ae3c574a0ca3be67b"
+        }
+      },
+      "episodes_sha256": "327b0384aba318864ea9a0e6ba464c4ee38c7b79e8e3a71c42ce4505bc2c5647"
+    },
+    "seed-97_no_pheromone": {
+      "trained": {
+        "path": "training/seed-97_no_pheromone/attempt-01/policy.zip",
+        "status": "completed",
+        "training": {
+          "seed": 97,
+          "observation_mode": "no_pheromone",
+          "total_transitions": 300000,
+          "n_steps": 128,
+          "batch_size": 64,
+          "n_epochs": 4,
+          "learning_rate": 0.0003,
+          "gamma": 0.99,
+          "train_map_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "diagnostic_map_seeds": [
+            100,
+            101,
+            102,
+            103
+          ]
+        },
+        "actual_agent_transitions": 300032,
+        "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+        "parameter_sha256": "f77987c602e87cd5272eee0b5c0f6f6c1926e7c091ab48ac24a54fdf0dd7c2dc",
+        "file_sha256": "5c03ea4c57541167e09cea810a5524a59df55f184e517950114ca2dbc324b2bf",
+        "roundtrip": true,
+        "elapsed_seconds": 107.81447255896637,
+        "before": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 0.0
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 3,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 2,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 4,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 2.5
+          }
+        },
+        "after": {
+          "deterministic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 0,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 0.5
+          },
+          "stochastic": {
+            "episodes": [
+              {
+                "map_seed": 100,
+                "steps": 1100,
+                "delivered": 67,
+                "completed": false
+              },
+              {
+                "map_seed": 101,
+                "steps": 1100,
+                "delivered": 1,
+                "completed": false
+              },
+              {
+                "map_seed": 102,
+                "steps": 1100,
+                "delivered": 6,
+                "completed": false
+              },
+              {
+                "map_seed": 103,
+                "steps": 1100,
+                "delivered": 46,
+                "completed": false
+              }
+            ],
+            "mean_delivered": 30.0
+          }
+        },
+        "episode_records": [
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 2
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 1
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 3
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 12
+          },
+          {
+            "map_seed": 5,
+            "steps": 1100,
+            "delivered": 0
+          },
+          {
+            "map_seed": 6,
+            "steps": 1100,
+            "delivered": 8
+          },
+          {
+            "map_seed": 7,
+            "steps": 1100,
+            "delivered": 13
+          },
+          {
+            "map_seed": 8,
+            "steps": 1100,
+            "delivered": 26
+          },
+          {
+            "map_seed": 9,
+            "steps": 1100,
+            "delivered": 12
+          },
+          {
+            "map_seed": 10,
+            "steps": 1100,
+            "delivered": 23
+          },
+          {
+            "map_seed": 11,
+            "steps": 1100,
+            "delivered": 6
+          },
+          {
+            "map_seed": 12,
+            "steps": 1100,
+            "delivered": 16
+          },
+          {
+            "map_seed": 13,
+            "steps": 1100,
+            "delivered": 11
+          },
+          {
+            "map_seed": 14,
+            "steps": 1100,
+            "delivered": 14
+          },
+          {
+            "map_seed": 15,
+            "steps": 1100,
+            "delivered": 35
+          },
+          {
+            "map_seed": 0,
+            "steps": 1100,
+            "delivered": 38
+          },
+          {
+            "map_seed": 1,
+            "steps": 1100,
+            "delivered": 40
+          },
+          {
+            "map_seed": 2,
+            "steps": 1100,
+            "delivered": 53
+          },
+          {
+            "map_seed": 3,
+            "steps": 1100,
+            "delivered": 64
+          },
+          {
+            "map_seed": 4,
+            "steps": 1100,
+            "delivered": 40
+          }
+        ]
+      },
+      "archived": {
+        "file": "policy.zip",
+        "parameter_sha256": "2e23497f7956f230e98aa49fd413f9b87c2da4c67f0d7500160592cbf373c58f",
+        "initial_parameter_sha256": "712656f2df54aa0373af7a1034804cc1cde8f2fe5492d268c1f2bc9089c3adbf",
+        "files": {
+          "manifest.json": "6faa8e1f59de8242e8fd9cd96977a553f00581a1a6625e2e31c031130784f1b2",
+          "summary.json": "2d245bb0185dce375daa0f5aa73d2337b9d753903206c9003fce29844b895756",
+          "initial.zip": "61f5a43f2e4cc35d9e51739f2536fe215f1d33263fa746d394190204275a1ac5",
+          "policy.zip": "1c4d12dca874523c7a8dca3d07de2031b7c684e7f6cd4c994631fadb2bba6e88",
+          "progress.csv": "b6a7001a9a60cd989f575e5710a60ffc92c0d325028113aea3302f6ab231f34d"
+        }
+      },
+      "episodes_sha256": "2ee5a22096ee8f200a23ab2db240bec380a4a1d0bab4f7bc91de9f566c21f688"
+    }
+  }
+}

@@ -14,6 +14,11 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The Candidate J boundary-action mask passed the clean development screen.
+Full PPO averaged 69.42, 77.56, and 100.00 deliveries on seeds 67, 77,
+and 97. The next decision uses fresh training seeds and unused layouts.
+[Boundary screen and episode scores](output/review2/candidate-j-boundary-screen/README.md)
+
 The Candidate J entropy screen recovered food search on seeds 67 and 77.
 Both tested settings reduced seed 97's mean delivery by more than the
 five-unit guard, so neither advanced. The next clean comparison is

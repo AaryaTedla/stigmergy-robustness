@@ -92,6 +92,20 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J boundary-action screen — 2026-12-06
+
+- [Decision 0024](decisions/0024-candidate-j-boundary-mask-screen.md)
+  trained six zero-entropy Candidate J policies with legal action masks
+  computed from the existing local boundary indicator. All six archived
+  controls used the same initial policy tensors and their 216 episode
+  outcomes reproduced. The treated policies executed zero blocked actions.
+- The screen passed. The full-input baseline-to-masked-action means were
+  0.00 to 69.42 on seed 67, 0.00 to 77.56 on seed 77, and 78.03 to 100.00
+  on seed 97. All three full-input treated policies had pickups in 36/36
+  sampled episodes. Fresh confirmation and the separate delivery-harm
+  decision remain pending. The pinned suite passed 192 tests.
+  [Complete screen results](../output/review2/candidate-j-boundary-screen/README.md)
+
 ### Candidate J clean entropy screen — 2026-12-06
 
 - [Decision 0023](decisions/0023-candidate-j-entropy-screen.md) compared

@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J boundary-action screen — 2026-12-06
+
+- Added the opt-in local boundary-action mask for shared PPO and evaluated
+  six freshly trained policies against six archived controls. Verified 432
+  clean episodes and zero out-of-grid actions for the treated policies.
+- The screen passed. Full-input policies recovered pickups in all sampled
+  trials on seeds 67 and 77. Seed 97's mean increased by 21.97 deliveries.
+  The pinned suite passed 192 tests.
+
 ### Candidate J clean entropy screen — 2026-12-06
 
 - Added an opt-in entropy training and replay runner. Verified 12 fresh
