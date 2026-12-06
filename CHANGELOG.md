@@ -4,6 +4,17 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J gentle timeout confirmation — 2026-12-07
+
+- Trained five independent curriculum policies, verified their
+  checkpoint roundtrips and scored 120 matched cases on eight
+  unused shorter layouts.
+- The gentler rule missed the recovery gate at −1.87 mean honest
+  deliveries under perturbation. Seed 157's clean-loss replay
+  attributed 139 of 148 fewer deliveries to fewer pickups.
+- Reproduced fresh evidence and the per-case audit byte for byte.
+  All 220 pinned tests passed. Full labelled collection stays pending.
+
 ### Candidate J timeout recovery pilot — 2026-12-07
 
 - Verified 900 closed-loop episodes on 100 matched development families,

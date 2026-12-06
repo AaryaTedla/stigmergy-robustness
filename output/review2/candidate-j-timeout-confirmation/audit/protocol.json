@@ -1,0 +1,11 @@
+{
+  "training_protocol_sha256": "406fd42d9841ee9eeb7683b0fb3f6d768b38bef9ea45f34c0cf140e42060361b",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "runner_sha256": "47c8bd874c4d2bf294c0903cb0ce0a5cf4116b8ab214bb1b7f2a68334454fb47",
+  "timeout_rollout_sha256": "523a865e59254940505308247cc27e68e23a6f40fd2902482895ba78b60769d4",
+  "checkpoint": {
+    "file_sha256": "859bef37258d974341d2adc442aae09ceb15171f8f7a994214bad8221a0b2f86",
+    "parameter_sha256": "101633a520802ccbdcf174704541d9ec9b6996a1c2e85ad09820934743a382eb"
+  },
+  "archived_timeout_episodes_sha256": "c81b5b44fcac139a02a41abdb07a4bf9de1688846200e257ebf4320ec427bb72"
+}

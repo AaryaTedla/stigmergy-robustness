@@ -7,6 +7,8 @@ and paired action RNG. The runtime wrappers consume an agent's local
 58-value observation and own actions. A separate audit counts honest and
 team outcomes using simulator provenance. Only aggregate CSVs and seed
 shards are written. A matching work directory can resume verified shards.
+The rollout helper also supports explicit food placement and an optional
+clean-only audit of the first override for the Decision 0034 follow-up.
 
 Decision 0033 freezes the original timeout, the conditional exploration
 rule, all episode keys and the advancement criteria. This pilot uses
@@ -99,12 +101,24 @@ class GentleTimeout:
         return chosen
 
 
-def rollout(actor, grid, config, key, scenario, arm, expected_food):
-    """Sample one complete matched episode and return metrics and a local digest."""
+def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_food=False,
+            audit_first_override=False, suppress_first_override=False):
+    """Sample one matched episode and record the signed accounting inputs.
+
+    Explicit food coordinates are for the fresh development panel. The
+    optional clean audit records the first intervention before stepping.
+    A suppression diagnostic restores the chosen agent's PPO proposal and
+    its timeout state for that decision, then resumes the ordinary rule.
+    The audit's role labels and observations do not select the intervention.
+    """
+    if ((audit_first_override or suppress_first_override) and scenario != "clean"
+            or (suppress_first_override and (not audit_first_override or arm != GENTLE))):
+        raise ValueError("first-override suppression requires a clean gentler-timeout audit")
     seed, map_seed, action_seed = key
     world = ResourceRetrievalEnv(grid, attack_config=matched_attack_configs(config)[scenario])
     try:
-        observations, _ = world.reset(seed=map_seed)
+        options = {"food_positions": expected_food} if explicit_food else None
+        observations, _ = world.reset(seed=map_seed, options=options)
         if np.argwhere(world.food > 0).tolist() != expected_food:
             raise ValueError("physical layout differs from frozen benchmark")
         agents = tuple(world.possible_agents)
@@ -119,6 +133,8 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food):
         local_hash = sha256()
         overrides = carrying_overrides = honest_overrides = honest_carrying_overrides = 0
         first_honest_pickup = first_honest_delivery = None
+        honest_pickups = team_pickups = 0
+        first_override = None
 
         with torch.random.fork_rng(devices=[]):
             torch.manual_seed(action_seed + map_seed)
@@ -126,12 +142,33 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food):
                 rows = np.stack([observations[a] for a in agents])
                 predicted, _ = actor.predict(rows)
                 proposals = predicted.tolist()
+                if audit_first_override and arm == GENTLE and first_override is None:
+                    prior_cooldowns = [rule.last_override for rule in defenses]
                 moves = [proposal if rule is None else rule.select_action(row, proposal)
                          for rule, row, proposal in zip(defenses, rows, proposals, strict=True)]
                 if arm != UNDEFENDED and not legal_actions(rows)[np.arange(len(agents)), moves].all():
                     raise RuntimeError("intervention chose an out-of-grid move")
                 changed = [i for i, (move, proposal) in enumerate(zip(moves, proposals, strict=True))
                            if move != proposal]
+                if audit_first_override and first_override is None and changed:
+                    index = changed[0]
+                    food = rows[index, :54].reshape(3, 3, 6)
+                    pr, pc = ResourceRetrievalEnv.MOVES[proposals[index]]
+                    er, ec = ResourceRetrievalEnv.MOVES[moves[index]]
+                    first_override = {
+                        "decision": world.steps, "agent_id": agents[index], "honest_agent": index in honest,
+                        "simultaneous_overrides": len(changed), "proposal": proposals[index], "override": moves[index],
+                        "food_visible": bool(food[:, :, 0].any()),
+                        "proposed_cell_pheromone": float(food[1 + pr, 1 + pc, 2]),
+                        "override_cell_pheromone": float(food[1 + er, 1 + ec, 2]),
+                        "pre_action_rows_sha256": sha256(rows.astype("<f4", copy=False).tobytes()).hexdigest(),
+                        "prefix_sha256": local_hash.hexdigest(),
+                    }
+                    if suppress_first_override:
+                        moves[index] = proposals[index]
+                        defenses[index].previous_action = proposals[index]
+                        defenses[index].last_override = prior_cooldowns[index]
+                        changed.pop(0)
                 overrides += len(changed)
                 carrying_overrides += sum(bool(rows[i, 54]) for i in changed)
                 honest_changed = [i for i in changed if i in honest]
@@ -145,6 +182,9 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food):
                 local_hash.update(json.dumps(_json_value(local), sort_keys=True, separators=(",", ":")).encode())
                 events = [infos[a] for a in agents]
                 progress.update(world.steps, list(map(tuple, world.positions)), events)
+                if audit_first_override:
+                    team_pickups += sum(info["picked_up"] for info in events)
+                    honest_pickups += sum(events[i]["picked_up"] for i in honest)
                 if first_honest_pickup is None and any(events[i]["picked_up"] for i in honest):
                     first_honest_pickup = world.steps
                 if first_honest_delivery is None and any(events[i]["delivered"] for i in honest):
@@ -154,7 +194,7 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food):
         if sum(progress.delivery_count) != world.delivered_total:
             raise RuntimeError("delivery events disagree with simulator total")
         accounts = world.attack_summary() or {}
-        return {"training_seed": seed, "map_seed": map_seed, "action_seed": action_seed,
+        row = {"training_seed": seed, "map_seed": map_seed, "action_seed": action_seed,
                 "group_id": f"policy-{seed}_map-{map_seed}_action-{action_seed}",
                 "arm": arm, "scenario": scenario, "steps": world.steps,
                 "honest_delivered": sum(progress.delivery_count[i] for i in honest),
@@ -167,6 +207,11 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food):
                 "first_honest_pickup": first_honest_pickup, "first_honest_delivery": first_honest_delivery,
                 **progress.milestones, "unfinished_honest_trips": sum(bool(world.carrying[i]) for i in honest),
                 "mean_honest_completed_trip_steps": progress.totals(world.steps, honest)["mean_pickup_to_delivery"]}
+        if audit_first_override:
+            row.update(honest_pickups=honest_pickups, team_pickups=team_pickups, first_override=first_override)
+            if honest_pickups - row["unfinished_honest_trips"] != row["honest_delivered"]:
+                raise RuntimeError("pickup and unfinished-trip accounting disagrees with deliveries")
+        return row
     finally:
         world.close()
 
@@ -182,7 +227,7 @@ def verify_family(rows, expected, selections):
             or clean["applied_mass"] != 0 or disabled["applied_mass"] != 0
             or attacked["applied_mass"] <= 0):
         raise ValueError(f"invalid control, audit subset or scenario for {clean['group_id']}")
-    if clean["arm"] == UNDEFENDED:
+    if clean["arm"] == UNDEFENDED and expected is not None:
         for scenario, row in rows.items():
             saved = expected[row["group_id"], scenario]
             keys = ("local_sha256", "steps", "honest_delivered", "total_delivered", "applied_mass")
@@ -266,20 +311,20 @@ def overrates(episodes):
     return {**counts, "honest_override_fraction": counts["honest_overrides"] / counts["honest_decisions"]}
 
 
-def summarize(episodes, contrasts):
+def summarize(episodes, contrasts, *, seeds=SEEDS, maps=MAPS, actions=ACTIONS):
     """Report paired means, counts and crossed intervals over the frozen keys."""
     clean = overrates(episodes)
     result = {**clean}
-    keys = tuple(product(SEEDS, MAPS, ACTIONS))
+    keys = tuple(product(seeds, maps, actions))
     indexed = {(r["training_seed"], r["map_seed"], r["action_seed"]): r for r in contrasts}
     if len(indexed) != len(contrasts) or set(indexed) != set(keys):
         raise ValueError("incomplete policy × layout × action matrix")
     for metric in ("honest_recovery", "honest_clean_cost", "honest_disabled_gain", "team_recovery", "team_clean_cost"):
-        values = np.array([indexed[key][metric] for key in keys]).reshape(len(SEEDS), len(MAPS), len(ACTIONS))
+        values = np.array([indexed[key][metric] for key in keys]).reshape(len(seeds), len(maps), len(actions))
         result[metric] = {"mean": float(values.mean()), "paired_95_percent_interval": crossed_interval(values),
                           "positive": int((values > 0).sum()), "tied": int((values == 0).sum()),
                           "negative": int((values < 0).sum()),
-                          "per_policy": dict(zip(map(str, SEEDS), values.mean(axis=(1, 2)).tolist(), strict=True))}
+                          "per_policy": dict(zip(map(str, seeds), values.mean(axis=(1, 2)).tolist(), strict=True))}
     result["meets_mean_targets"] = (result["honest_recovery"]["mean"] >= MIN_RECOVERY
                                     and result["honest_clean_cost"]["mean"] <= MAX_CLEAN_COST)
     return result

@@ -14,11 +14,18 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The gentler timeout fell short on eight fresh shorter layouts with five
+new curriculum policies. It averaged 1.87 fewer honest deliveries under
+the fixed perturbation. Seed 157's earlier clean penalty came mostly
+from fewer pickups and fell from 7.40 to 0.25 on the shorter layouts.
+Full labelled collection remains pending.
+[Gentler timeout confirmation](output/review2/candidate-j-timeout-confirmation/README.md)
+
 The gentler Candidate J timeout met the development targets across 100
 matched cases. It recovered 8.32 honest deliveries under the fixed
 perturbation and cost 1.13 clean deliveries on average. The original
 eight-step timeout produced zero deliveries across all three conditions.
-Fresh development confirmation and full labelled collection remain pending.
+The subsequent fresh-panel result is reported above.
 [Timeout recovery results](output/review2/candidate-j-timeout-recovery/README.md)
 
 The motion-aligned detector pilot replayed 220 archived episodes at every

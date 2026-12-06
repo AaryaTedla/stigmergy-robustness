@@ -92,6 +92,25 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J gentle timeout confirmation — 2026-12-07
+
+- [Decision 0034](decisions/0034-candidate-j-timeout-confirmation.md)
+  trained five new full-input curriculum policies and evaluated 720
+  episodes on eight new 12×12 layouts at nest distances 10 and 11.
+  The original layout and profile reservations remain sealed.
+- The gentler rule averaged −1.87 honest deliveries recovered
+  (exploratory 95% interval [−7.15, +2.42]) and +2.26 clean honest
+  deliveries. It fell short of the recovery gate. Undefended PPO
+  still lost 23.40 honest deliveries under the fixed perturbation.
+- Seed 157's original 148-delivery clean loss across 20 cases
+  reconciled to 139 fewer honest pickups and nine more unfinished
+  trips. Suppressing the first override recovered 0.95 deliveries
+  per case. On the shorter panel the clean cost fell to 0.25.
+- Reproduced the fresh evaluation files and seed 157 case table.
+  All 220 pinned tests passed. Full labelled collection, learned
+  mitigation and held-out evaluation remain pending.
+  [Fresh results and audit](../output/review2/candidate-j-timeout-confirmation/README.md)
+
 ### Candidate J timeout recovery pilot — 2026-12-07
 
 - [Decision 0033](decisions/0033-candidate-j-timeout-recovery.md)
