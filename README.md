@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+Candidate J’s exposure preflight verified decision-time observation parity
+on 300 saved episodes. The proposed detector split has 48 training,
+12 validation and 12 reserved final physical layouts. A labelled pilot
+with benign controls remains the next dataset milestone.
+[Exposure and split preflight](output/review2/candidate-j-exposure-preflight/README.md)
+
 The fixed simulator benchmark passed the delivery-harm gate for the frozen
 curriculum policies. Mean honest delivery loss was 22.03 across 100 matched
 families. Detector dataset preparation still requires validated labels and

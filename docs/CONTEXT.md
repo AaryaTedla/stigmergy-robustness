@@ -92,6 +92,19 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J exposure and split preflight — 2026-12-06
+
+- [Decision 0028](decisions/0028-candidate-j-exposure-preflight.md)
+  replayed 300 saved traces with the same pre-action observations and
+  terminal deliveries. The attributable component stayed within the
+  visible food component. It was positive in 100/100 perturbed episodes
+  and in 0/200 controls. Counts for 0.005, 0.01 and 0.02 are diagnostic.
+- The proposed layout split covers 48 training, 12 validation and
+  the same 12 reserved final layouts, with all aliases grouped. The
+  clean and delivery-harm gates have passed. A labelled pilot with
+  a frozen exposure rule and benign scenarios precedes bulk corpus
+  generation. [Exposure and split audit](../output/review2/candidate-j-exposure-preflight/README.md)
+
 ### Frozen curriculum policy benchmark — 2026-12-06
 
 - [Decision 0027](decisions/0027-candidate-j-frozen-curriculum-benchmark.md)

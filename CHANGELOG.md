@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J dataset exposure preflight — 2026-12-06
+
+- Replayed all 300 accepted benchmark traces and verified pre-action
+  observation parity and terminal deliveries. Source attribution was
+  present in all 100 perturbed episodes and zero of 200 control episodes.
+- Drafted a physical-layout grouping for 48 training, 12 validation and
+  12 reserved final layouts. Exposure cutoffs remain illustrative,
+  pending the labelled pilot with benign controls.
+
 ### Frozen curriculum policy benchmark — 2026-12-06
 
 - Reused the published fixed simulator benchmark with the five verified

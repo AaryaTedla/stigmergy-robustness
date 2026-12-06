@@ -1,0 +1,51 @@
+{
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "benchmark_result_sha256": "635b3f45d2a6c9b6f0de74aa5707caca3a95679cf84d7ea4516895986c727d3e",
+  "decision_sha256": "8aebc24a1b1f7736f26275e6251666efd23920e56f02d2829ba34350d3a17e1b",
+  "audit_runner_sha256": "88435a9f86393fad05ab99a56bcb87e37f7cb7a7e2e6833f9eb2ff866b16fa31",
+  "illustrative_cutoffs": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "totals": {
+    "clean": {
+      "episodes": 100,
+      "episodes_with_exposure": 0,
+      "world_steps": 98247,
+      "honest_pre_action_crops": 294741,
+      "positive_source_crops": 0,
+      "crops_at_least_0.005": 0,
+      "crops_at_least_0.010": 0,
+      "crops_at_least_0.020": 0
+    },
+    "injection_disabled": {
+      "episodes": 100,
+      "episodes_with_exposure": 0,
+      "world_steps": 98247,
+      "honest_pre_action_crops": 294741,
+      "positive_source_crops": 0,
+      "crops_at_least_0.005": 0,
+      "crops_at_least_0.010": 0,
+      "crops_at_least_0.020": 0
+    },
+    "attacked": {
+      "episodes": 100,
+      "episodes_with_exposure": 100,
+      "world_steps": 102522,
+      "honest_pre_action_crops": 307566,
+      "positive_source_crops": 300633,
+      "crops_at_least_0.005": 298259,
+      "crops_at_least_0.010": 297658,
+      "crops_at_least_0.020": 296738
+    }
+  },
+  "partition_counts": {
+    "validation": 12,
+    "final_reserved": 12,
+    "train": 48
+  },
+  "dataset_split_status": "proposed",
+  "final_label_definition": "pending",
+  "detector_dataset_ready": false
+}
