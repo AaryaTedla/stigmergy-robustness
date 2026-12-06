@@ -1,0 +1,16 @@
+cohort,rule,stratum,decisions,alarms
+fit,pooled,legitimate_saturation,3832,3832
+fit,pooled,nest_crowding,832,558
+fit,pooled,depleted_patch_revisit,2024,2022
+fit,phase_fit,legitimate_saturation,3832,3832
+fit,phase_fit,nest_crowding,832,558
+fit,phase_fit,depleted_patch_revisit,2024,2022
+validation,pooled,legitimate_saturation,15763,15763
+validation,pooled,nest_crowding,686,473
+validation,pooled,depleted_patch_revisit,1368,1361
+validation,phase_fit,legitimate_saturation,15763,15763
+validation,phase_fit,nest_crowding,686,473
+validation,phase_fit,depleted_patch_revisit,1368,1361
+validation,matched_validation_diagnostic,legitimate_saturation,15763,15763
+validation,matched_validation_diagnostic,nest_crowding,686,473
+validation,matched_validation_diagnostic,depleted_patch_revisit,1368,1361

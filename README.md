@@ -14,6 +14,14 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+On the same 195 matched families, before-pickup and after-delivery
+timeout variants recovered 3.71 and 2.19 mean honest deliveries.
+The alarm-gated rule recovered 5.49 with an interval spanning zero.
+Search/carry thresholds preserved exposure coverage and left
+legitimate saturation alarms unchanged. Full labelled collection
+remains pending.
+[Phase and alarm comparison](output/review2/candidate-j-timeout-phases/README.md)
+
 The recovery audit traced seed 277's shorter-layout loss primarily
 to fewer repeated pickups. Seed 297 supplied 616 of 966 net recovered
 deliveries. A local progress requirement greatly reduced legitimate

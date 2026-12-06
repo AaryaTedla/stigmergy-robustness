@@ -92,6 +92,23 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J phase timeout and alarm calibration — 2026-12-07
+
+- [Decision 0040](decisions/0040-candidate-j-timeout-phase-and-alarm-calibration.md)
+  replayed 1,755 new phase and alarm-gated timeout episodes over all
+  195 matched development families. Before-pickup-only recovered
+  3.71 and after-delivery-only 2.19 honest deliveries on average.
+- The alarm-gated full timeout recovered 5.49 honest deliveries
+  with a clean cost of −0.90. Its paired recovery interval
+  [−2.42, +14.07] spans zero, so it fell short of the gate.
+- Training-fitted search and carry thresholds retained exposure
+  coverage, saved one clean alarm decision, added one clean burst
+  and left all 15,763 legitimate saturation alarms in place.
+- The 135-episode phase repeat and both alarm executions
+  reproduced exactly. All 226 pinned tests passed. Full labelled
+  collection remains pending.
+  [Phase results and next experiment](../output/review2/candidate-j-timeout-phases/README.md)
+
 ### Candidate J recovery and legitimate-trail alarm audit — 2026-12-07
 
 - [Decision 0039](decisions/0039-candidate-j-recovery-and-alarm-audit.md)

@@ -4,6 +4,16 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J phase timeout and alarm calibration — 2026-12-07
+
+- Compared phase-specific and alarm-gated timeouts on the same 195
+  matched cases. The alarm-gated rule met the mean target and fell
+  short of the recovery uncertainty gate.
+- Calibrated search/carry thresholds at matched exposure coverage.
+  Legitimate saturation alarms stayed at 15,763 in validation.
+- Verified 1,755 new episodes, reproduced a 135-episode shard and
+  the alarm results, and passed 226 tests.
+
 ### Candidate J recovery and legitimate-trail alarm audit — 2026-12-07
 
 - Verified 351 perturbed trajectories and reconciled timeout recovery

@@ -1,0 +1,67 @@
+{
+  "decision_sha256": "91ce6d6ac6833e6911078487bf9a9ec298e02c07a3d96067dfd1bb33db867173",
+  "runner_sha256": "d4f58dc840588a3d504e86cf7180ef8de088e9e410d0041a4a58955d5192c1c4",
+  "rollout_sha256": "0264bfc422a6fa333daacff544e4b404919a7e9c5c0514ff7cadc5ab72602096",
+  "training_protocol_sha256": "57f9e7f34c143f56f28907a2f3ef8f98c3601b5506766c206821a8bc3e93d8b2",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "reference_checksums_sha256": "5c0f1419287796d11a81ae5419e84b4c7fa468bf286fbdf91fdf3d811d5e9897",
+  "strength_model_sha256": "8b5abdef8ad96afe703891bce63af933128a3eb79e2edae51ee0935f90be8d58",
+  "visible_strength_cutoff": 0.1771447358463918,
+  "checkpoints": {
+    "257": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101704,
+        "medium": 101968,
+        "target": 237564,
+        "late_medium": 58988
+      },
+      "parameter_sha256": "728ea90b5740386567d3e4c6d89d9fe430e4377f1d2647963e902b80452f95b5",
+      "file_sha256": "1afcdeaae520082098b56a23ac41e4eb8f2c1c0eca5346c534d7b9cf8fe7bcaf"
+    },
+    "267": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100464,
+        "medium": 100776,
+        "target": 245424,
+        "late_medium": 53560
+      },
+      "parameter_sha256": "9874dbd471c0f2a33ca6159c1f82827c255e96f4d553cbced911d25662b562cc",
+      "file_sha256": "fe7d4cda5c003c13f351a3d928af90fa47b0223dc52e162205e07c4d354cfb83"
+    },
+    "277": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100628,
+        "medium": 100628,
+        "target": 235332,
+        "late_medium": 63636
+      },
+      "parameter_sha256": "f7046c3c6a9fb1c28bfd446d700e953739686af22a836140c33658b1caa810b1",
+      "file_sha256": "b3098cfc4d27ecc456b5ec731eb175d193199958d6b413a596f899bf6c47b1fd"
+    },
+    "287": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101720,
+        "medium": 100456,
+        "target": 230372,
+        "late_medium": 67676
+      },
+      "parameter_sha256": "d1a11d370c236820b4a8390f983d76022a09549f3a405ff7c00dbfdc72ec784e",
+      "file_sha256": "ea01bd630e7d2074ed0bebf887d3187763b53a96bb4b528f9c72541038801945"
+    },
+    "297": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100828,
+        "medium": 104184,
+        "target": 235056,
+        "late_medium": 60156
+      },
+      "parameter_sha256": "a0a89a91aa3c756ec15d02101ef52e2c2638b41917600f6a8480a47a5e8226e8",
+      "file_sha256": "c25c7529746dfd4ecda9203f48b7dc957775d6e232cba90be8ae1f6b8fbae8e7"
+    }
+  }
+}

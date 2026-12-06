@@ -1,0 +1,11 @@
+{
+  "phase_thresholds_qualified": false,
+  "training_grid": {
+    "search_cutoffs_checked": 53,
+    "coverage_feasible_cutoffs": 4
+  },
+  "held_out_diagnostic_grid": {
+    "search_cutoffs_checked": 62,
+    "coverage_feasible_cutoffs": 10
+  }
+}
