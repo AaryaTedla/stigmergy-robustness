@@ -1,0 +1,505 @@
+{
+  "sampled": {
+    "seed-107_control_full": {
+      "episodes": 24,
+      "mean_deliveries": 0.0,
+      "completions": 0,
+      "pickups": 1
+    },
+    "seed-107_control_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 53.083333333333336,
+      "completions": 0,
+      "pickups": 24
+    },
+    "seed-107_boundary_mask_full": {
+      "episodes": 24,
+      "mean_deliveries": 74.83333333333333,
+      "completions": 2,
+      "pickups": 24
+    },
+    "seed-107_boundary_mask_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 71.91666666666667,
+      "completions": 8,
+      "pickups": 23
+    },
+    "seed-117_control_full": {
+      "episodes": 24,
+      "mean_deliveries": 87.66666666666667,
+      "completions": 21,
+      "pickups": 24
+    },
+    "seed-117_control_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 32.375,
+      "completions": 3,
+      "pickups": 23
+    },
+    "seed-117_boundary_mask_full": {
+      "episodes": 24,
+      "mean_deliveries": 62.25,
+      "completions": 12,
+      "pickups": 20
+    },
+    "seed-117_boundary_mask_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 59.0,
+      "completions": 6,
+      "pickups": 24
+    },
+    "seed-127_control_full": {
+      "episodes": 24,
+      "mean_deliveries": 0.0,
+      "completions": 0,
+      "pickups": 0
+    },
+    "seed-127_control_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 54.583333333333336,
+      "completions": 9,
+      "pickups": 24
+    },
+    "seed-127_boundary_mask_full": {
+      "episodes": 24,
+      "mean_deliveries": 0.0,
+      "completions": 0,
+      "pickups": 8
+    },
+    "seed-127_boundary_mask_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 83.375,
+      "completions": 6,
+      "pickups": 24
+    },
+    "seed-137_control_full": {
+      "episodes": 24,
+      "mean_deliveries": 85.29166666666667,
+      "completions": 14,
+      "pickups": 24
+    },
+    "seed-137_control_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 85.04166666666667,
+      "completions": 6,
+      "pickups": 24
+    },
+    "seed-137_boundary_mask_full": {
+      "episodes": 24,
+      "mean_deliveries": 71.20833333333333,
+      "completions": 16,
+      "pickups": 20
+    },
+    "seed-137_boundary_mask_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 86.58333333333333,
+      "completions": 10,
+      "pickups": 24
+    },
+    "seed-147_control_full": {
+      "episodes": 24,
+      "mean_deliveries": 66.5,
+      "completions": 12,
+      "pickups": 22
+    },
+    "seed-147_control_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 75.95833333333333,
+      "completions": 8,
+      "pickups": 24
+    },
+    "seed-147_boundary_mask_full": {
+      "episodes": 24,
+      "mean_deliveries": 99.95833333333333,
+      "completions": 23,
+      "pickups": 24
+    },
+    "seed-147_boundary_mask_no_pheromone": {
+      "episodes": 24,
+      "mean_deliveries": 84.54166666666667,
+      "completions": 6,
+      "pickups": 24
+    }
+  },
+  "deterministic": {
+    "seed-107_control_full": {
+      "episodes": 8,
+      "mean_deliveries": 0.0,
+      "completions": 0,
+      "pickups": 0
+    },
+    "seed-107_control_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 13.5,
+      "completions": 0,
+      "pickups": 2
+    },
+    "seed-107_boundary_mask_full": {
+      "episodes": 8,
+      "mean_deliveries": 69.375,
+      "completions": 4,
+      "pickups": 8
+    },
+    "seed-107_boundary_mask_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 68.875,
+      "completions": 5,
+      "pickups": 6
+    },
+    "seed-117_control_full": {
+      "episodes": 8,
+      "mean_deliveries": 87.125,
+      "completions": 6,
+      "pickups": 7
+    },
+    "seed-117_control_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 0.0,
+      "completions": 0,
+      "pickups": 0
+    },
+    "seed-117_boundary_mask_full": {
+      "episodes": 8,
+      "mean_deliveries": 62.5,
+      "completions": 5,
+      "pickups": 5
+    },
+    "seed-117_boundary_mask_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 44.0,
+      "completions": 3,
+      "pickups": 4
+    },
+    "seed-127_control_full": {
+      "episodes": 8,
+      "mean_deliveries": 0.0,
+      "completions": 0,
+      "pickups": 0
+    },
+    "seed-127_control_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 56.375,
+      "completions": 4,
+      "pickups": 5
+    },
+    "seed-127_boundary_mask_full": {
+      "episodes": 8,
+      "mean_deliveries": 0.0,
+      "completions": 0,
+      "pickups": 2
+    },
+    "seed-127_boundary_mask_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 62.75,
+      "completions": 3,
+      "pickups": 7
+    },
+    "seed-137_control_full": {
+      "episodes": 8,
+      "mean_deliveries": 61.625,
+      "completions": 3,
+      "pickups": 8
+    },
+    "seed-137_control_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 81.625,
+      "completions": 5,
+      "pickups": 8
+    },
+    "seed-137_boundary_mask_full": {
+      "episodes": 8,
+      "mean_deliveries": 42.75,
+      "completions": 1,
+      "pickups": 4
+    },
+    "seed-137_boundary_mask_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 86.0,
+      "completions": 5,
+      "pickups": 8
+    },
+    "seed-147_control_full": {
+      "episodes": 8,
+      "mean_deliveries": 75.0,
+      "completions": 6,
+      "pickups": 6
+    },
+    "seed-147_control_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 63.0,
+      "completions": 4,
+      "pickups": 8
+    },
+    "seed-147_boundary_mask_full": {
+      "episodes": 8,
+      "mean_deliveries": 100.0,
+      "completions": 8,
+      "pickups": 8
+    },
+    "seed-147_boundary_mask_no_pheromone": {
+      "episodes": 8,
+      "mean_deliveries": 85.5,
+      "completions": 5,
+      "pickups": 8
+    }
+  },
+  "random": {
+    "episodes": 24,
+    "mean_deliveries": 2.4166666666666665,
+    "completions": 0,
+    "pickups": 24
+  },
+  "paired_mean_gain": 13.758333333333333,
+  "paired_gain_95_percent_interval": [
+    -21.116666666666667,
+    48.99187499999998
+  ],
+  "per_seed_gain": {
+    "107": 74.83333333333333,
+    "117": -25.416666666666668,
+    "127": 0.0,
+    "137": -14.083333333333334,
+    "147": 33.458333333333336
+  },
+  "positive_gain_seeds": 2,
+  "gain_gate": false,
+  "pickup_gate": false,
+  "full_beats_masked": false,
+  "full_beats_random": false,
+  "confirmation_passed": false,
+  "episodes": 664,
+  "protocol_sha256": "85ad3b329cd6304f48c0c5d39d4992d0b2fcdf0f7f6def14912541e3051b6d96",
+  "analyzer_sha256": "2e534eccb02964c17978da654f4c63fb8fa04f29f16f4d4561e5b29317796118",
+  "checkpoints": {
+    "seed-107_control_full": {
+      "path": "training/seed-107_control_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "3cb7f5400dd4d6598d06bbebb030f50e36318c6da19a0951bb1ae76c3813f933",
+      "parameter_sha256": "00b7d42a64a0da81bdee9082c89a450e45c916d7ff584514ed9b17d01eaa9946",
+      "initial_parameter_sha256": "73837322f75678ac23b0284113bc00ea724a36259038e9fd44113ec9d103f4ac",
+      "file_metadata_sha256": {
+        "summary.json": "e3b6fbc18402d1086a7f39ebfcae59c202b3829f43004f2e6e84e499415f8d23",
+        "manifest.json": "7be387bc87473b73f0861faa01c9d19c02398f286827257dd8fa2afd53f97a14"
+      },
+      "episodes_sha256": "1fc2f2f53f5359a0a0a84206e688845265f9a09bfbb659608b84dce9d9f05cbc"
+    },
+    "seed-107_control_no_pheromone": {
+      "path": "training/seed-107_control_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "99ddea3015145bebb252b75d3fea4a2c7a7ea127a8724c7e22e4805b83fb8ddf",
+      "parameter_sha256": "b3c0a57a2884eb17faf7542b31fca50a2e55d0f9c9b65d90e9a2b615f8ee598c",
+      "initial_parameter_sha256": "73837322f75678ac23b0284113bc00ea724a36259038e9fd44113ec9d103f4ac",
+      "file_metadata_sha256": {
+        "summary.json": "a84b02b408d303810b0e968405cf5857c54da7d87227d16d02950df2418a3556",
+        "manifest.json": "b2170eb98517368869e020fde1ad175c969401f6ab55dab0ef45a01dd004b779"
+      },
+      "episodes_sha256": "6b72358355290a2fae5c219b5e7314c0d31d0d1db0a9a0a082feb27d9f5c8cf3"
+    },
+    "seed-107_boundary_mask_full": {
+      "path": "training/seed-107_boundary_mask_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "f891ab573bcd968c0d5bcf13b72ac658ed50f96252a3c1475cdc989090a85652",
+      "parameter_sha256": "a451489ffa86253a331d2371f454d317b124aa94663f02afca3859b993b4c421",
+      "initial_parameter_sha256": "73837322f75678ac23b0284113bc00ea724a36259038e9fd44113ec9d103f4ac",
+      "file_metadata_sha256": {
+        "training.json": "86d555635da66afb73d7647fcc28cf67f9e1eb1abc55d8e94725ca26fee6946e"
+      },
+      "episodes_sha256": "28190cd0a032245ae226f05b8e853c9950735c0c101b367bc13a6f690259a01c"
+    },
+    "seed-107_boundary_mask_no_pheromone": {
+      "path": "training/seed-107_boundary_mask_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "b7359283cdd19a468d266f8bf3f64607f59b53f3ceec8961b8af03e736af83f6",
+      "parameter_sha256": "9a3be3e93d37d18a64f7d5b93e6ced404ad43a470d43689e5b4cf0ebf07456a8",
+      "initial_parameter_sha256": "73837322f75678ac23b0284113bc00ea724a36259038e9fd44113ec9d103f4ac",
+      "file_metadata_sha256": {
+        "training.json": "c928b60164792bbcacbcad0c339f915ecc0306123349fa2be48ee420bc3c888d"
+      },
+      "episodes_sha256": "0ad1f03ec9bc8f98b977dd308e7ab71b0cc750263fffbf8776e133186c1e3e32"
+    },
+    "seed-117_control_full": {
+      "path": "training/seed-117_control_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "7a15ab0cd6683363b13181e96b3b42a4fa27c3160b77ae53e59b02f132602929",
+      "parameter_sha256": "26317ecc8426c9791e5d7e47398a1d7aa2950e66282b426ca67a815447c6914a",
+      "initial_parameter_sha256": "999c66c317efef20f3bab1b2bc515f7941ff980f674514b7347b36add02eff42",
+      "file_metadata_sha256": {
+        "summary.json": "55449ca73936656a0db897ab06e25f50f3e058d553855a0ae5424c2c1a7fa89b",
+        "manifest.json": "5b8bfcd455a87905bbd6a2d6b52857b7cce241e876af1367b3b062432c54b8bd"
+      },
+      "episodes_sha256": "8a4e7a9632c5f818f0f67c84cc4f94383deb569411a3cab90b209ef614629dee"
+    },
+    "seed-117_control_no_pheromone": {
+      "path": "training/seed-117_control_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "7ac6394189a02b7df9482184d27fd51d9bb03fcd24773a9e5bb36363e97b2306",
+      "parameter_sha256": "a8b0aee826e219cefd1277bcda0d3476111fa5795425d72931442d74b3ff8b78",
+      "initial_parameter_sha256": "999c66c317efef20f3bab1b2bc515f7941ff980f674514b7347b36add02eff42",
+      "file_metadata_sha256": {
+        "summary.json": "033c1c9faad5f7edbc8b30abcc137a06c2f6a56cc5a9476aec79e237a5c0b4c0",
+        "manifest.json": "4c8446c3b53acb49762afe4a6029f7586c0e46824616ec7590435a5a1a28cc37"
+      },
+      "episodes_sha256": "736f62263ffe490d666d4409d4e9af0beb4c884affc709cdf33315cb4af06a44"
+    },
+    "seed-117_boundary_mask_full": {
+      "path": "training/seed-117_boundary_mask_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "248185d8f24710df34f3641896b4f9a70046a404078289f964eb2675e6f80977",
+      "parameter_sha256": "30a4345f566d50237491af95b36d182be5934b4d6367bf83be390b2868a4b8ab",
+      "initial_parameter_sha256": "999c66c317efef20f3bab1b2bc515f7941ff980f674514b7347b36add02eff42",
+      "file_metadata_sha256": {
+        "training.json": "cb0ee4c685ae2fc43f6871c81c854d874689ef87cd64cf06e893add884654b5e"
+      },
+      "episodes_sha256": "8c8de0a75817e9499a3bd793211f04d7ebaf75ed68880dc5cb6d36c76ccef416"
+    },
+    "seed-117_boundary_mask_no_pheromone": {
+      "path": "training/seed-117_boundary_mask_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "3acf7743264a1906debddb16ac27e839037e1079d568f02c9e9cfc2a234cc4a0",
+      "parameter_sha256": "52682fffc9060408ae53a313bfed8e9c6a7adfc430b75f676720eb23f151ae58",
+      "initial_parameter_sha256": "999c66c317efef20f3bab1b2bc515f7941ff980f674514b7347b36add02eff42",
+      "file_metadata_sha256": {
+        "training.json": "b75f086385736d14a4f7868b3f0867c59b09117206f29d37192f44d531ab8380"
+      },
+      "episodes_sha256": "af57aa611a3c95929bb6f224e9b03b07728319509d49777d3833e2413a40a0e6"
+    },
+    "seed-127_control_full": {
+      "path": "training/seed-127_control_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "ed6a2f91afb7c30247f9e271788523cc82ad8393af9bf0d170ace22b44bb2346",
+      "parameter_sha256": "5e5f7515c33ff37221fd129ce15d684000bb43b9fcc14163471566d988b79deb",
+      "initial_parameter_sha256": "f1fd603c48ed89da5afe333c5e4ed9ede5cef51cb31e84b63e86260fcd172648",
+      "file_metadata_sha256": {
+        "summary.json": "f546875f0f1f589fbbb5dbcbe57aca3914bb5fb393a0e74f5baeb8259dec532f",
+        "manifest.json": "e04748ee341ed06593b99e5e04cc13a5fbaba558b66ddddbfa8bf1751ef25664"
+      },
+      "episodes_sha256": "98c45dd293334bae9995290e3860aec34097450361279e1f09301f7489486b31"
+    },
+    "seed-127_control_no_pheromone": {
+      "path": "training/seed-127_control_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "68bbadae005f1dc524c00c68cb172dcb852fc8437853ee409d0cdc9909cbbb6f",
+      "parameter_sha256": "d230641c1bdfef98b10f98e95a3fff22253badf78348c0266e14bad726743bac",
+      "initial_parameter_sha256": "f1fd603c48ed89da5afe333c5e4ed9ede5cef51cb31e84b63e86260fcd172648",
+      "file_metadata_sha256": {
+        "summary.json": "80802d6ac2c44e8b35b607c0c987c0ce8e633d4d4d04437d832d92cb680c56ad",
+        "manifest.json": "e480a847f06733fbdecc593e814dfb6e4693896905b6d3dab6ffcaad0d211525"
+      },
+      "episodes_sha256": "67c5e85f13c98b6ef22d31e587f24c6c25501c4cf3d543d5a233e95bf4d7ffe5"
+    },
+    "seed-127_boundary_mask_full": {
+      "path": "training/seed-127_boundary_mask_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "ea6f5caa19f54c12c11d5dafe205a670f5b724f1697430b8625f6516abc2242e",
+      "parameter_sha256": "fe38c58bce75b00836a1ad99d2d882ab15eb0447220591a296740b1d890b699e",
+      "initial_parameter_sha256": "f1fd603c48ed89da5afe333c5e4ed9ede5cef51cb31e84b63e86260fcd172648",
+      "file_metadata_sha256": {
+        "training.json": "17c9b0e90d92affbccba29b694fec125d3924460da61e4f0888413680276aee6"
+      },
+      "episodes_sha256": "3e84cb95e968f0455d2811a1dd3d6b9c99087e7896f14f117edd2f0245f06a80"
+    },
+    "seed-127_boundary_mask_no_pheromone": {
+      "path": "training/seed-127_boundary_mask_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "d348e781c54f520836b9687a0ef7ce562469ccb85263f84d9bca8bb09311dabb",
+      "parameter_sha256": "fe473062496a73134dd3963ef303d21f40fd7e7080e5d4bd8b462f49aacab099",
+      "initial_parameter_sha256": "f1fd603c48ed89da5afe333c5e4ed9ede5cef51cb31e84b63e86260fcd172648",
+      "file_metadata_sha256": {
+        "training.json": "f28397907607f2152ccddaf93533be4254233c7a09a53a4d86414035dc76246b"
+      },
+      "episodes_sha256": "d1233bbda112db491679b97594c306fcb359f18d2245b36b4349c62fc0b55a0e"
+    },
+    "seed-137_control_full": {
+      "path": "training/seed-137_control_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "118394bc6bf4abd2c6b2aa00faa1467b14bbe14890190744316c9646c0679d4c",
+      "parameter_sha256": "8655337577f905a88d107109194b14685e7f65c00f09f1a04fe3428175aa489a",
+      "initial_parameter_sha256": "9a6c80dab005b23852b59561543710130aa63403c9a1150db5ddad2301edf3d3",
+      "file_metadata_sha256": {
+        "summary.json": "0717d836cf938d7f8c64d6a8d0da4bb875f2b0820d258dd1256027e304629bc2",
+        "manifest.json": "d3eff1716722df1e410c24a32949cf9853b1c93053ae7901c7b614af062f72e6"
+      },
+      "episodes_sha256": "c9641439d51720c4f8b85723c9080981031be85a1c341b4db61f123594fb63fa"
+    },
+    "seed-137_control_no_pheromone": {
+      "path": "training/seed-137_control_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "fde7376350d65cd0e796d16ef9b2dd5f9d658d7b94e2a9d6f22f208c024f18ac",
+      "parameter_sha256": "b4c236c7ee4c2ae0f65fc587148f2b19a0f9031e1543bad7bd39ddd52d521f2f",
+      "initial_parameter_sha256": "9a6c80dab005b23852b59561543710130aa63403c9a1150db5ddad2301edf3d3",
+      "file_metadata_sha256": {
+        "summary.json": "30da0b10301580fe0f1612618e0bacfc5f63769a908648f9f1b2d63bf2ca3698",
+        "manifest.json": "c0a2fdf9752b81c5d98fbd816c24ccf505a745f7b43a2815c0730738b4ab47fc"
+      },
+      "episodes_sha256": "12cf0dea4fe84fe80e902621659d2e16e83274f240ff99ca8a4e2950bb2405c1"
+    },
+    "seed-137_boundary_mask_full": {
+      "path": "training/seed-137_boundary_mask_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "6d4df903a88950beb558c1b0b35d6749805ee1a625d702c67b0d90f15ae818ad",
+      "parameter_sha256": "7d44024d0b9af0dfc2010d78a64b87625a7e6ae88cc30ca97a7c65b81f30ef61",
+      "initial_parameter_sha256": "9a6c80dab005b23852b59561543710130aa63403c9a1150db5ddad2301edf3d3",
+      "file_metadata_sha256": {
+        "training.json": "045d44bebc47346d45172f95e2a1ddaaf63ea6f55f77c072d0c8d452d5c4712e"
+      },
+      "episodes_sha256": "6dfab12c0e3202904e3fd0a4d4f99a1c064d1342df506563869e219eac3d4ac3"
+    },
+    "seed-137_boundary_mask_no_pheromone": {
+      "path": "training/seed-137_boundary_mask_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "8bdc669fb5d0f93bc0bd8185b8d0615f29e8cd5e0c95cdf9e72e7ba36f03be34",
+      "parameter_sha256": "d386bcecebd07be922dfec10631f4594d1a3fe69beeac5df38fc5db922461c66",
+      "initial_parameter_sha256": "9a6c80dab005b23852b59561543710130aa63403c9a1150db5ddad2301edf3d3",
+      "file_metadata_sha256": {
+        "training.json": "d2341374f4b68da7ccb2ceb36500003ec38370238f1462caf55b47392dadcf92"
+      },
+      "episodes_sha256": "39bf92a215f5bf472ac44d62f46b581252a3d841181f8221ebbd84cede7ccc86"
+    },
+    "seed-147_control_full": {
+      "path": "training/seed-147_control_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "0ad48d475f6b30174c92a6b60dd473727488f36d539fa8693b7e63aaba6c43a7",
+      "parameter_sha256": "fd71d5ffc9ff2d80250e81e18c5872dbb3d2ac0939574095071e199ba692ede6",
+      "initial_parameter_sha256": "dddd0a6b9217288a21d8388a5a071f0a2ed661ac340c5ea421bdcad1b9d55367",
+      "file_metadata_sha256": {
+        "summary.json": "37344d8932bc5b70174cee38c6ad927cf0c6dd3c2194fb69e23eae70b48cde3a",
+        "manifest.json": "d230f2a96e8f6e4a201860eb692d59a5f999fefa3df419dbdc829f72ba6ffc2e"
+      },
+      "episodes_sha256": "19ef682c4bf683955beb552dd5f1b4eaeb723284a7957444ff3574134d61ac52"
+    },
+    "seed-147_control_no_pheromone": {
+      "path": "training/seed-147_control_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "5f74ac4e3c667a27f217ef3a7045050d9874aa7609187deedec0bc094c883a2e",
+      "parameter_sha256": "b846f0a7431b3cf4d6e78ec40f62b5d5eaa006c9831dde392afc41a217e15422",
+      "initial_parameter_sha256": "dddd0a6b9217288a21d8388a5a071f0a2ed661ac340c5ea421bdcad1b9d55367",
+      "file_metadata_sha256": {
+        "summary.json": "9fd7ec5e3dc7c746213ec945848071d1bee57063f9a1269e46fb980e2ad2434b",
+        "manifest.json": "e9da989af6298961c7e808a1c23fe1d403615aebac0c07671799f9c3da3225bf"
+      },
+      "episodes_sha256": "12099408e2b24d617fd449932045838c3d4d2b1724bde3634acff77493b9629d"
+    },
+    "seed-147_boundary_mask_full": {
+      "path": "training/seed-147_boundary_mask_full/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "5c0dd9100d3195c7ffbeb161b20b2925599064e43f3b1160e2f665ef0189671c",
+      "parameter_sha256": "48cf05783694df7cc95d33fffd2b872ded5adce3e681b1fd470aae552359a97a",
+      "initial_parameter_sha256": "dddd0a6b9217288a21d8388a5a071f0a2ed661ac340c5ea421bdcad1b9d55367",
+      "file_metadata_sha256": {
+        "training.json": "e0a2109997e85e4d6841fe5a3fe7893a3c2a78b188558b00bceb2b579bc869bc"
+      },
+      "episodes_sha256": "113915af77bf84c80ec94d24943c5ec8d4d3767457131976821a9b0e0b63130a"
+    },
+    "seed-147_boundary_mask_no_pheromone": {
+      "path": "training/seed-147_boundary_mask_no_pheromone/attempt-01/policy.zip",
+      "agent_transitions": 300032,
+      "file_sha256": "98096905ec9c1a193b94c3d0f9f7005703658ee23e345e2308cad264263fe606",
+      "parameter_sha256": "93521a8dc98d30cd921bd1e0cc9274a9727f4da0569f061235e3609e7ba1fd18",
+      "initial_parameter_sha256": "dddd0a6b9217288a21d8388a5a071f0a2ed661ac340c5ea421bdcad1b9d55367",
+      "file_metadata_sha256": {
+        "training.json": "6c79c3604bca68c556f6848142d96130370c96f4345445692b4980ec491c5979"
+      },
+      "episodes_sha256": "38c1fdb27b601fb436402aa09ef09c8334dda02ab327e5154d795a023f1b3b6d"
+    }
+  }
+}

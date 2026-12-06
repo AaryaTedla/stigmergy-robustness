@@ -92,6 +92,21 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J boundary-action confirmation — 2026-12-06
+
+- [Decision 0025](decisions/0025-candidate-j-boundary-mask-confirmation.md)
+  verified 20 fresh roundtrips and 664 clean episodes. The eight
+  confirmation layouts were unused in prior training and scoring.
+  The original and treated policies shared initial tensor hashes within
+  each training seed. The pinned suite passed 195 tests.
+- The full-input boundary mask gained 13.76 mean deliveries, with an
+  exploratory interval of [−21.12, +48.99] and positive gains on two
+  of five seeds. The gain, all-seed pickup, masked-policy and random
+  comparison requirements fell short. Seed 127 had eight sampled
+  episodes with pickups and zero deliveries. Boundary masking remains
+  a development result, and detector dataset collection remains pending.
+  [Complete confirmation results](../output/review2/candidate-j-boundary-confirmation/README.md)
+
 ### Candidate J boundary-action screen — 2026-12-06
 
 - [Decision 0024](decisions/0024-candidate-j-boundary-mask-screen.md)

@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J boundary-action confirmation — 2026-12-06
+
+- Trained 20 original and boundary-masked PPO policies on five fresh
+  training seeds. Verified all 664 clean episode keys across eight
+  unused development layouts. The pinned suite passed 195 tests.
+- The confirmation fell short despite a positive mean delivery gain.
+  Seed 127 registered pickups in eight sampled treated episodes and
+  delivered zero food. The report preserves all per-seed comparisons.
+
 ### Candidate J boundary-action screen — 2026-12-06
 
 - Added the opt-in local boundary-action mask for shared PPO and evaluated

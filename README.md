@@ -14,6 +14,11 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+Boundary-action masking fell short on the fresh Candidate J confirmation.
+The mean gain was 13.76 deliveries, with improvement on two of five seeds
+and an exploratory interval from −21.12 to +48.99. Detector data remains
+pending. [Confirmation results](output/review2/candidate-j-boundary-confirmation/README.md)
+
 The Candidate J boundary-action mask passed the clean development screen.
 Full PPO averaged 69.42, 77.56, and 100.00 deliveries on seeds 67, 77,
 and 97. The next decision uses fresh training seeds and unused layouts.
