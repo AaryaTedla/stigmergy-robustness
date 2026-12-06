@@ -92,6 +92,23 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J labelled exposure pilot — 2026-12-06
+
+- [Decision 0029](decisions/0029-candidate-j-labelled-pilot.md) freezes
+  the 1% normalized pre-action source cutoff, causal local features
+  and 48/12/12 physical layout split. The pilot used one unchanged
+  checkpoint on two train and two validation layouts.
+- Verified 12 complete episode replays and 576 windows, including
+  78 positive train and 88 positive validation targets. Four scripted
+  benign controls produced zero positive labels over 1,136 crops.
+  Zero physical layouts and zero exact input windows crossed partitions.
+  A second run reproduced the generated files byte for byte. The pinned
+  suite passed 205 tests.
+- Full development dataset collection can begin under the frozen
+  protocol. Check coverage across the full policy/layout panel
+  and rerun integrity checks before detector fitting. Final reserves
+  remain held out. [Pilot evidence](../output/review2/candidate-j-labelled-pilot/README.md)
+
 ### Candidate J exposure and split preflight — 2026-12-06
 
 - [Decision 0028](decisions/0028-candidate-j-exposure-preflight.md)

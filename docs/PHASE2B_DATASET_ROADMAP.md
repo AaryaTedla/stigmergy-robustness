@@ -5,6 +5,17 @@ architecture and coding roadmap. It distinguishes implemented evidence from
 the planned final dataset and detector work. The current corpus is a verified
 development-only archive, not evidence that a detector or defense works.
 
+## Current collection decision
+
+The later Candidate J curriculum and fixed benchmark passed the clean and
+delivery-harm gates. Decision 0029 froze the 1% pre-action exposure cutoff
+and the 48/12/12 physical layout split. The labelled pilot passed its
+benign-control, temporal-alignment and leakage checks. Full development
+collection can begin. Check per-policy and per-layout coverage, class counts
+and feature isolation before fitting a detector. Keep all 12 reserved final
+layouts and the withheld configuration for final evaluation.
+[Pilot evidence](../output/review2/candidate-j-labelled-pilot/README.md)
+
 ## A. Delta from literature to project deliverable
 
 Existing work already shows that misleading pheromone can disrupt simulated
@@ -77,12 +88,10 @@ Roadmap:
 2. **Completed in this codebase:** tabular agent-step export. It makes the
    local records inspectable in a spreadsheet/dataframe without reading audit
    files, training a model or creating invalid row-level splits.
-3. **Next, needs an accepted decision:** specify and implement a new bounded
-   attack calibration such as decoy or intermittent injection. It must retain
-   the occupied-cell, nonnegative, budgeted threat boundary and matched
-   controls.
-4. **Then:** collect complete episode groups on development and reserved maps;
-   assign grouped train/validation/test partitions before building windows.
+3. **Completed:** verify fixed benchmark harm, freeze the labels and physical
+   split, and check a small pilot with matched episodes and benign controls.
+4. **Next:** collect complete training and validation episode groups under
+   the frozen manifest, then build windows and recheck data integrity.
 5. **Then:** train only local-input detector candidates on training groups;
    select threshold/mitigation on validation groups; report once on held-out
    maps and at least one withheld attack configuration.

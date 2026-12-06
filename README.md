@@ -14,11 +14,16 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+Decision 0029 froze the 1% pre-action exposure rule and the 48/12/12
+physical layout split. The labelled pilot verified 12 episodes and
+576 windows, with zero positive labels in 1,136 benign crops and no
+train/validation layout or exact-window overlap. Full development
+collection can begin. Detector training and final evaluation are pending.
+[Labelled pilot and reproduction](output/review2/candidate-j-labelled-pilot/README.md)
+
 Candidate J’s exposure preflight verified decision-time observation parity
-on 300 saved episodes. The proposed detector split has 48 training,
-12 validation and 12 reserved final physical layouts. A labelled pilot
-with benign controls remains the next dataset milestone.
-[Exposure and split preflight](output/review2/candidate-j-exposure-preflight/README.md)
+on 300 saved episodes and proposed the physical split later frozen in
+Decision 0029. [Exposure and split preflight](output/review2/candidate-j-exposure-preflight/README.md)
 
 The fixed simulator benchmark passed the delivery-harm gate for the frozen
 curriculum policies. Mean honest delivery loss was 22.03 across 100 matched

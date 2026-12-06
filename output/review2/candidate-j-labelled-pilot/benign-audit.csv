@@ -1,0 +1,5 @@
+map_seed,partition,checked_crops,max_legitimate_food,max_local_occupancy,food_depleted,max_normalized_source,positive_crops
+1132,train,304,0.9800000190734863,1.0,True,0.0,0
+1187,train,280,0.9800000190734863,1.0,True,0.0,0
+1000,validation,280,0.9800000190734863,1.0,True,0.0,0
+1001,validation,272,0.9800000190734863,1.0,True,0.0,0

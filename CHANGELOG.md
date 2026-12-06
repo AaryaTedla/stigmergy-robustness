@@ -4,6 +4,16 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J labelled exposure pilot — 2026-12-06
+
+- Froze decision-time source exposure at 1% and the physical layout
+  assignment at 48 train, 12 validation and 12 reserved final.
+- Verified 12 episode replays and 576 causal windows. Measured zero
+  positives in 1,136 benign crops and zero train/validation layout
+  or exact input overlap. All 205 pinned tests passed.
+- Reproduced all generated files byte for byte and cleared the gate
+  for full development dataset collection.
+
 ### Candidate J dataset exposure preflight — 2026-12-06
 
 - Replayed all 300 accepted benchmark traces and verified pre-action

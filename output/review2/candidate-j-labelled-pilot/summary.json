@@ -1,0 +1,79 @@
+{
+  "protocol_sha256": "0a0aecc9fff17fe68b930b924b922735124a5ad4519e1be1b514fd77cbc67064",
+  "runner_sha256": "3fb4bafb4bb33375919bc7888e321ac5233d1751c72616267ecb214074053018",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "checkpoint_file_sha256": "859bef37258d974341d2adc442aae09ceb15171f8f7a994214bad8221a0b2f86",
+  "checkpoint_parameter_sha256": "101633a520802ccbdcf174704541d9ec9b6996a1c2e85ad09820934743a382eb",
+  "partition_layout_counts": {
+    "validation": 12,
+    "final_reserved": 12,
+    "train": 48
+  },
+  "pilot_maps": {
+    "train": [
+      1132,
+      1187
+    ],
+    "validation": [
+      1000,
+      1001
+    ]
+  },
+  "policy_seed": 157,
+  "action_seed": 801,
+  "threshold": 0.01,
+  "prefix_decisions": 128,
+  "window_length": 8,
+  "window_stride": 8,
+  "matched_groups": 4,
+  "episodes": 12,
+  "leakage_checks": {
+    "cross_partition_hashes_before_exclusion": 0,
+    "training_windows_removed": 0,
+    "cross_partition_hashes_after_exclusion": 0,
+    "cross_partition_layouts": 0
+  },
+  "benign_crops": 1136,
+  "benign_positive_crops": 0,
+  "timing_fixture": {
+    "illustrative_normalized_threshold": 0.01,
+    "first_exposed_decision": 1,
+    "first_unexposed_decision_after_exposure": 114,
+    "values": {
+      "clean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "injection_disabled": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attacked": [
+        0.0,
+        0.09799999743700027,
+        0.09604000300168991,
+        0.010198741219937801,
+        0.009994765743613243
+      ]
+    }
+  },
+  "ready_for_full_collection": true,
+  "partitions": {
+    "train": {
+      "windows": 288,
+      "positive": 78,
+      "negative": 210
+    },
+    "validation": {
+      "windows": 288,
+      "positive": 88,
+      "negative": 200
+    }
+  }
+}
