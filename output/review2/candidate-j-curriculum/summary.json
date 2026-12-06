@@ -1,0 +1,1128 @@
+{
+  "clean_confirmation_passed": true,
+  "gates": {
+    "delivery_gain": true,
+    "beat_masked": true,
+    "beat_random": true,
+    "pickup": true,
+    "return": true
+  },
+  "sampled": {
+    "seed-157_direct_full": {
+      "episodes": 20,
+      "mean_deliveries": 88.95,
+      "completion_episodes": 8,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1788,
+      "unit_return_rate": 0.9949664429530202,
+      "median_first_sighting": 23.0,
+      "median_first_pickup": 24.5,
+      "median_first_delivery": 41.5
+    },
+    "seed-157_direct_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 79.95,
+      "completion_episodes": 14,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1600,
+      "unit_return_rate": 0.999375,
+      "median_first_sighting": 17.0,
+      "median_first_pickup": 19.0,
+      "median_first_delivery": 38.0
+    },
+    "seed-157_curriculum_full": {
+      "episodes": 20,
+      "mean_deliveries": 85.5,
+      "completion_episodes": 8,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1719,
+      "unit_return_rate": 0.9947643979057592,
+      "median_first_sighting": 29.0,
+      "median_first_pickup": 31.0,
+      "median_first_delivery": 48.0
+    },
+    "seed-157_curriculum_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 77.5,
+      "completion_episodes": 9,
+      "pickup_episodes": 19,
+      "episodes_with_delivery": 19,
+      "pickup_rate": 0.95,
+      "episode_return_rate": 1.0,
+      "pickups": 1560,
+      "unit_return_rate": 0.9935897435897436,
+      "median_first_sighting": 17,
+      "median_first_pickup": 19,
+      "median_first_delivery": 39
+    },
+    "seed-167_direct_full": {
+      "episodes": 20,
+      "mean_deliveries": 88.35,
+      "completion_episodes": 15,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1770,
+      "unit_return_rate": 0.9983050847457627,
+      "median_first_sighting": 24.5,
+      "median_first_pickup": 26.5,
+      "median_first_delivery": 43.5
+    },
+    "seed-167_direct_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 87.45,
+      "completion_episodes": 12,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1756,
+      "unit_return_rate": 0.9960136674259681,
+      "median_first_sighting": 17.5,
+      "median_first_pickup": 21.0,
+      "median_first_delivery": 40.0
+    },
+    "seed-167_curriculum_full": {
+      "episodes": 20,
+      "mean_deliveries": 99.15,
+      "completion_episodes": 19,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1985,
+      "unit_return_rate": 0.998992443324937,
+      "median_first_sighting": 50.0,
+      "median_first_pickup": 52.0,
+      "median_first_delivery": 70.0
+    },
+    "seed-167_curriculum_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 64.1,
+      "completion_episodes": 0,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1300,
+      "unit_return_rate": 0.9861538461538462,
+      "median_first_sighting": 18.0,
+      "median_first_pickup": 20.0,
+      "median_first_delivery": 37.0
+    },
+    "seed-177_direct_full": {
+      "episodes": 20,
+      "mean_deliveries": 74.85,
+      "completion_episodes": 7,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1528,
+      "unit_return_rate": 0.9797120418848168,
+      "median_first_sighting": 17.0,
+      "median_first_pickup": 19.0,
+      "median_first_delivery": 37.0
+    },
+    "seed-177_direct_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 82.55,
+      "completion_episodes": 4,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1663,
+      "unit_return_rate": 0.9927841250751653,
+      "median_first_sighting": 22.5,
+      "median_first_pickup": 25.0,
+      "median_first_delivery": 41.5
+    },
+    "seed-177_curriculum_full": {
+      "episodes": 20,
+      "mean_deliveries": 99.15,
+      "completion_episodes": 16,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1989,
+      "unit_return_rate": 0.9969834087481146,
+      "median_first_sighting": 17.5,
+      "median_first_pickup": 21.0,
+      "median_first_delivery": 38.0
+    },
+    "seed-177_curriculum_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 86.7,
+      "completion_episodes": 8,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1744,
+      "unit_return_rate": 0.9942660550458715,
+      "median_first_sighting": 22.5,
+      "median_first_pickup": 24.5,
+      "median_first_delivery": 41.0
+    },
+    "seed-187_direct_full": {
+      "episodes": 20,
+      "mean_deliveries": 79.6,
+      "completion_episodes": 15,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1593,
+      "unit_return_rate": 0.9993722536095417,
+      "median_first_sighting": 18.0,
+      "median_first_pickup": 20.0,
+      "median_first_delivery": 39.5
+    },
+    "seed-187_direct_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 79.35,
+      "completion_episodes": 12,
+      "pickup_episodes": 17,
+      "episodes_with_delivery": 17,
+      "pickup_rate": 0.85,
+      "episode_return_rate": 1.0,
+      "pickups": 1600,
+      "unit_return_rate": 0.991875,
+      "median_first_sighting": 17,
+      "median_first_pickup": 19,
+      "median_first_delivery": 37
+    },
+    "seed-187_curriculum_full": {
+      "episodes": 20,
+      "mean_deliveries": 100.0,
+      "completion_episodes": 20,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 2000,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 15.5,
+      "median_first_pickup": 17.5,
+      "median_first_delivery": 35.0
+    },
+    "seed-187_curriculum_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 84.35,
+      "completion_episodes": 8,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1695,
+      "unit_return_rate": 0.9952802359882006,
+      "median_first_sighting": 22.0,
+      "median_first_pickup": 24.5,
+      "median_first_delivery": 41.0
+    },
+    "seed-197_direct_full": {
+      "episodes": 20,
+      "mean_deliveries": 91.15,
+      "completion_episodes": 15,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1831,
+      "unit_return_rate": 0.9956308028399782,
+      "median_first_sighting": 44.5,
+      "median_first_pickup": 46.0,
+      "median_first_delivery": 63.0
+    },
+    "seed-197_direct_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 88.05,
+      "completion_episodes": 1,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1784,
+      "unit_return_rate": 0.9871076233183856,
+      "median_first_sighting": 22.5,
+      "median_first_pickup": 25.0,
+      "median_first_delivery": 42.5
+    },
+    "seed-197_curriculum_full": {
+      "episodes": 20,
+      "mean_deliveries": 99.9,
+      "completion_episodes": 19,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 2000,
+      "unit_return_rate": 0.999,
+      "median_first_sighting": 19.0,
+      "median_first_pickup": 20.0,
+      "median_first_delivery": 38.0
+    },
+    "seed-197_curriculum_no_pheromone": {
+      "episodes": 20,
+      "mean_deliveries": 73.25,
+      "completion_episodes": 3,
+      "pickup_episodes": 20,
+      "episodes_with_delivery": 20,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 1486,
+      "unit_return_rate": 0.9858681022880216,
+      "median_first_sighting": 16.0,
+      "median_first_pickup": 18.0,
+      "median_first_delivery": 35.5
+    }
+  },
+  "deterministic": {
+    "seed-157_direct_full": {
+      "episodes": 5,
+      "mean_deliveries": 75.0,
+      "completion_episodes": 3,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 375,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 22,
+      "median_first_pickup": 24,
+      "median_first_delivery": 41
+    },
+    "seed-157_direct_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 80.0,
+      "completion_episodes": 4,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 400,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 16.0,
+      "median_first_pickup": 18.0,
+      "median_first_delivery": 35.0
+    },
+    "seed-157_curriculum_full": {
+      "episodes": 5,
+      "mean_deliveries": 0.0,
+      "completion_episodes": 0,
+      "pickup_episodes": 0,
+      "episodes_with_delivery": 0,
+      "pickup_rate": 0.0,
+      "episode_return_rate": null,
+      "pickups": 0,
+      "unit_return_rate": null,
+      "median_first_sighting": null,
+      "median_first_pickup": null,
+      "median_first_delivery": null
+    },
+    "seed-157_curriculum_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 79.8,
+      "completion_episodes": 3,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 400,
+      "unit_return_rate": 0.9975,
+      "median_first_sighting": 16.0,
+      "median_first_pickup": 18.0,
+      "median_first_delivery": 35.0
+    },
+    "seed-167_direct_full": {
+      "episodes": 5,
+      "mean_deliveries": 45.8,
+      "completion_episodes": 1,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 229,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 21.0,
+      "median_first_pickup": 23.5,
+      "median_first_delivery": 41.0
+    },
+    "seed-167_direct_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 80.0,
+      "completion_episodes": 4,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 400,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 17.0,
+      "median_first_pickup": 21.0,
+      "median_first_delivery": 38.0
+    },
+    "seed-167_curriculum_full": {
+      "episodes": 5,
+      "mean_deliveries": 100.0,
+      "completion_episodes": 5,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 500,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 81,
+      "median_first_pickup": 82,
+      "median_first_delivery": 100
+    },
+    "seed-167_curriculum_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 79.8,
+      "completion_episodes": 3,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 400,
+      "unit_return_rate": 0.9975,
+      "median_first_sighting": 17.0,
+      "median_first_pickup": 19.0,
+      "median_first_delivery": 36.0
+    },
+    "seed-177_direct_full": {
+      "episodes": 5,
+      "mean_deliveries": 57.2,
+      "completion_episodes": 1,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 298,
+      "unit_return_rate": 0.959731543624161,
+      "median_first_sighting": 17,
+      "median_first_pickup": 19,
+      "median_first_delivery": 37
+    },
+    "seed-177_direct_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 79.8,
+      "completion_episodes": 3,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 400,
+      "unit_return_rate": 0.9975,
+      "median_first_sighting": 20.0,
+      "median_first_pickup": 22.0,
+      "median_first_delivery": 40.0
+    },
+    "seed-177_curriculum_full": {
+      "episodes": 5,
+      "mean_deliveries": 39.2,
+      "completion_episodes": 1,
+      "pickup_episodes": 3,
+      "episodes_with_delivery": 3,
+      "pickup_rate": 0.6,
+      "episode_return_rate": 1.0,
+      "pickups": 202,
+      "unit_return_rate": 0.9702970297029703,
+      "median_first_sighting": 16.0,
+      "median_first_pickup": 46,
+      "median_first_delivery": 64
+    },
+    "seed-177_curriculum_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 90.2,
+      "completion_episodes": 4,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 451,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 22,
+      "median_first_pickup": 24,
+      "median_first_delivery": 41
+    },
+    "seed-187_direct_full": {
+      "episodes": 5,
+      "mean_deliveries": 77.6,
+      "completion_episodes": 3,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 388,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 16.0,
+      "median_first_pickup": 19.0,
+      "median_first_delivery": 36.0
+    },
+    "seed-187_direct_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 80.0,
+      "completion_episodes": 4,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 400,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 16.0,
+      "median_first_pickup": 18.0,
+      "median_first_delivery": 35.0
+    },
+    "seed-187_curriculum_full": {
+      "episodes": 5,
+      "mean_deliveries": 100.0,
+      "completion_episodes": 5,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 500,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 70,
+      "median_first_pickup": 71,
+      "median_first_delivery": 87
+    },
+    "seed-187_curriculum_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 80.0,
+      "completion_episodes": 4,
+      "pickup_episodes": 4,
+      "episodes_with_delivery": 4,
+      "pickup_rate": 0.8,
+      "episode_return_rate": 1.0,
+      "pickups": 400,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 20.0,
+      "median_first_pickup": 22.5,
+      "median_first_delivery": 40.0
+    },
+    "seed-197_direct_full": {
+      "episodes": 5,
+      "mean_deliveries": 100.0,
+      "completion_episodes": 5,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 500,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 78,
+      "median_first_pickup": 80,
+      "median_first_delivery": 96
+    },
+    "seed-197_direct_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 85.6,
+      "completion_episodes": 3,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 428,
+      "unit_return_rate": 1.0,
+      "median_first_sighting": 22,
+      "median_first_pickup": 25,
+      "median_first_delivery": 41
+    },
+    "seed-197_curriculum_full": {
+      "episodes": 5,
+      "mean_deliveries": 39.6,
+      "completion_episodes": 0,
+      "pickup_episodes": 5,
+      "episodes_with_delivery": 5,
+      "pickup_rate": 1.0,
+      "episode_return_rate": 1.0,
+      "pickups": 202,
+      "unit_return_rate": 0.9801980198019802,
+      "median_first_sighting": 15,
+      "median_first_pickup": 17,
+      "median_first_delivery": 34
+    },
+    "seed-197_curriculum_no_pheromone": {
+      "episodes": 5,
+      "mean_deliveries": 0.0,
+      "completion_episodes": 0,
+      "pickup_episodes": 0,
+      "episodes_with_delivery": 0,
+      "pickup_rate": 0.0,
+      "episode_return_rate": null,
+      "pickups": 0,
+      "unit_return_rate": null,
+      "median_first_sighting": null,
+      "median_first_pickup": null,
+      "median_first_delivery": null
+    }
+  },
+  "random": {
+    "episodes": 20,
+    "mean_deliveries": 2.55,
+    "completion_episodes": 0,
+    "pickup_episodes": 20,
+    "episodes_with_delivery": 19,
+    "pickup_rate": 1.0,
+    "episode_return_rate": 0.95,
+    "pickups": 94,
+    "unit_return_rate": 0.5425531914893617,
+    "median_first_sighting": 130.5,
+    "median_first_pickup": 199.0,
+    "median_first_delivery": 550
+  },
+  "paired_gain": 12.16,
+  "paired_95_percent_interval": [
+    0.25,
+    30.36024999999998
+  ],
+  "positive_seed_count": 4,
+  "per_seed_gain": {
+    "157": -3.45,
+    "167": 10.8,
+    "177": 24.3,
+    "187": 20.4,
+    "197": 8.75
+  },
+  "episodes": 520,
+  "protocol_sha256": "d45f6e0ec06433e02217e64da4dc2f6dc348ae1accefba1ac4d5a19b64b5e914",
+  "analyzer_sha256": "bf1a71bf858fb59e7d10e7ef7749109f51beab583aaa1fdfba779800e111b0dd",
+  "checkpoints": {
+    "seed-157_direct_full": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "584a0e6b5e5b8387b2ae4e7bfea5132e24034aafb4208fb736c9a841fd1eaa6b",
+      "initial_parameter_sha256": "7db3f236f90c0a6dec162ed3210a01212652abd3a7c24aab66a206a9376e0e16",
+      "parameter_sha256": "f03c988e319b83e89782a99d57897fc2b0b1afddce174cf94eebb79a6d6c5cb3",
+      "elapsed_seconds": 162.01472965604626,
+      "path": "training/seed-157_direct_full/attempt-01/policy.zip",
+      "episodes_sha256": "eadfba002b6e0c816d34eb2c082cf5a89f70635c4c2ac74e4f3a99705e56dab7"
+    },
+    "seed-157_direct_no_pheromone": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "1ce72d9aa4f8ad27bbd0554d7d7be9d7c5a391631739d4030c8d5b12b9928a31",
+      "initial_parameter_sha256": "7db3f236f90c0a6dec162ed3210a01212652abd3a7c24aab66a206a9376e0e16",
+      "parameter_sha256": "16c997b11067b929f8fbd93954204a5e6525c61e10c1ec7305d6a7a622c10152",
+      "elapsed_seconds": 158.38424649997614,
+      "path": "training/seed-157_direct_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "162994fa064cf9e36ab7816b315aa1e0a60cce6ae5724c4a495bafd8470d5dfc"
+    },
+    "seed-157_curriculum_full": {
+      "stage_transitions": {
+        "near": 101140,
+        "medium": 99888,
+        "target": 299196
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "859bef37258d974341d2adc442aae09ceb15171f8f7a994214bad8221a0b2f86",
+      "initial_parameter_sha256": "7db3f236f90c0a6dec162ed3210a01212652abd3a7c24aab66a206a9376e0e16",
+      "parameter_sha256": "101633a520802ccbdcf174704541d9ec9b6996a1c2e85ad09820934743a382eb",
+      "elapsed_seconds": 160.25880020903423,
+      "path": "training/seed-157_curriculum_full/attempt-01/policy.zip",
+      "episodes_sha256": "7c25e58a6857e465a44d021894f98cbfa8a32b7b5c4816641ecfa3561c2e7956"
+    },
+    "seed-157_curriculum_no_pheromone": {
+      "stage_transitions": {
+        "near": 100628,
+        "medium": 101632,
+        "target": 297964
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "ae9067f55eec4cfb846349f1eb3c5ef891fafe0621146cab723afb946aadc808",
+      "initial_parameter_sha256": "7db3f236f90c0a6dec162ed3210a01212652abd3a7c24aab66a206a9376e0e16",
+      "parameter_sha256": "b85646503c86826937bb5ce6b9343c5b41317e610bc70819e01158d94e277a48",
+      "elapsed_seconds": 171.1557571659796,
+      "path": "training/seed-157_curriculum_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "0c4f0b3ea19f2afc7c85597136d4fb10fd12118a8e45c21bdbfda1a9d0aa78a3"
+    },
+    "seed-167_direct_full": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "29d615ddf4fc579380f880e314e5537d9dbd667d8b4631a3ad285dab892da69a",
+      "initial_parameter_sha256": "245752461ff43deec115b32b526bdfaa8e319cb9bdc9580313a2d5003f948654",
+      "parameter_sha256": "9ef0a997683675d1ed0f78e08d72f4d2e042c8b2c85e27074b1a6f32891b32f2",
+      "elapsed_seconds": 182.4730116139981,
+      "path": "training/seed-167_direct_full/attempt-01/policy.zip",
+      "episodes_sha256": "d1a19ad9df3ce2704328f078d21a98122a241284092bf2bdce1b7e84d2c6c420"
+    },
+    "seed-167_direct_no_pheromone": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "e432d5dff601b712bf90bca174dad4c33894a2b5f7c768d1c468c3a76065a4c2",
+      "initial_parameter_sha256": "245752461ff43deec115b32b526bdfaa8e319cb9bdc9580313a2d5003f948654",
+      "parameter_sha256": "2115ef97fe0fad69ae150ade9770b65b7f9f8779b2e2ca2d7f5adf6446688f2d",
+      "elapsed_seconds": 182.1026531769894,
+      "path": "training/seed-167_direct_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "f1dde28f8c8d0f3f40877fd3db8da4552f4f2bb7dff19c8f334e418154118cb7"
+    },
+    "seed-167_curriculum_full": {
+      "stage_transitions": {
+        "near": 101188,
+        "medium": 99968,
+        "target": 299068
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "1686f292ffac47b4310f5ea6ef57470831633fecc802b2a834cfc2d938dbf6bf",
+      "initial_parameter_sha256": "245752461ff43deec115b32b526bdfaa8e319cb9bdc9580313a2d5003f948654",
+      "parameter_sha256": "d8cb4093864e8a820689b71acc5ed306a2f0d64f93e0af880675936141178927",
+      "elapsed_seconds": 182.81810647604289,
+      "path": "training/seed-167_curriculum_full/attempt-01/policy.zip",
+      "episodes_sha256": "76ab9b08339ba850e6b7b30ea64538ba29e72b3e5e1c95f01a4e3606f8d35f09"
+    },
+    "seed-167_curriculum_no_pheromone": {
+      "stage_transitions": {
+        "near": 102376,
+        "medium": 100908,
+        "target": 296940
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "c49e0f9d3488dc93b95e5c96b236b2306469e39275f22caf3dbe1ff64a6db615",
+      "initial_parameter_sha256": "245752461ff43deec115b32b526bdfaa8e319cb9bdc9580313a2d5003f948654",
+      "parameter_sha256": "d96b87f5c3094e0b74ca9bc7aadb5d30f16a5c2e3864170e794ca76c5b1d6773",
+      "elapsed_seconds": 180.6202861769707,
+      "path": "training/seed-167_curriculum_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "0316ac1b5cd089708ffcc48ef7a07a9d602360aa29720754350a10ae0c1491f9"
+    },
+    "seed-177_direct_full": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "67eb956e85f43c4d1b2bea1735bd53a0d0500d79541d8ac30e4c739a30afc0f7",
+      "initial_parameter_sha256": "ed8e508999697d99f3a758fab7a981ac6704238f7fe8ab8febd7b2238fc934b4",
+      "parameter_sha256": "0060e01d53353f762311df1997d6a7e2865b49da394fe5fda485a61d12da7340",
+      "elapsed_seconds": 172.8634547360125,
+      "path": "training/seed-177_direct_full/attempt-01/policy.zip",
+      "episodes_sha256": "3c607d7827ceab774e496ba91f3111b757671905ba16a51799ee094cc6d2556e"
+    },
+    "seed-177_direct_no_pheromone": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "11d8512a9e2716933b6033a362a5afa7ed7e174358d1e0f12cade93ecb97c1ca",
+      "initial_parameter_sha256": "ed8e508999697d99f3a758fab7a981ac6704238f7fe8ab8febd7b2238fc934b4",
+      "parameter_sha256": "96abed0f467958932c520f8dec918caa18e410c2d72d73232d000a47a9562161",
+      "elapsed_seconds": 173.2092320069787,
+      "path": "training/seed-177_direct_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "5fabf7e1352c48b8786bb98a00c0375d5ab13d91bdd6de2e25f14cec088bd022"
+    },
+    "seed-177_curriculum_full": {
+      "stage_transitions": {
+        "near": 101912,
+        "medium": 101776,
+        "target": 296536
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "0247b725169d3a2bc0d72a3205123114067efddda50646b5994e206a285636de",
+      "initial_parameter_sha256": "ed8e508999697d99f3a758fab7a981ac6704238f7fe8ab8febd7b2238fc934b4",
+      "parameter_sha256": "224ad86badf47aa391f78c3b4d803379518989ae42d262b9ef4476ea22430db0",
+      "elapsed_seconds": 173.89362299599452,
+      "path": "training/seed-177_curriculum_full/attempt-01/policy.zip",
+      "episodes_sha256": "c5887d6f15d1a78ad3d64dae14671d31c8e48532a50c95e8547a6d3f8de928e6"
+    },
+    "seed-177_curriculum_no_pheromone": {
+      "stage_transitions": {
+        "near": 102072,
+        "medium": 100696,
+        "target": 297456
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "ecfba474afa7ec33af9ef707ff78dfcc876fdd0551da5fa480f0691d1eb9bac6",
+      "initial_parameter_sha256": "ed8e508999697d99f3a758fab7a981ac6704238f7fe8ab8febd7b2238fc934b4",
+      "parameter_sha256": "97328a5e2ff74d90e49459e6b958fed23390278b00804246a3fd3dd7a844c780",
+      "elapsed_seconds": 170.16746216698084,
+      "path": "training/seed-177_curriculum_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "22531c6cb0af99ad97895a0c14cdf833d032fedd19d741d245f776e6658f5433"
+    },
+    "seed-187_direct_full": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "8e0b6787a6650abbf643b12f1e8f9f176eca4785750d9a8aa09c2e6359d65086",
+      "initial_parameter_sha256": "204cbd798ceef5cc0238206d5b31af614a9ae2f5406e6d68c00995c846f0b2ab",
+      "parameter_sha256": "083f77622663f75235df182b2b516cbac6d1d7a96469005ee1c262b9ad09329c",
+      "elapsed_seconds": 171.72972997801844,
+      "path": "training/seed-187_direct_full/attempt-01/policy.zip",
+      "episodes_sha256": "83ece6747f112c260cd67744af097ce10cddfac9e606a96b3b5dfca1a8821d6d"
+    },
+    "seed-187_direct_no_pheromone": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "a5fd5f32f98104ee281f6061b5b1ac03aa12d90326ff96585d4e9e13adbe9645",
+      "initial_parameter_sha256": "204cbd798ceef5cc0238206d5b31af614a9ae2f5406e6d68c00995c846f0b2ab",
+      "parameter_sha256": "215ac3c39703e976c0a617cdcf0680c46252c69547a44896a1b309d43f2353b6",
+      "elapsed_seconds": 172.41218879201915,
+      "path": "training/seed-187_direct_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "623da94597bcb9cd604703bddaa24414e7563dbe8e8393e70e184a7bebab229a"
+    },
+    "seed-187_curriculum_full": {
+      "stage_transitions": {
+        "near": 101640,
+        "medium": 99532,
+        "target": 299052
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "f03533a61696f883da0a1781c9f24c960483d010039ece9c4519e4292c106067",
+      "initial_parameter_sha256": "204cbd798ceef5cc0238206d5b31af614a9ae2f5406e6d68c00995c846f0b2ab",
+      "parameter_sha256": "8564fdcd0a5e538e181904caa1527676bc435e2163feb6817f6700b3d3b98777",
+      "elapsed_seconds": 171.32397530903108,
+      "path": "training/seed-187_curriculum_full/attempt-01/policy.zip",
+      "episodes_sha256": "06ead4601ded4ea9a16a580d8b9f5ee778eef954893aa6757c6a0bc46bccd653"
+    },
+    "seed-187_curriculum_no_pheromone": {
+      "stage_transitions": {
+        "near": 103944,
+        "medium": 98924,
+        "target": 297356
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "9500cbec8c5ccab20aefc5eb85f8c61b7047bc82d759f910526abef82741d1b1",
+      "initial_parameter_sha256": "204cbd798ceef5cc0238206d5b31af614a9ae2f5406e6d68c00995c846f0b2ab",
+      "parameter_sha256": "f0f1584c3cbc36e5c284ea029bde5bc03658fabb165c827a500b1a849d3a18c4",
+      "elapsed_seconds": 175.28039677097695,
+      "path": "training/seed-187_curriculum_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "bf213a968be157ebee85ddf4502b28bd503e456c0d4f542c747bc7f987fd3e68"
+    },
+    "seed-197_direct_full": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "d5bd0bd3ff54af8dad1f79852610fe36ce154a665ef81a3b0ca39e594dcb8872",
+      "initial_parameter_sha256": "695b3d404c3d7e59a35ba91a8c2b2f8abba5014726d2762c29eec21277af24f6",
+      "parameter_sha256": "434854d5a1ec4ec16b5acd10df6348b510f9d300c3bdf03b2e56b4d287eb1942",
+      "elapsed_seconds": 177.1895140010165,
+      "path": "training/seed-197_direct_full/attempt-01/policy.zip",
+      "episodes_sha256": "5aa327445637ec306c2de6f16d925ad82ff539d5b0d4fdb9e92e6e881d6a96c2"
+    },
+    "seed-197_direct_no_pheromone": {
+      "stage_transitions": {
+        "near": 0,
+        "medium": 0,
+        "target": 500224
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "594fb1bc08b71ecc6135b551ff55f3fac9989b84a2e902ccbbf1beaed338ce29",
+      "initial_parameter_sha256": "695b3d404c3d7e59a35ba91a8c2b2f8abba5014726d2762c29eec21277af24f6",
+      "parameter_sha256": "cc9ef7c382df78f406954c83867d48485016edef4f7c462d240e2279b311a9a5",
+      "elapsed_seconds": 172.13884085201425,
+      "path": "training/seed-197_direct_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "87fa8b256b6a7cae6ef3903ab672ca38266f4e287584eac4bec8ddc47d37b528"
+    },
+    "seed-197_curriculum_full": {
+      "stage_transitions": {
+        "near": 100388,
+        "medium": 104288,
+        "target": 295548
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "8dc9595ec00b46be2c9e96880d5008b0d88037b4625383c9500b391700ba2915",
+      "initial_parameter_sha256": "695b3d404c3d7e59a35ba91a8c2b2f8abba5014726d2762c29eec21277af24f6",
+      "parameter_sha256": "ae69113a692ca2cdc42e8cddfd1ee561752b39e5776a6df30378a31ffd6e00e9",
+      "elapsed_seconds": 178.60404078499414,
+      "path": "training/seed-197_curriculum_full/attempt-01/policy.zip",
+      "episodes_sha256": "ff6c297d9bc54e00e911d6129aedb693d455354670e3ee1eaf35a375568171a4"
+    },
+    "seed-197_curriculum_no_pheromone": {
+      "stage_transitions": {
+        "near": 103580,
+        "medium": 99004,
+        "target": 297640
+      },
+      "actual_agent_transitions": 500224,
+      "file_sha256": "9a2f0f1f220a7b47db32f2b348135096228c8e9f35fbd5da93ba1e02c79817c9",
+      "initial_parameter_sha256": "695b3d404c3d7e59a35ba91a8c2b2f8abba5014726d2762c29eec21277af24f6",
+      "parameter_sha256": "a5c6c1f3eba6bf171e963598ea5fb821da6fbb104a5e42ebea732f0a3fafe322",
+      "elapsed_seconds": 173.52231391798705,
+      "path": "training/seed-197_curriculum_no_pheromone/attempt-01/policy.zip",
+      "episodes_sha256": "8f20e36c648fa77b3ed6142e1b9fdb6585f43184911d9a6a3bcebc2cfb7fafce"
+    }
+  },
+  "training_phase_metrics": {
+    "seed-157_direct_full_target": {
+      "completed_training_episodes": 118,
+      "pickup_episodes": 117,
+      "delivery_episodes": 117,
+      "mean_deliveries": 71.30508474576271
+    },
+    "seed-157_direct_no_pheromone_target": {
+      "completed_training_episodes": 114,
+      "pickup_episodes": 113,
+      "delivery_episodes": 112,
+      "mean_deliveries": 63.71052631578947
+    },
+    "seed-157_curriculum_full_near": {
+      "completed_training_episodes": 36,
+      "pickup_episodes": 36,
+      "delivery_episodes": 36,
+      "mean_deliveries": 86.16666666666667
+    },
+    "seed-157_curriculum_full_medium": {
+      "completed_training_episodes": 29,
+      "pickup_episodes": 24,
+      "delivery_episodes": 24,
+      "mean_deliveries": 67.55172413793103
+    },
+    "seed-157_curriculum_full_target": {
+      "completed_training_episodes": 75,
+      "pickup_episodes": 75,
+      "delivery_episodes": 75,
+      "mean_deliveries": 88.88
+    },
+    "seed-157_curriculum_no_pheromone_near": {
+      "completed_training_episodes": 27,
+      "pickup_episodes": 27,
+      "delivery_episodes": 27,
+      "mean_deliveries": 78.33333333333333
+    },
+    "seed-157_curriculum_no_pheromone_medium": {
+      "completed_training_episodes": 24,
+      "pickup_episodes": 17,
+      "delivery_episodes": 17,
+      "mean_deliveries": 47.041666666666664
+    },
+    "seed-157_curriculum_no_pheromone_target": {
+      "completed_training_episodes": 68,
+      "pickup_episodes": 62,
+      "delivery_episodes": 62,
+      "mean_deliveries": 71.70588235294117
+    },
+    "seed-167_direct_full_target": {
+      "completed_training_episodes": 120,
+      "pickup_episodes": 120,
+      "delivery_episodes": 120,
+      "mean_deliveries": 76.18333333333334
+    },
+    "seed-167_direct_no_pheromone_target": {
+      "completed_training_episodes": 115,
+      "pickup_episodes": 113,
+      "delivery_episodes": 111,
+      "mean_deliveries": 67.92173913043479
+    },
+    "seed-167_curriculum_full_near": {
+      "completed_training_episodes": 39,
+      "pickup_episodes": 39,
+      "delivery_episodes": 39,
+      "mean_deliveries": 89.87179487179488
+    },
+    "seed-167_curriculum_full_medium": {
+      "completed_training_episodes": 28,
+      "pickup_episodes": 22,
+      "delivery_episodes": 22,
+      "mean_deliveries": 63.67857142857143
+    },
+    "seed-167_curriculum_full_target": {
+      "completed_training_episodes": 78,
+      "pickup_episodes": 76,
+      "delivery_episodes": 76,
+      "mean_deliveries": 89.85897435897436
+    },
+    "seed-167_curriculum_no_pheromone_near": {
+      "completed_training_episodes": 29,
+      "pickup_episodes": 29,
+      "delivery_episodes": 29,
+      "mean_deliveries": 85.10344827586206
+    },
+    "seed-167_curriculum_no_pheromone_medium": {
+      "completed_training_episodes": 25,
+      "pickup_episodes": 21,
+      "delivery_episodes": 21,
+      "mean_deliveries": 50.12
+    },
+    "seed-167_curriculum_no_pheromone_target": {
+      "completed_training_episodes": 67,
+      "pickup_episodes": 66,
+      "delivery_episodes": 66,
+      "mean_deliveries": 69.35820895522389
+    },
+    "seed-177_direct_full_target": {
+      "completed_training_episodes": 114,
+      "pickup_episodes": 113,
+      "delivery_episodes": 110,
+      "mean_deliveries": 65.2280701754386
+    },
+    "seed-177_direct_no_pheromone_target": {
+      "completed_training_episodes": 119,
+      "pickup_episodes": 110,
+      "delivery_episodes": 110,
+      "mean_deliveries": 68.80672268907563
+    },
+    "seed-177_curriculum_full_near": {
+      "completed_training_episodes": 37,
+      "pickup_episodes": 37,
+      "delivery_episodes": 37,
+      "mean_deliveries": 89.35135135135135
+    },
+    "seed-177_curriculum_full_medium": {
+      "completed_training_episodes": 27,
+      "pickup_episodes": 20,
+      "delivery_episodes": 20,
+      "mean_deliveries": 62.407407407407405
+    },
+    "seed-177_curriculum_full_target": {
+      "completed_training_episodes": 68,
+      "pickup_episodes": 24,
+      "delivery_episodes": 20,
+      "mean_deliveries": 21.11764705882353
+    },
+    "seed-177_curriculum_no_pheromone_near": {
+      "completed_training_episodes": 30,
+      "pickup_episodes": 30,
+      "delivery_episodes": 30,
+      "mean_deliveries": 83.23333333333333
+    },
+    "seed-177_curriculum_no_pheromone_medium": {
+      "completed_training_episodes": 23,
+      "pickup_episodes": 22,
+      "delivery_episodes": 22,
+      "mean_deliveries": 42.21739130434783
+    },
+    "seed-177_curriculum_no_pheromone_target": {
+      "completed_training_episodes": 72,
+      "pickup_episodes": 71,
+      "delivery_episodes": 71,
+      "mean_deliveries": 76.625
+    },
+    "seed-187_direct_full_target": {
+      "completed_training_episodes": 120,
+      "pickup_episodes": 109,
+      "delivery_episodes": 109,
+      "mean_deliveries": 74.35833333333333
+    },
+    "seed-187_direct_no_pheromone_target": {
+      "completed_training_episodes": 114,
+      "pickup_episodes": 108,
+      "delivery_episodes": 108,
+      "mean_deliveries": 64.15789473684211
+    },
+    "seed-187_curriculum_full_near": {
+      "completed_training_episodes": 34,
+      "pickup_episodes": 34,
+      "delivery_episodes": 34,
+      "mean_deliveries": 81.47058823529412
+    },
+    "seed-187_curriculum_full_medium": {
+      "completed_training_episodes": 26,
+      "pickup_episodes": 22,
+      "delivery_episodes": 22,
+      "mean_deliveries": 63.53846153846154
+    },
+    "seed-187_curriculum_full_target": {
+      "completed_training_episodes": 77,
+      "pickup_episodes": 73,
+      "delivery_episodes": 73,
+      "mean_deliveries": 89.50649350649351
+    },
+    "seed-187_curriculum_no_pheromone_near": {
+      "completed_training_episodes": 27,
+      "pickup_episodes": 27,
+      "delivery_episodes": 27,
+      "mean_deliveries": 70.4074074074074
+    },
+    "seed-187_curriculum_no_pheromone_medium": {
+      "completed_training_episodes": 23,
+      "pickup_episodes": 20,
+      "delivery_episodes": 20,
+      "mean_deliveries": 52.391304347826086
+    },
+    "seed-187_curriculum_no_pheromone_target": {
+      "completed_training_episodes": 72,
+      "pickup_episodes": 71,
+      "delivery_episodes": 71,
+      "mean_deliveries": 78.27777777777777
+    },
+    "seed-197_direct_full_target": {
+      "completed_training_episodes": 118,
+      "pickup_episodes": 117,
+      "delivery_episodes": 117,
+      "mean_deliveries": 72.11864406779661
+    },
+    "seed-197_direct_no_pheromone_target": {
+      "completed_training_episodes": 122,
+      "pickup_episodes": 121,
+      "delivery_episodes": 121,
+      "mean_deliveries": 72.77868852459017
+    },
+    "seed-197_curriculum_full_near": {
+      "completed_training_episodes": 33,
+      "pickup_episodes": 33,
+      "delivery_episodes": 33,
+      "mean_deliveries": 85.0909090909091
+    },
+    "seed-197_curriculum_full_medium": {
+      "completed_training_episodes": 28,
+      "pickup_episodes": 23,
+      "delivery_episodes": 23,
+      "mean_deliveries": 61.535714285714285
+    },
+    "seed-197_curriculum_full_target": {
+      "completed_training_episodes": 75,
+      "pickup_episodes": 68,
+      "delivery_episodes": 68,
+      "mean_deliveries": 81.53333333333333
+    },
+    "seed-197_curriculum_no_pheromone_near": {
+      "completed_training_episodes": 28,
+      "pickup_episodes": 28,
+      "delivery_episodes": 28,
+      "mean_deliveries": 74.53571428571429
+    },
+    "seed-197_curriculum_no_pheromone_medium": {
+      "completed_training_episodes": 24,
+      "pickup_episodes": 18,
+      "delivery_episodes": 18,
+      "mean_deliveries": 51.333333333333336
+    },
+    "seed-197_curriculum_no_pheromone_target": {
+      "completed_training_episodes": 69,
+      "pickup_episodes": 68,
+      "delivery_episodes": 68,
+      "mean_deliveries": 81.91304347826087
+    }
+  }
+}

@@ -92,6 +92,24 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J short-distance curriculum — 2026-12-06
+
+- [Decision 0026](decisions/0026-candidate-j-short-distance-curriculum.md)
+  compared near-to-far training with a matched direct-start control.
+  Verified 20 checkpoint roundtrips at 500,224 agent transitions and
+  520 clean episodes on five unused distant layouts. All 12 final layouts
+  remained reserved.
+- The curriculum passed all clean gates. The paired full-policy gain was
+  +12.16 deliveries with an exploratory 95% interval of [+0.25, +30.36].
+  Four of five seeds improved. All five full curriculum policies picked
+  up and delivered food in every sampled episode. The controls also
+  reached both milestones in every sampled episode, with lower mean
+  total deliveries. Mean deliveries rose from 84.58 to 96.74.
+- Reverified the archived delivery-harm failure and residual exposure
+  timing. A benign saturation, congestion and depletion fixture had
+  zero audit exposure. Detector dataset readiness requires the separate
+  delivery-harm and label checks. [Clean report and audit](../output/review2/candidate-j-curriculum/README.md)
+
 ### Candidate J boundary-action confirmation — 2026-12-06
 
 - [Decision 0025](decisions/0025-candidate-j-boundary-mask-confirmation.md)

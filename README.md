@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+Candidate J’s short-distance curriculum passed the clean development gates.
+Full PPO rose from 84.58 to 96.74 deliveries on average. All five curriculum
+policies picked up and delivered food in every sampled episode. Detector
+dataset readiness requires the separate delivery-harm and label checks.
+[Curriculum and dataset-readiness report](output/review2/candidate-j-curriculum/README.md)
+
 Boundary-action masking fell short on the fresh Candidate J confirmation.
 The mean gain was 13.76 deliveries, with improvement on two of five seeds
 and an exploratory interval from −21.12 to +48.99. Detector data remains

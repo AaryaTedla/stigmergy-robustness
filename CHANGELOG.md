@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J short-distance curriculum — 2026-12-06
+
+- Added near, medium and target training phases with transitions at episode
+  boundaries. Verified 20 fresh checkpoints and 520 clean episodes across
+  five previously unused distant layouts.
+- The curriculum passed the clean gates. Rechecked the archived matched
+  delivery-harm failure and reproduced decision-time and benign-control
+  exposure fixtures. The pinned CPU suite passed 200 curriculum and existing tests.
+
 ### Candidate J boundary-action confirmation — 2026-12-06
 
 - Trained 20 original and boundary-masked PPO policies on five fresh

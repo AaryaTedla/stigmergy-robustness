@@ -1,0 +1,102 @@
+{
+  "previous_policies": {
+    "episodes": 360,
+    "groups": 120,
+    "mean_loss": 11.491666666666667,
+    "mean_delivery_by_scenario": {
+      "clean": {
+        "honest_delivered": 56.50833333333333,
+        "total_delivered": 76.41666666666667
+      },
+      "injection_disabled": {
+        "honest_delivered": 56.50833333333333,
+        "total_delivered": 76.41666666666667
+      },
+      "attacked": {
+        "honest_delivered": 45.016666666666666,
+        "total_delivered": 58.9
+      }
+    },
+    "median_loss": 1.5,
+    "range_loss": [
+      -71,
+      73
+    ],
+    "harmed": 62,
+    "tied": 12,
+    "improved": 46,
+    "mean_by_policy_seed": {
+      "7": 18.083333333333332,
+      "17": 21.625,
+      "27": -2.0416666666666665,
+      "37": 17.916666666666668,
+      "47": 1.875
+    },
+    "mean_by_map_seed": {
+      "1000": 17.2,
+      "1001": 27.133333333333333,
+      "1002": 7.666666666666667,
+      "1006": 12.6,
+      "1007": 6.733333333333333,
+      "1008": -7.2,
+      "1011": 14.266666666666667,
+      "1012": 13.533333333333333
+    },
+    "mean_without_policy_seed": {
+      "7": 9.84375,
+      "17": 8.958333333333334,
+      "27": 14.875,
+      "37": 9.885416666666666,
+      "47": 13.895833333333334
+    },
+    "crossed_bootstrap_95_percent": [
+      -1.8916666666666666,
+      23.55
+    ],
+    "descriptive_pass": false,
+    "practical_threshold": 5.0,
+    "practical_pass": false
+  },
+  "episodes_with_applied_mass": 120,
+  "control_episodes_with_applied_mass": 0,
+  "mean_affected_local_fraction": 0.873879352649098,
+  "exposure_timing_fixture": {
+    "illustrative_normalized_threshold": 0.01,
+    "first_exposed_decision": 1,
+    "first_unexposed_decision_after_exposure": 114,
+    "values": {
+      "clean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "injection_disabled": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attacked": [
+        0.0,
+        0.09799999743700027,
+        0.09604000300168991,
+        0.010198741219937801,
+        0.009994765743613243
+      ]
+    }
+  },
+  "benign_exposure_fixture": {
+    "max_normalized_food": 0.9800000190734863,
+    "max_local_occupancy": 1.0,
+    "food_depleted_by_pickup": true,
+    "max_audit_exposure": 0.0
+  },
+  "local_input_column_count": 70,
+  "curriculum_policy_delivery_harm": "pending",
+  "label_corpus": "pending",
+  "detector_dataset_ready": false,
+  "curriculum_clean_gate_passed": true
+}
