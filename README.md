@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The stricter initial-search timeout recovered 4.95 mean honest
+deliveries across 195 matched families. Its paired interval spanned
+zero and it fell short of the five-unit target. Full labelled
+collection remains pending.
+[Matched timeout comparison](output/review2/candidate-j-persistent-search-loop/README.md)
+
 Five new mixed-curriculum policies passed the clean pickup and return
 gates and beat their separately trained masked counterparts. The
 existing label and leakage checks reproduced. The every-step strength

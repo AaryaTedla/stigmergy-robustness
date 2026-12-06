@@ -92,6 +92,24 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J persistent initial-search loop — 2026-12-07
+
+- [Decision 0038](decisions/0038-candidate-j-persistent-search-loop.md)
+  ran 1,755 episodes across 195 matched development families using
+  the five clean-qualified mixed policies and the fixed benchmark
+  profile. The stricter timeout required two revisit windows
+  before the first pickup.
+- The stricter rule recovered 4.95 honest deliveries on average
+  (paired 95% interval [−3.16, +13.43]) with 0.10 mean clean cost.
+  The gentler reference recovered 4.89 with 0.77 clean cost.
+  Both fell short of the recovery gate. Undefended honest loss
+  under the benchmark was 35.44 deliveries.
+- Verified checkpoint hashes, all 195 clean reference totals and
+  signed contrasts. An independent 135-episode shard reproduced
+  exactly and 224 pinned tests passed. Full labelled collection
+  and final evaluation remain pending.
+  [Timeout results](../output/review2/candidate-j-persistent-search-loop/README.md)
+
 ### Candidate J independent mixed-curriculum clean comparison — 2026-12-07
 
 - [Decision 0037](decisions/0037-candidate-j-mixed-clean-confirmation.md)

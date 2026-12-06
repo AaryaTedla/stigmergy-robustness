@@ -4,6 +4,14 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J persistent initial-search loop — 2026-12-07
+
+- Compared three frozen controllers across 1,755 episodes and 195
+  matched cases. The stricter rule recovered 4.95 honest deliveries
+  with 0.10 mean clean cost and fell short of the recovery gate.
+- Reproduced the 135-episode verification shard and passed all 224
+  pinned tests. Full labelled collection remains pending.
+
 ### Candidate J independent mixed-curriculum clean comparison — 2026-12-07
 
 - Verified five matched full and masked PPO pairs and reproduced 440

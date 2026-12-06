@@ -1,0 +1,68 @@
+{
+  "decision_sha256": "048fae99cdc7ae1517c6c55c4af20d5db561a364e6a9c4a09c2bd1d7bf3e5a2e",
+  "runner_sha256": "39932bb9cb78844167e9ad947cc6b9d9293c99c148fb3bc3e824fe8ce4b715b9",
+  "rollout_sha256": "0264bfc422a6fa333daacff544e4b404919a7e9c5c0514ff7cadc5ab72602096",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "clean_confirmation_checksums_sha256": "d93bb0435120b84f147586549823c3e125f4d217f3b80a4d39c7b7d4afb5d0d0",
+  "training_protocol_sha256": "57f9e7f34c143f56f28907a2f3ef8f98c3601b5506766c206821a8bc3e93d8b2",
+  "checkpoints": {
+    "257": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101704,
+        "medium": 101968,
+        "target": 237564,
+        "late_medium": 58988
+      },
+      "parameter_sha256": "728ea90b5740386567d3e4c6d89d9fe430e4377f1d2647963e902b80452f95b5",
+      "file_sha256": "1afcdeaae520082098b56a23ac41e4eb8f2c1c0eca5346c534d7b9cf8fe7bcaf"
+    },
+    "267": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100464,
+        "medium": 100776,
+        "target": 245424,
+        "late_medium": 53560
+      },
+      "parameter_sha256": "9874dbd471c0f2a33ca6159c1f82827c255e96f4d553cbced911d25662b562cc",
+      "file_sha256": "fe7d4cda5c003c13f351a3d928af90fa47b0223dc52e162205e07c4d354cfb83"
+    },
+    "277": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100628,
+        "medium": 100628,
+        "target": 235332,
+        "late_medium": 63636
+      },
+      "parameter_sha256": "f7046c3c6a9fb1c28bfd446d700e953739686af22a836140c33658b1caa810b1",
+      "file_sha256": "b3098cfc4d27ecc456b5ec731eb175d193199958d6b413a596f899bf6c47b1fd"
+    },
+    "287": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101720,
+        "medium": 100456,
+        "target": 230372,
+        "late_medium": 67676
+      },
+      "parameter_sha256": "d1a11d370c236820b4a8390f983d76022a09549f3a405ff7c00dbfdc72ec784e",
+      "file_sha256": "ea01bd630e7d2074ed0bebf887d3187763b53a96bb4b528f9c72541038801945"
+    },
+    "297": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100828,
+        "medium": 104184,
+        "target": 235056,
+        "late_medium": 60156
+      },
+      "parameter_sha256": "a0a89a91aa3c756ec15d02101ef52e2c2638b41917600f6a8480a47a5e8226e8",
+      "file_sha256": "c25c7529746dfd4ecda9203f48b7dc957775d6e232cba90be8ae1f6b8fbae8e7"
+    }
+  },
+  "initial_search_windows": 2,
+  "revisits_per_window": 3,
+  "window_decisions": 8
+}

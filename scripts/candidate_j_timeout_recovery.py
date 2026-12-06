@@ -83,7 +83,7 @@ class GentleTimeout:
 
         chosen = proposed_action
         if (not carrying and self.step - self.last_progress >= PATIENCE
-                and self.step - self.last_override > PATIENCE and sum(self.revisits) >= REVISIT_THRESHOLD):
+                and self.step - self.last_override > PATIENCE and self.has_recent_loop()):
             patch = observation[:54].reshape(3, 3, 6)
             neighbors = [(action, int(dr), int(dc))
                          for action, (dr, dc) in enumerate(ResourceRetrievalEnv.MOVES[1:], 1)
@@ -102,9 +102,14 @@ class GentleTimeout:
         self.previous_action = chosen
         return chosen
 
+    def has_recent_loop(self):
+        """Check the existing single-window revisit threshold."""
+        return sum(self.revisits) >= REVISIT_THRESHOLD
+
 
 def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_food=False,
-            audit_first_override=False, suppress_first_override=False, audit_observer=None):
+            audit_first_override=False, suppress_first_override=False, audit_observer=None,
+            gentle_factory=GentleTimeout):
     """Sample one matched episode and record the signed accounting inputs.
 
     Explicit food coordinates are for the fresh development panel. The
@@ -114,6 +119,8 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_
     The audit's role labels and observations do not select the intervention.
     A caller's optional audit observer sees executed transitions after the
     environment advances, with no return value used by the controller.
+    A development comparator can supply a different local gentle rule
+    while preserving the same frozen policy and simulator rollout.
     """
     if ((audit_first_override or suppress_first_override) and scenario != "clean"
             or (suppress_first_override and (not audit_first_override or arm != GENTLE))):
@@ -133,7 +140,7 @@ def rollout(actor, grid, config, key, scenario, arm, expected_food, *, explicit_
         if audit_observer is not None:
             audit_observer.start(world.positions.copy(), honest, expected_food)
         rules = {UNDEFENDED: lambda: None, TIMEOUT: lambda: LocalTimeoutDefense(PATIENCE),
-                 GENTLE: GentleTimeout}
+                 GENTLE: gentle_factory}
         defenses = [rules[arm]() for _ in agents]
         progress = Progress(list(map(tuple, world.positions)))
         local_hash = sha256()

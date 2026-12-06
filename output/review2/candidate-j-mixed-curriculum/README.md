@@ -70,6 +70,8 @@ retained above.
 [Per-band metrics](confirmation/clean-summary.csv) ·
 [Confirmation decision](confirmation/summary.json)
 
+The clean confirmation advanced to the [persistent initial-search timeout comparison](../candidate-j-persistent-search-loop/README.md).
+
 ## Reproduce
 
 Use the pinned CPU stack and the prior curriculum archives.
