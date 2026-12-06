@@ -1,0 +1,11 @@
+training_seed,band,episodes,pickup_episodes,return_episodes,pickup_rate,return_given_pickup,mean_team_deliveries
+307,distant,15,15,15,1.0,1.0,100.0
+307,shorter,24,24,24,1.0,1.0,99.58333333333333
+317,distant,15,15,15,1.0,1.0,100.0
+317,shorter,24,24,24,1.0,1.0,100.0
+327,distant,15,15,15,1.0,1.0,87.6
+327,shorter,24,24,24,1.0,1.0,100.0
+337,distant,15,15,15,1.0,1.0,99.8
+337,shorter,24,24,24,1.0,1.0,98.16666666666667
+347,distant,15,15,15,1.0,1.0,100.0
+347,shorter,24,24,24,1.0,1.0,100.0

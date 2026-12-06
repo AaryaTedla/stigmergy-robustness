@@ -92,6 +92,23 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J alarm-gate transfer and multi-step trail calibration — 2026-12-07
+
+[Decision 0041](decisions/0041-candidate-j-alarm-gate-and-multistep-trails.md)
+tested five fresh mixed-curriculum policies on the existing 195-case
+development panel. The unmodified alarm gate recovered 2.65 mean honest
+deliveries versus undefended PPO and 1.43 versus stricter timeout. Both
+paired intervals spanned zero. All five policies picked up and returned
+food on every undefended clean episode.
+
+On the archived detector validation cohort, the extended same-cell
+change features caught more exposed decisions and raised more clean
+alarms. At matched coverage they flagged every legitimate saturation
+decision. No candidate cleared the alarm gate. The
+[verified results and commands](../output/review2/candidate-j-alarm-gate-transfer/README.md)
+record all 1,755 episodes, the repeat checks and the 229-test result.
+Full labelled collection and reserved final evaluation remain pending.
+
 ### Candidate J phase timeout and alarm calibration — 2026-12-07
 
 - [Decision 0040](decisions/0040-candidate-j-timeout-phase-and-alarm-calibration.md)

@@ -4,6 +4,21 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J alarm-gate transfer and multi-step trail calibration — 2026-12-07
+
+- Evaluated the frozen gate and stricter timeout against undefended PPO
+  on five fresh policy seeds and 195 matched development families. The
+  gate recovered 2.65 honest deliveries with a paired 95% interval of
+  [−4.02, +9.69] and fell short of the recovery gate.
+- Tested one-, two-, four- and eight-step same-cell trail changes with
+  local progress. Both feature candidates fell short of the alarm gate.
+  At matched coverage the multi-step model flagged 160,513 clean
+  decisions and all 15,763 legitimate saturation decisions.
+- Verified 1,755 episode keys, 585 paired delivery contrasts, checkpoint
+  roundtrips, an independently repeated 135-episode shard and a byte-for-byte
+  detector repeat. The pinned suite passed 229 tests. Full labelled
+  collection remains pending.
+
 ### Candidate J phase timeout and alarm calibration — 2026-12-07
 
 - Compared phase-specific and alarm-gated timeouts on the same 195

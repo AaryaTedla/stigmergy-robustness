@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+On five fresh PPO seeds, the frozen alarm-gated timeout recovered
+2.65 mean honest deliveries versus undefended PPO. The paired interval
+spanned zero. Multi-step local trail features increased clean alarm
+decisions at matched exposure coverage and left saturation alarms at
+100%. Full labelled collection remains pending.
+[Fresh-seed timeout and trail study](output/review2/candidate-j-alarm-gate-transfer/README.md)
+
 On the same 195 matched families, before-pickup and after-delivery
 timeout variants recovered 3.71 and 2.19 mean honest deliveries.
 The alarm-gated rule recovered 5.49 with an interval spanning zero.
