@@ -1,0 +1,13 @@
+rule,stratum,decisions,alarms
+frozen_strength,legitimate_saturation,15763,15763
+frozen_strength,nest_crowding,686,473
+frozen_strength,depleted_patch_revisit,1368,1361
+search_only,legitimate_saturation,15763,3922
+search_only,nest_crowding,686,449
+search_only,depleted_patch_revisit,1368,856
+search_and_stale_8,legitimate_saturation,15763,357
+search_and_stale_8,nest_crowding,686,16
+search_and_stale_8,depleted_patch_revisit,1368,856
+search_and_stale_20,legitimate_saturation,15763,13
+search_and_stale_20,nest_crowding,686,7
+search_and_stale_20,depleted_patch_revisit,1368,66

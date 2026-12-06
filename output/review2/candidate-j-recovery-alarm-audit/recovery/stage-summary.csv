@@ -1,0 +1,7 @@
+training_seed,reference,cases,mean_delivery_change,wins,ties,losses,total_pickup_change,total_unfinished_change,lost_first_pickup_cases,gained_first_pickup_cases,matched_first_pickup_cases,mean_matched_first_pickup_delay,reference_honest_pre_first_pickup_overrides,reference_honest_overrides,strict_honest_pre_first_pickup_overrides,strict_honest_overrides
+267,undefended,39,4.923076923076923,12,24,3,195,3,0,10,16,13.4375,0,0,7482,9463
+267,gentle_timeout,39,3.5128205128205128,14,18,7,141,4,4,6,20,0.2,7908,10322,7482,9463
+277,undefended,39,-5.282051282051282,7,19,13,-196,10,2,2,32,24.75,0,0,4896,6817
+277,gentle_timeout,39,-0.20512820512820512,11,21,7,-1,7,2,1,33,60.27272727272727,4504,6804,4896,6817
+297,undefended,39,15.794871794871796,31,5,3,621,5,0,21,13,-26.846153846153847,0,0,7106,10299
+297,gentle_timeout,39,-2.4615384615384617,15,7,17,-91,5,1,3,31,-1.0,7333,10324,7106,10299

@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The recovery audit traced seed 277's shorter-layout loss primarily
+to fewer repeated pickups. Seed 297 supplied 616 of 966 net recovered
+deliveries. A local progress requirement greatly reduced legitimate
+trail alarms and missed many exposure periods. Full labelled
+collection remains pending.
+[Recovery and alarm audit](output/review2/candidate-j-recovery-alarm-audit/README.md)
+
 The stricter initial-search timeout recovered 4.95 mean honest
 deliveries across 195 matched families. Its paired interval spanned
 zero and it fell short of the five-unit target. Full labelled

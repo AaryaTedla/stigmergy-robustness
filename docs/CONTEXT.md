@@ -92,6 +92,23 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J recovery and legitimate-trail alarm audit — 2026-12-07
+
+- [Decision 0039](decisions/0039-candidate-j-recovery-and-alarm-audit.md)
+  verified 351 perturbed trajectories for seeds 267, 277 and 297.
+  Seed 297 contributed 616 of 966 net recovered deliveries across all
+  five seeds. Seed 277's shorter-layout loss was concentrated in
+  cases where both arms still reached an honest pickup.
+- The frozen strength baseline reproduced on 120 archived
+  episodes. Requiring search and eight steps without progress
+  reduced legitimate saturation alarms from 15,763 to 357 and lost
+  317 exposure periods detected by strength. The rule increased
+  the count of clean alarm bursts.
+- Both result directories reproduced byte for byte and 224 tests
+  passed. Phase-specific intervention trials, detector selection and
+  full labelled collection remain pending.
+  [Audit and follow-up plan](../output/review2/candidate-j-recovery-alarm-audit/README.md)
+
 ### Candidate J persistent initial-search loop — 2026-12-07
 
 - [Decision 0038](decisions/0038-candidate-j-persistent-search-loop.md)

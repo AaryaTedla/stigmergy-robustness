@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J recovery and legitimate-trail alarm audit — 2026-12-07
+
+- Verified 351 perturbed trajectories and reconciled timeout recovery
+  with honest pickups and unfinished trips for three policy seeds.
+- Replayed 120 archived episodes at decision cadence to compare clean
+  alarm burden and lost exposure coverage under local progress gates.
+- Reproduced both result directories and passed 224 pinned tests.
+  Full labelled collection remains pending.
+
 ### Candidate J persistent initial-search loop — 2026-12-07
 
 - Compared three frozen controllers across 1,755 episodes and 195
