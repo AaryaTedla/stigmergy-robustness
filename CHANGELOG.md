@@ -4,6 +4,14 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J multi-seed detector pilot — 2026-12-07
+
+- Verified 220 full archived episodes across ten frozen PPO seeds and
+  compared detector variants at frozen thresholds and matched recall.
+- None cleared the false-alarm reduction gate. At 98% matched anchor
+  recall, weighted history produced 2,205 more clean alarms than the
+  strength baseline. Reproduced all outputs and passed 207 tests.
+
 ### Candidate J detector and retrieval audit — 2026-12-07
 
 - Compared local exposure baselines on the existing pilot and verified

@@ -14,6 +14,14 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The multi-seed detector pilot checked 220 archived episodes across ten PPO
+seeds, including 60 complete clean validation episodes. Weighted history
+reduced false alarms relative to plain history at its frozen threshold.
+At 98% matched recall, the visible-pheromone baseline raised fewer
+alarms. No model cleared the pilot gate. Full labelled collection remains
+pending.
+[Multi-seed detector pilot](output/review2/candidate-j-multiseed-detector/README.md)
+
 The local detector and retrieval audit replayed 306 complete archived
 episodes and found that 50 team deliveries were reached in 68 of 100
 perturbed runs versus all 100 disabled controls. History improved the

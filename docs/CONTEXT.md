@@ -92,6 +92,22 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J multi-seed detector pilot — 2026-12-07
+
+- [Decision 0031](decisions/0031-candidate-j-multiseed-detector-pilot.md)
+  used 50 fit families and 60 validation families across disjoint physical
+  layouts and five different policy seeds in each cohort. Verified 220
+  full archived episodes and the signed paired benchmark outcomes.
+- At 98% matched validation anchor recall, fitted visible pheromone
+  produced 15,023 clean alarms and weighted history produced 17,228.
+  No model reduced false alarms while preserving the strength baseline's
+  anchor and individual period coverage at frozen thresholds. The
+  eight-step scoring cadence missed the entirety of 509/1,585 periods.
+- All seven generated files and the checksum manifest reproduced byte
+  for byte. The pinned suite passed 207 tests. Full labelled collection,
+  mitigation selection and final evaluation remain pending.
+  [Pilot results](../output/review2/candidate-j-multiseed-detector/README.md)
+
 ### Candidate J detector and retrieval audit — 2026-12-07
 
 - [Decision 0030](decisions/0030-candidate-j-pilot-detector-audit.md)

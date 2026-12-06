@@ -10,11 +10,13 @@ development-only archive, not evidence that a detector or defense works.
 The later Candidate J curriculum and fixed benchmark passed the clean and
 delivery-harm gates. Decision 0029 froze the 1% pre-action exposure cutoff
 and the 48/12/12 physical layout split. The labelled pilot passed its
-benign-control, temporal-alignment and leakage checks. Full development
-collection can begin. Check per-policy and per-layout coverage, class counts
-and feature isolation before fitting a detector. Keep all 12 reserved final
-layouts and the withheld configuration for final evaluation.
-[Pilot evidence](../output/review2/candidate-j-labelled-pilot/README.md)
+benign-control, temporal-alignment and leakage checks. The multi-seed
+detector pilot found that none of its models cleared the false-alarm
+reduction gate at preserved exposure coverage. Full labelled collection
+remains pending. Keep all 12 reserved final layouts and the withheld
+configuration for final evaluation.
+[Label checks](../output/review2/candidate-j-labelled-pilot/README.md) ·
+[Multi-seed detector results](../output/review2/candidate-j-multiseed-detector/README.md)
 
 ## A. Delta from literature to project deliverable
 
