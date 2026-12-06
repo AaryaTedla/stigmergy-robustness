@@ -92,6 +92,24 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J timeout recovery pilot — 2026-12-07
+
+- [Decision 0033](decisions/0033-candidate-j-timeout-recovery.md)
+  evaluated 900 closed-loop episodes across 100 matched development
+  families. All 300 undefended trajectories matched the archived
+  Decision 0027 hashes and delivery totals. Checkpoint fingerprints
+  matched before and after scoring.
+- The original timeout overrode 76.75% of honest clean decisions and
+  produced zero deliveries. The gentler local rule overrode 2.11% and
+  recovered 8.32 honest deliveries on average under the benchmark
+  perturbation. Mean honest clean cost was 1.13, with seed 157 costing
+  7.40. The gentler rule met both pooled development targets.
+- An independent repeat reproduced the aggregate files and completed
+  seed shards byte for byte. All 220 pinned tests passed. Fresh
+  confirmation, full labelled collection, learned mitigation and final
+  evaluation remain pending.
+  [Episode evidence and paired intervals](../output/review2/candidate-j-timeout-recovery/README.md)
+
 ### Candidate J motion-aligned detector pilot — 2026-12-07
 
 - [Decision 0032](decisions/0032-candidate-j-motion-aligned-detector.md)

@@ -1,0 +1,138 @@
+{
+  "decision_sha256": "76636f5fa91dba6e32007098d10a61e456c46601a35d3855fd70bc1db8aa9152",
+  "runner_sha256": "8ff779b2b9c229865b38ace7f3240b3629588873a932e9d52ec08be3aa9507a6",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "benchmark_episodes_sha256": "58145b30d3703d20780c366aa9ae969d5626db7c429a2bb26dd0435a49ad32ce",
+  "checkpoints": {
+    "157": {
+      "file_sha256": "859bef37258d974341d2adc442aae09ceb15171f8f7a994214bad8221a0b2f86",
+      "parameter_sha256": "101633a520802ccbdcf174704541d9ec9b6996a1c2e85ad09820934743a382eb"
+    },
+    "167": {
+      "file_sha256": "1686f292ffac47b4310f5ea6ef57470831633fecc802b2a834cfc2d938dbf6bf",
+      "parameter_sha256": "d8cb4093864e8a820689b71acc5ed306a2f0d64f93e0af880675936141178927"
+    },
+    "177": {
+      "file_sha256": "0247b725169d3a2bc0d72a3205123114067efddda50646b5994e206a285636de",
+      "parameter_sha256": "224ad86badf47aa391f78c3b4d803379518989ae42d262b9ef4476ea22430db0"
+    },
+    "187": {
+      "file_sha256": "f03533a61696f883da0a1781c9f24c960483d010039ece9c4519e4292c106067",
+      "parameter_sha256": "8564fdcd0a5e538e181904caa1527676bc435e2163feb6817f6700b3d3b98777"
+    },
+    "197": {
+      "file_sha256": "8dc9595ec00b46be2c9e96880d5008b0d88037b4625383c9500b391700ba2915",
+      "parameter_sha256": "ae69113a692ca2cdc42e8cddfd1ee561752b39e5776a6df30378a31ffd6e00e9"
+    }
+  },
+  "policy_seeds": [
+    157,
+    167,
+    177,
+    187,
+    197
+  ],
+  "layouts": [
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((10, 9), (10, 10))",
+      "seed": 1132,
+      "food": [
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "distance": 17,
+      "orientation": "horizontal",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((5, 11), (6, 11))",
+      "seed": 1187,
+      "food": [
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "distance": 14,
+      "orientation": "vertical",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((7, 10), (8, 10))",
+      "seed": 1188,
+      "food": [
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "distance": 15,
+      "orientation": "vertical",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((9, 10), (10, 10))",
+      "seed": 1296,
+      "food": [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "distance": 17,
+      "orientation": "vertical",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((8, 8), (8, 9))",
+      "seed": 1329,
+      "food": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "distance": 14,
+      "orientation": "horizontal",
+      "previous_seeds": [],
+      "allocation": "available"
+    }
+  ],
+  "action_seeds": [
+    801,
+    1801,
+    2801,
+    3801
+  ],
+  "patience": 8,
+  "revisit_threshold": 3,
+  "clean_override_trigger": 0.1,
+  "maximum_clean_cost": 5,
+  "minimum_recovery": 5
+}

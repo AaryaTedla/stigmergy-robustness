@@ -4,6 +4,16 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J timeout recovery pilot — 2026-12-07
+
+- Verified 900 closed-loop episodes on 100 matched development families,
+  including exact reproduction of the undefended benchmark trajectories.
+- The original timeout produced zero deliveries. The conditional gentler
+  timeout recovered 8.32 honest deliveries with an average 1.13 clean
+  delivery cost and met the pooled development targets.
+- Reproduced the full evidence and seed shards byte for byte and passed
+  all 220 pinned tests. Full labelled collection remains pending.
+
 ### Candidate J motion-aligned detector pilot — 2026-12-07
 
 - Replayed 220 archived episodes at every decision and compared local

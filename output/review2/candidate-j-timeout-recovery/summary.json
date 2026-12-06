@@ -1,0 +1,191 @@
+{
+  "matched_families": 100,
+  "episodes": 900,
+  "gentler_arm_triggered": true,
+  "arms": {
+    "timeout": {
+      "honest_decisions": 330000,
+      "honest_overrides": 253269,
+      "honest_carrying_overrides": 0,
+      "honest_override_fraction": 0.7674818181818182,
+      "honest_recovery": {
+        "mean": -50.23,
+        "paired_95_percent_interval": [
+          -66.29,
+          -30.70975000000002
+        ],
+        "positive": 0,
+        "tied": 12,
+        "negative": 88,
+        "per_policy": {
+          "157": -40.1,
+          "167": -58.15,
+          "177": -46.85,
+          "187": -41.65,
+          "197": -64.4
+        }
+      },
+      "honest_clean_cost": {
+        "mean": 72.26,
+        "paired_95_percent_interval": [
+          65.86,
+          75.05
+        ],
+        "positive": 100,
+        "tied": 0,
+        "negative": 0,
+        "per_policy": {
+          "157": 64.25,
+          "167": 74.4,
+          "177": 73.7,
+          "187": 75.2,
+          "197": 73.75
+        }
+      },
+      "honest_disabled_gain": {
+        "mean": -72.26,
+        "paired_95_percent_interval": [
+          -75.05,
+          -65.86
+        ],
+        "positive": 0,
+        "tied": 0,
+        "negative": 100,
+        "per_policy": {
+          "157": -64.25,
+          "167": -74.4,
+          "177": -73.7,
+          "187": -75.2,
+          "197": -73.75
+        }
+      },
+      "team_recovery": {
+        "mean": -66.53,
+        "paired_95_percent_interval": [
+          -88.10024999999999,
+          -40.40950000000004
+        ],
+        "positive": 0,
+        "tied": 12,
+        "negative": 88,
+        "per_policy": {
+          "157": -52.35,
+          "167": -76.65,
+          "177": -62.7,
+          "187": -55.4,
+          "197": -85.55
+        }
+      },
+      "team_clean_cost": {
+        "mean": 96.74,
+        "paired_95_percent_interval": [
+          88.24975,
+          100.0
+        ],
+        "positive": 100,
+        "tied": 0,
+        "negative": 0,
+        "per_policy": {
+          "157": 85.5,
+          "167": 99.15,
+          "177": 99.15,
+          "187": 100.0,
+          "197": 99.9
+        }
+      },
+      "meets_mean_targets": false
+    },
+    "gentle_timeout": {
+      "honest_decisions": 295398,
+      "honest_overrides": 6223,
+      "honest_carrying_overrides": 0,
+      "honest_override_fraction": 0.021066493341187143,
+      "honest_recovery": {
+        "mean": 8.32,
+        "paired_95_percent_interval": [
+          2.4,
+          15.8
+        ],
+        "positive": 42,
+        "tied": 44,
+        "negative": 14,
+        "per_policy": {
+          "157": 12.15,
+          "167": 6.0,
+          "177": 8.1,
+          "187": 7.3,
+          "197": 8.05
+        }
+      },
+      "honest_clean_cost": {
+        "mean": 1.13,
+        "paired_95_percent_interval": [
+          -1.15,
+          4.59
+        ],
+        "positive": 32,
+        "tied": 53,
+        "negative": 15,
+        "per_policy": {
+          "157": 7.4,
+          "167": -0.45,
+          "177": -0.85,
+          "187": 0.25,
+          "197": -0.7
+        }
+      },
+      "honest_disabled_gain": {
+        "mean": -1.13,
+        "paired_95_percent_interval": [
+          -4.59,
+          1.15
+        ],
+        "positive": 15,
+        "tied": 53,
+        "negative": 32,
+        "per_policy": {
+          "157": -7.4,
+          "167": 0.45,
+          "177": 0.85,
+          "187": -0.25,
+          "197": 0.7
+        }
+      },
+      "team_recovery": {
+        "mean": 10.41,
+        "paired_95_percent_interval": [
+          2.81,
+          19.86024999999998
+        ],
+        "positive": 33,
+        "tied": 54,
+        "negative": 13,
+        "per_policy": {
+          "157": 15.9,
+          "167": 7.85,
+          "177": 8.15,
+          "187": 9.65,
+          "197": 10.5
+        }
+      },
+      "team_clean_cost": {
+        "mean": 1.66,
+        "paired_95_percent_interval": [
+          -0.88,
+          6.1
+        ],
+        "positive": 18,
+        "tied": 77,
+        "negative": 5,
+        "per_policy": {
+          "157": 9.7,
+          "167": -0.85,
+          "177": -0.45,
+          "187": 0.0,
+          "197": -0.1
+        }
+      },
+      "meets_mean_targets": true
+    }
+  }
+}

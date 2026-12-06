@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The gentler Candidate J timeout met the development targets across 100
+matched cases. It recovered 8.32 honest deliveries under the fixed
+perturbation and cost 1.13 clean deliveries on average. The original
+eight-step timeout produced zero deliveries across all three conditions.
+Fresh development confirmation and full labelled collection remain pending.
+[Timeout recovery results](output/review2/candidate-j-timeout-recovery/README.md)
+
 The motion-aligned detector pilot replayed 220 archived episodes at every
 decision. Checking each step recovered coverage of 509 exposure periods
 that the eight-step schedule skipped. Neither new detector reduced clean
