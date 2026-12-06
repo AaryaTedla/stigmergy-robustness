@@ -92,6 +92,20 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Frozen curriculum policy benchmark — 2026-12-06
+
+- [Decision 0027](decisions/0027-candidate-j-frozen-curriculum-benchmark.md)
+  evaluated the five frozen full curriculum policies using the unchanged
+  published simulator benchmark. Verified 300 episodes in 100 matched
+  families. Clean outcomes reproduced and the clean/disabled records
+  matched. The local boundary mask applied in every condition.
+- The delivery-harm gate passed. Mean honest delivery loss was 22.03,
+  median 5.00 and the exploratory 95% interval [+7.95, +39.70]. All five
+  seed means were positive. Of 100 families, 62 harmed, 32 tied and
+  6 improved. The pinned CPU suite passed 201 tests. Dataset readiness
+  still requires exposure-label and grouped-split validation.
+  [Fixed benchmark results](../output/review2/candidate-j-curriculum-benchmark/README.md)
+
 ### Candidate J short-distance curriculum — 2026-12-06
 
 - [Decision 0026](decisions/0026-candidate-j-short-distance-curriculum.md)

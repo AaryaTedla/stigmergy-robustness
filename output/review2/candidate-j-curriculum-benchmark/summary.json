@@ -1,0 +1,24 @@
+{
+  "protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "episodes": 300,
+  "matched_families": 100,
+  "mean_honest_loss": 22.03,
+  "median_honest_loss": 5.0,
+  "paired_95_percent_interval": [
+    7.95,
+    39.700749999999935
+  ],
+  "per_seed_means": {
+    "157": 24.15,
+    "167": 16.25,
+    "177": 26.85,
+    "187": 33.55,
+    "197": 9.35
+  },
+  "harmed": 62,
+  "tied": 32,
+  "improved": 6,
+  "mean_affected_local_fraction": 0.9771511005417398,
+  "harm_gate_passed": true,
+  "detector_dataset_ready": false
+}

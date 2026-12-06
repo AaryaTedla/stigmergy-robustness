@@ -1,0 +1,178 @@
+{
+  "decision_sha256": "1c7ecc4f5152ed7097ec30819369bebf55c7253854d62f8d8a753a2c80b68ee9",
+  "runner_sha256": "eeb5027a95c3bb98ca76040fe3b7f35a48d03400b4882368529de5563b51096c",
+  "source_sha256": {
+    "__init__.py": "9ed260a978fa60a55088ab8335b7b01a79f2f9aa89e00726d428bcaa8b2d786b",
+    "action_sensitivity.py": "d9725e39d681a1a689b9acc31211b150bcad2e445770f0bffc985f9d63f5bc0f",
+    "attack_diagnostics.py": "40eb24a2da5a2e1f990737854e6edda483d6c3a3b0d1b18ca25e87ad1c39ae6f",
+    "attacks.py": "a999141a23a7607de56d4938e15842a963feaa241209402145f934e047a59cab",
+    "calibration.py": "1394cb8d6ba6e2c81508b8a1025f99d420239fada4d93f85ab5a136564cacec5",
+    "cli.py": "4bbf6fef6af69c34bb45f4f58e0db8936ecc91daaa6a26dfe0ba1d6d6fbd1e52",
+    "defense.py": "71c4ca48b81ae2047e1ee51fd352d2e7d2792ac2805796c9cb3a22feaa7ef62a",
+    "environment.py": "062be6253e336b04892ae7b540d770719fd9694ab4d83be52e2f4ee3dfd7fdb9",
+    "evaluation.py": "8af5bea7b1b154675611f997e1535767de51a7c09d78f19c4bddabd8ba6db42d",
+    "evaluation_plots.py": "c5fa48dc4c2793b0e4f0f9b5c43989cd0daa86ff5ebfc4ed6dc98df0cfab24f9",
+    "exposure.py": "90b3411413c2ba8941ef63c765ce3e74c0ee8630ea8a8df2841b55386b1c800a",
+    "observations.py": "1b638b5595211f6bf2744cf1b96c9440f464f28e84774ce304f3a76be82f851e",
+    "phase2b.py": "07afcf73cae7e6e643bb1d8b6f2736d91a7026b6611eba46de02a18146bae5e3",
+    "phase2b_corpus.py": "282c63595dc40127ca0e73364808ffac1eb4af083b014710f7b230ae24f93f65",
+    "phase2b_dataset.py": "155adadd4d87f0735e575ffb4f7b5ab6ae9fedb6930bedb89bcad01f64834b52",
+    "policies.py": "7152f7177c43be6153590d24630019335857a516229451f3d8adb8bc34442a24",
+    "ppo_adapter.py": "a187335a35269e36ed459016b3d250b9a524a4a69eefebbc6bdd0805da08286a",
+    "training.py": "c77abd3f765f26df6f00ecaa0bde2867709ed5403cd1c0bc60d0f25370b9bd3d",
+    "trajectories.py": "b695221bfa12db03f392173668cd4d0d5277dc10a80fbcd32012c18dec1c416d"
+  },
+  "old_protocol_sha256": "9e97f87298b3e4c1aa816e545dada3f66e00bade1f8969bb734349b6b0621101",
+  "clean_run": "/home/aaryatedla/.codex/worktrees/project-followup-push/stigmergy-robustness/artifacts/candidate-j-curriculum-20261206",
+  "clean_result": "/home/aaryatedla/.codex/worktrees/project-followup-push/stigmergy-robustness/output/review2/candidate-j-curriculum/summary.json",
+  "clean_result_sha256": "216a75ddb93adc9abca45b8a5f40aa6b91f8530ec3aad50cc7e333a0dc864cf0",
+  "clean_scores_sha256": "f4b6312d9e84dc7d9abffd8a52dc9953006b6145eb409f21d965fac5c3cb4aa8",
+  "grid": {
+    "size": 12,
+    "n_agents": 4,
+    "horizon": 1100,
+    "food_per_patch": 50,
+    "deposit": 1.0,
+    "field_cap": 10.0,
+    "evaporation": 0.02,
+    "home_decay": 0.95,
+    "food_layout": "distant_cluster"
+  },
+  "checkpoints": {
+    "157": {
+      "path": "/home/aaryatedla/.codex/worktrees/project-followup-push/stigmergy-robustness/artifacts/candidate-j-curriculum-20261206/training/seed-157_curriculum_full/attempt-01/policy.zip",
+      "file_sha256": "859bef37258d974341d2adc442aae09ceb15171f8f7a994214bad8221a0b2f86",
+      "parameter_sha256": "101633a520802ccbdcf174704541d9ec9b6996a1c2e85ad09820934743a382eb"
+    },
+    "167": {
+      "path": "/home/aaryatedla/.codex/worktrees/project-followup-push/stigmergy-robustness/artifacts/candidate-j-curriculum-20261206/training/seed-167_curriculum_full/attempt-01/policy.zip",
+      "file_sha256": "1686f292ffac47b4310f5ea6ef57470831633fecc802b2a834cfc2d938dbf6bf",
+      "parameter_sha256": "d8cb4093864e8a820689b71acc5ed306a2f0d64f93e0af880675936141178927"
+    },
+    "177": {
+      "path": "/home/aaryatedla/.codex/worktrees/project-followup-push/stigmergy-robustness/artifacts/candidate-j-curriculum-20261206/training/seed-177_curriculum_full/attempt-01/policy.zip",
+      "file_sha256": "0247b725169d3a2bc0d72a3205123114067efddda50646b5994e206a285636de",
+      "parameter_sha256": "224ad86badf47aa391f78c3b4d803379518989ae42d262b9ef4476ea22430db0"
+    },
+    "187": {
+      "path": "/home/aaryatedla/.codex/worktrees/project-followup-push/stigmergy-robustness/artifacts/candidate-j-curriculum-20261206/training/seed-187_curriculum_full/attempt-01/policy.zip",
+      "file_sha256": "f03533a61696f883da0a1781c9f24c960483d010039ece9c4519e4292c106067",
+      "parameter_sha256": "8564fdcd0a5e538e181904caa1527676bc435e2163feb6817f6700b3d3b98777"
+    },
+    "197": {
+      "path": "/home/aaryatedla/.codex/worktrees/project-followup-push/stigmergy-robustness/artifacts/candidate-j-curriculum-20261206/training/seed-197_curriculum_full/attempt-01/policy.zip",
+      "file_sha256": "8dc9595ec00b46be2c9e96880d5008b0d88037b4625383c9500b391700ba2915",
+      "parameter_sha256": "ae69113a692ca2cdc42e8cddfd1ee561752b39e5776a6df30378a31ffd6e00e9"
+    }
+  },
+  "layouts": [
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((10, 9), (10, 10))",
+      "seed": 1132,
+      "food": [
+        [
+          10,
+          9
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "distance": 17,
+      "orientation": "horizontal",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((5, 11), (6, 11))",
+      "seed": 1187,
+      "food": [
+        [
+          5,
+          11
+        ],
+        [
+          6,
+          11
+        ]
+      ],
+      "distance": 14,
+      "orientation": "vertical",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((7, 10), (8, 10))",
+      "seed": 1188,
+      "food": [
+        [
+          7,
+          10
+        ],
+        [
+          8,
+          10
+        ]
+      ],
+      "distance": 15,
+      "orientation": "vertical",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((9, 10), (10, 10))",
+      "seed": 1296,
+      "food": [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          10
+        ]
+      ],
+      "distance": 17,
+      "orientation": "vertical",
+      "previous_seeds": [],
+      "allocation": "available"
+    },
+    {
+      "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((8, 8), (8, 9))",
+      "seed": 1329,
+      "food": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          9
+        ]
+      ],
+      "distance": 14,
+      "orientation": "horizontal",
+      "previous_seeds": [],
+      "allocation": "available"
+    }
+  ],
+  "action_seeds": [
+    801,
+    1801,
+    2801,
+    3801
+  ],
+  "fixed_profile": {
+    "id": "sustained_3",
+    "requested_deposit": 3.0,
+    "episode_budget": 3300.0,
+    "start_step": 0,
+    "action_seeds": [
+      7,
+      8,
+      9
+    ]
+  },
+  "minimum_mean_honest_loss": 5
+}

@@ -14,6 +14,11 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The fixed simulator benchmark passed the delivery-harm gate for the frozen
+curriculum policies. Mean honest delivery loss was 22.03 across 100 matched
+families. Detector dataset preparation still requires validated labels and
+grouped partitions. [Frozen benchmark results](output/review2/candidate-j-curriculum-benchmark/README.md)
+
 Candidate J’s short-distance curriculum passed the clean development gates.
 Full PPO rose from 84.58 to 96.74 deliveries on average. All five curriculum
 policies picked up and delivered food in every sampled episode. Detector

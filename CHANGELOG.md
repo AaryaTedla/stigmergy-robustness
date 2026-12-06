@@ -4,6 +4,14 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Frozen curriculum policy benchmark — 2026-12-06
+
+- Reused the published fixed simulator benchmark with the five verified
+  curriculum policies. Verified 300 episodes, 100 matched families,
+  clean/disabled equality and saved policy hashes.
+- The delivery-harm gate passed. Mean honest loss was 22.03 deliveries,
+  with 62 harmed, 32 tied and 6 improved families.
+
 ### Candidate J short-distance curriculum — 2026-12-06
 
 - Added near, medium and target training phases with transitions at episode
