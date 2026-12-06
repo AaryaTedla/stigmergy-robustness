@@ -1,0 +1,28 @@
+{
+  "illustrative_normalized_threshold": 0.01,
+  "first_exposed_decision": 1,
+  "first_unexposed_decision_after_exposure": 114,
+  "values": {
+    "clean": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "injection_disabled": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "attacked": [
+      0.0,
+      0.09799999743700027,
+      0.09604000300168991,
+      0.010198741219937801,
+      0.009994765743613243
+    ]
+  }
+}

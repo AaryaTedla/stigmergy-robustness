@@ -4,6 +4,19 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J fresh-layout confirmation — 2026-12-06
+
+- Added a physical-layout inventory and frozen panel allocation, clean
+  comparison runner, matched confirmation runner, and archive analysis.
+  Reserved layouts stayed outside confirmation.
+- Verified 344 clean episodes, four new checkpoint roundtrips, 120 matched
+  families and the historical sustained-three progress records. Both
+  advancement gates failed. The report retains the complete results and
+  reproduction commands.
+- Verified the separate 96-episode seed-47 budget comparison. Full PPO
+  completed 24 of 24 episodes at 600k versus 0 of 24 at 300k on that panel.
+  The pinned full test suite passed 183 tests.
+
 ### Demo discovery instructions — 2026-11-16
 
 - Added direct video links, local website launch commands and controls to the

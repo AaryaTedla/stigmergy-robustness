@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The 6 December Candidate J confirmation tested eight new physical layouts.
+Full PPO beat masked PPO in four of five training seeds. The fixed sustained
+setting averaged 11.49 fewer honest deliveries across 120 pairs, with a
+median loss of 1.50 and an exploratory 95% interval from −1.89 to +23.55.
+Both advancement gates failed, so the detector dataset remains pending.
+See the [confirmation report and reproducible commands](output/review2/candidate-j-confirmation/README.md).
+
 The tested grid simulator, parameter-shared PPO, bounded false-food injector,
 local timeout baseline and Phase 2A/2B development logging pipeline are implemented.
 Candidate J's three-seed clean benefit was independently reproduced on 6 November

@@ -1,0 +1,65 @@
+{
+  "checkpoint": {
+    "path": "candidate_j_12x12_scout_follow_capacity/full-seed-17/policy.zip",
+    "file_sha256": "04a2a54062e4af161e8ee6f5e724b5f00150e215ad8e369b738cf5a01d7e5de6",
+    "parameter_sha256": "3b4c5c4befbffc31664c70b01e5861f2af449fcf2a6591964096883ca912c315"
+  },
+  "rows": [
+    {
+      "map_seed": 1000,
+      "deliveries": 0,
+      "pickups": 4,
+      "carried_at_timeout": 4,
+      "distinct_joint_position_states_in_last_100_steps": 1
+    },
+    {
+      "map_seed": 1001,
+      "deliveries": 0,
+      "pickups": 0,
+      "carried_at_timeout": 0,
+      "distinct_joint_position_states_in_last_100_steps": 2
+    },
+    {
+      "map_seed": 1002,
+      "deliveries": 0,
+      "pickups": 4,
+      "carried_at_timeout": 4,
+      "distinct_joint_position_states_in_last_100_steps": 1
+    },
+    {
+      "map_seed": 1006,
+      "deliveries": 0,
+      "pickups": 4,
+      "carried_at_timeout": 4,
+      "distinct_joint_position_states_in_last_100_steps": 1
+    },
+    {
+      "map_seed": 1007,
+      "deliveries": 0,
+      "pickups": 4,
+      "carried_at_timeout": 4,
+      "distinct_joint_position_states_in_last_100_steps": 1
+    },
+    {
+      "map_seed": 1008,
+      "deliveries": 0,
+      "pickups": 0,
+      "carried_at_timeout": 0,
+      "distinct_joint_position_states_in_last_100_steps": 26
+    },
+    {
+      "map_seed": 1011,
+      "deliveries": 0,
+      "pickups": 4,
+      "carried_at_timeout": 4,
+      "distinct_joint_position_states_in_last_100_steps": 1
+    },
+    {
+      "map_seed": 1012,
+      "deliveries": 0,
+      "pickups": 4,
+      "carried_at_timeout": 4,
+      "distinct_joint_position_states_in_last_100_steps": 1
+    }
+  ]
+}

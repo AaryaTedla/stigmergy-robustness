@@ -1,0 +1,178 @@
+{
+  "full-seed-37": {
+    "status": "completed",
+    "training_config": {
+      "seed": 37,
+      "total_transitions": 300000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "observation_mode": "full",
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "elapsed_seconds": 97.0553412620211,
+    "requested_agent_transitions": 300000,
+    "actual_agent_transitions": 300032,
+    "parameters_changed": true,
+    "checkpoint_roundtrip": true,
+    "initial_parameter_sha256": "50120189abeaec393ec48761ab2a1f8aa4009ebf3a2430a6f2b3bb92ca4f84d4",
+    "final_parameter_sha256": "fcd66f340243abf5377ff64696366349b22c25a485ac01b69ea52defa6530365"
+  },
+  "full-seed-47": {
+    "status": "completed",
+    "training_config": {
+      "seed": 47,
+      "total_transitions": 300000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "observation_mode": "full",
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "elapsed_seconds": 93.09094865596853,
+    "requested_agent_transitions": 300000,
+    "actual_agent_transitions": 300032,
+    "parameters_changed": true,
+    "checkpoint_roundtrip": true,
+    "initial_parameter_sha256": "0d8bc593ce0ee60e1fa3853eafab2aac4882c4ad4bb3942db50c1b05a529539e",
+    "final_parameter_sha256": "95c0b4ec3e18c7b1f10b26487eb8e1612733071e7a8f23a1ff4a39c747cb7898"
+  },
+  "no_pheromone-seed-37": {
+    "status": "completed",
+    "training_config": {
+      "seed": 37,
+      "total_transitions": 300000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "observation_mode": "no_pheromone",
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "elapsed_seconds": 99.0886295309756,
+    "requested_agent_transitions": 300000,
+    "actual_agent_transitions": 300032,
+    "parameters_changed": true,
+    "checkpoint_roundtrip": true,
+    "initial_parameter_sha256": "50120189abeaec393ec48761ab2a1f8aa4009ebf3a2430a6f2b3bb92ca4f84d4",
+    "final_parameter_sha256": "28f985cf153a79f80a23bee2719da542e38c0f21f5ce098ee5e7b065a2a0735b"
+  },
+  "no_pheromone-seed-47": {
+    "status": "completed",
+    "training_config": {
+      "seed": 47,
+      "total_transitions": 300000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "observation_mode": "no_pheromone",
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "elapsed_seconds": 97.31153426499804,
+    "requested_agent_transitions": 300000,
+    "actual_agent_transitions": 300032,
+    "parameters_changed": true,
+    "checkpoint_roundtrip": true,
+    "initial_parameter_sha256": "0d8bc593ce0ee60e1fa3853eafab2aac4882c4ad4bb3942db50c1b05a529539e",
+    "final_parameter_sha256": "1f209da7a0da56e68fbe4b2317e5ffe453e341e34c1f56153971195f07b76a1e"
+  }
+}

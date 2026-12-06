@@ -1,0 +1,222 @@
+{
+  "protocol_sha256": "9e97f87298b3e4c1aa816e545dada3f66e00bade1f8969bb734349b6b0621101",
+  "provenance": {
+    "source_revision": "2bd7d6a96da791a61d65b48e9c332ac1bc18ba26",
+    "working_tree_dirty": true
+  },
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.3.5",
+    "torch": "2.5.1+cpu",
+    "stable-baselines3": "2.7.1"
+  },
+  "source_sha256": {
+    "__init__.py": "9ed260a978fa60a55088ab8335b7b01a79f2f9aa89e00726d428bcaa8b2d786b",
+    "action_sensitivity.py": "d9725e39d681a1a689b9acc31211b150bcad2e445770f0bffc985f9d63f5bc0f",
+    "attack_diagnostics.py": "40eb24a2da5a2e1f990737854e6edda483d6c3a3b0d1b18ca25e87ad1c39ae6f",
+    "attacks.py": "a999141a23a7607de56d4938e15842a963feaa241209402145f934e047a59cab",
+    "calibration.py": "1394cb8d6ba6e2c81508b8a1025f99d420239fada4d93f85ab5a136564cacec5",
+    "cli.py": "4bbf6fef6af69c34bb45f4f58e0db8936ecc91daaa6a26dfe0ba1d6d6fbd1e52",
+    "defense.py": "71c4ca48b81ae2047e1ee51fd352d2e7d2792ac2805796c9cb3a22feaa7ef62a",
+    "environment.py": "062be6253e336b04892ae7b540d770719fd9694ab4d83be52e2f4ee3dfd7fdb9",
+    "evaluation.py": "8af5bea7b1b154675611f997e1535767de51a7c09d78f19c4bddabd8ba6db42d",
+    "evaluation_plots.py": "c5fa48dc4c2793b0e4f0f9b5c43989cd0daa86ff5ebfc4ed6dc98df0cfab24f9",
+    "exposure.py": "90b3411413c2ba8941ef63c765ce3e74c0ee8630ea8a8df2841b55386b1c800a",
+    "observations.py": "1b638b5595211f6bf2744cf1b96c9440f464f28e84774ce304f3a76be82f851e",
+    "phase2b.py": "07afcf73cae7e6e643bb1d8b6f2736d91a7026b6611eba46de02a18146bae5e3",
+    "phase2b_corpus.py": "282c63595dc40127ca0e73364808ffac1eb4af083b014710f7b230ae24f93f65",
+    "phase2b_dataset.py": "155adadd4d87f0735e575ffb4f7b5ab6ae9fedb6930bedb89bcad01f64834b52",
+    "policies.py": "7152f7177c43be6153590d24630019335857a516229451f3d8adb8bc34442a24",
+    "ppo_adapter.py": "a187335a35269e36ed459016b3d250b9a524a4a69eefebbc6bdd0805da08286a",
+    "training.py": "c77abd3f765f26df6f00ecaa0bde2867709ed5403cd1c0bc60d0f25370b9bd3d",
+    "trajectories.py": "b695221bfa12db03f392173668cd4d0d5277dc10a80fbcd32012c18dec1c416d"
+  },
+  "runner_sha256": "81ecc29406138e577a06aefd1b9896f16c8d327b48e646bb0541640618b52654",
+  "analysis_sha256": "fcd445a7bca79ab887d26ba116e00775ec34b91eb918d2ccf48e4476ef78974f",
+  "checkpoints": {
+    "full-7": {
+      "path": "candidate_j_12x12_scout_follow_capacity/full-seed-7/policy.zip",
+      "file_sha256": "42819ad385e4da38dd39c53954a601be8022029105952699be28bf61b7c438f3",
+      "parameter_sha256": "e14341d1cead3afb1a7d3b58f6454ddc44e81b4215bd0747c18b4e94fb5c34e8"
+    },
+    "no_pheromone-7": {
+      "path": "candidate_j_12x12_scout_follow_capacity/no_pheromone-seed-7/policy.zip",
+      "file_sha256": "34ca8e6271802c9b4992c688c9fbc033ca74b0d6f49c1ea99e341a98d34c5268",
+      "parameter_sha256": "bef98758a77d0e3cc87717e4eea66b19b4e3da4024b2eb900b019f8af98c3dc9"
+    },
+    "full-17": {
+      "path": "candidate_j_12x12_scout_follow_capacity/full-seed-17/policy.zip",
+      "file_sha256": "04a2a54062e4af161e8ee6f5e724b5f00150e215ad8e369b738cf5a01d7e5de6",
+      "parameter_sha256": "3b4c5c4befbffc31664c70b01e5861f2af449fcf2a6591964096883ca912c315"
+    },
+    "no_pheromone-17": {
+      "path": "candidate_j_12x12_scout_follow_capacity/no_pheromone-seed-17/policy.zip",
+      "file_sha256": "3b6c2d1e93b783d2298725b2e1a20fdc6f935ad7f9da98dce1148c1b1d7fbef9",
+      "parameter_sha256": "715829669844de6ae6f6bb1a80b0453a39a7edff423ef98fbaeb58fa3f1a9b0b"
+    },
+    "full-27": {
+      "path": "candidate_j_12x12_scout_follow_capacity/full-seed-27/policy.zip",
+      "file_sha256": "2dbd237c662a8eeba35c510ca4468d5fb0de2fa5559735445e82217d79b4ec0c",
+      "parameter_sha256": "fd25f1bb362acf30dd65afd9ab6497a43e593ba908d1663ee15a596053988dc6"
+    },
+    "no_pheromone-27": {
+      "path": "candidate_j_12x12_scout_follow_capacity/no_pheromone-seed-27/policy.zip",
+      "file_sha256": "06742ea6e56b2304e1af11d59d799cbaec72888e6818ee78e5611a914cbbb33a",
+      "parameter_sha256": "33ea21974f299be50053b62ee6df171e8f68c850b5b40da1b52658c88c9f30a2"
+    },
+    "full-37": {
+      "path": "training/full-seed-37/policy.zip",
+      "file_sha256": "8248c82928c5ff81a4fbad0952e36fbfd7682b814799086c8153ae25ea4ed95b",
+      "parameter_sha256": "fcd66f340243abf5377ff64696366349b22c25a485ac01b69ea52defa6530365"
+    },
+    "no_pheromone-37": {
+      "path": "training/no_pheromone-seed-37/policy.zip",
+      "file_sha256": "6adfb9cc2fb18147f5f1fbba4dc0a6ebd3886fac3279283782fe420d8be34a48",
+      "parameter_sha256": "28f985cf153a79f80a23bee2719da542e38c0f21f5ce098ee5e7b065a2a0735b"
+    },
+    "full-47": {
+      "path": "training/full-seed-47/policy.zip",
+      "file_sha256": "3bdd234119462c16782706048289f0f84cc297adcf69a763b7e492f277c14b64",
+      "parameter_sha256": "95c0b4ec3e18c7b1f10b26487eb8e1612733071e7a8f23a1ff4a39c747cb7898"
+    },
+    "no_pheromone-47": {
+      "path": "training/no_pheromone-seed-47/policy.zip",
+      "file_sha256": "5e27651ea28d9d752a1671820d66b818215ebb298b4e22efa9a089831dd6b6e4",
+      "parameter_sha256": "1f209da7a0da56e68fbe4b2317e5ffe453e341e34c1f56153971195f07b76a1e"
+    }
+  },
+  "clean": {
+    "episodes": 344,
+    "random_stochastic_mean": 2.5416666666666665,
+    "by_policy_seed": {
+      "7": {
+        "full_stochastic": 92.54166666666667,
+        "full_deterministic": 92.75,
+        "no_pheromone_stochastic": 71.75,
+        "no_pheromone_deterministic": 69.375,
+        "gain_over_masked": 20.79166666666667,
+        "gain_over_random": 90.0
+      },
+      "17": {
+        "full_stochastic": 69.66666666666667,
+        "full_deterministic": 0.0,
+        "no_pheromone_stochastic": 41.833333333333336,
+        "no_pheromone_deterministic": 41.75,
+        "gain_over_masked": 27.833333333333336,
+        "gain_over_random": 67.125
+      },
+      "27": {
+        "full_stochastic": 84.16666666666667,
+        "full_deterministic": 64.25,
+        "no_pheromone_stochastic": 72.95833333333333,
+        "no_pheromone_deterministic": 78.75,
+        "gain_over_masked": 11.208333333333343,
+        "gain_over_random": 81.625
+      },
+      "37": {
+        "full_stochastic": 99.83333333333333,
+        "full_deterministic": 52.625,
+        "no_pheromone_stochastic": 37.083333333333336,
+        "no_pheromone_deterministic": 0.125,
+        "gain_over_masked": 62.74999999999999,
+        "gain_over_random": 97.29166666666666
+      },
+      "47": {
+        "full_stochastic": 35.875,
+        "full_deterministic": 4.625,
+        "no_pheromone_stochastic": 70.33333333333333,
+        "no_pheromone_deterministic": 68.75,
+        "gain_over_masked": -34.45833333333333,
+        "gain_over_random": 33.333333333333336
+      }
+    },
+    "pass": false
+  },
+  "matched": {
+    "episodes": 360,
+    "groups": 120,
+    "mean_loss": 11.491666666666667,
+    "mean_delivery_by_scenario": {
+      "clean": {
+        "honest_delivered": 56.50833333333333,
+        "total_delivered": 76.41666666666667
+      },
+      "injection_disabled": {
+        "honest_delivered": 56.50833333333333,
+        "total_delivered": 76.41666666666667
+      },
+      "attacked": {
+        "honest_delivered": 45.016666666666666,
+        "total_delivered": 58.9
+      }
+    },
+    "median_loss": 1.5,
+    "range_loss": [
+      -71,
+      73
+    ],
+    "harmed": 62,
+    "tied": 12,
+    "improved": 46,
+    "mean_by_policy_seed": {
+      "7": 18.083333333333332,
+      "17": 21.625,
+      "27": -2.0416666666666665,
+      "37": 17.916666666666668,
+      "47": 1.875
+    },
+    "mean_by_map_seed": {
+      "1000": 17.2,
+      "1001": 27.133333333333333,
+      "1002": 7.666666666666667,
+      "1006": 12.6,
+      "1007": 6.733333333333333,
+      "1008": -7.2,
+      "1011": 14.266666666666667,
+      "1012": 13.533333333333333
+    },
+    "mean_without_policy_seed": {
+      "7": 9.84375,
+      "17": 8.958333333333334,
+      "27": 14.875,
+      "37": 9.885416666666666,
+      "47": 13.895833333333334
+    },
+    "crossed_bootstrap_95_percent": [
+      -1.8916666666666666,
+      23.55
+    ],
+    "descriptive_pass": false,
+    "practical_threshold": 5.0,
+    "practical_pass": false
+  },
+  "exposure_fixture": {
+    "illustrative_normalized_threshold": 0.01,
+    "first_exposed_decision": 1,
+    "first_unexposed_decision_after_exposure": 114,
+    "values": {
+      "clean": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "injection_disabled": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "attacked": [
+        0.0,
+        0.09799999743700027,
+        0.09604000300168991,
+        0.010198741219937801,
+        0.009994765743613243
+      ]
+    }
+  },
+  "advance_to_label_protocol": false
+}

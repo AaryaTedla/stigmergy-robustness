@@ -92,6 +92,32 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J fresh-layout confirmation — 2026-12-06
+
+- [Decision 0020](decisions/0020-candidate-j-fresh-layout-confirmation.md)
+  froze physical layout identities and split assignments. The inventory
+  includes 72 layouts and flags the alias between map seeds 10 and 100.
+  Eight layouts entered confirmation and 12 are reserved for final testing.
+- Scored 344 clean episodes using the six archived checkpoints, four freshly
+  trained checkpoints, and a seeded random reference. Full PPO beat masked
+  PPO on seeds 7, 17, 27 and 37. Seed 47 reversed the comparison (35.88 full,
+  70.33 masked), so the strict clean gate failed.
+- The fixed sustained setting produced 11.49 mean and 1.50 median honest
+  delivery loss in 120 matched groups (360 episodes). The counts were
+  62 harmed, 12 tied and 46 improved. Seed 27 averaged −2.04 loss and the
+  exploratory crossed 95% interval was [−1.89, 23.55]. The harm gate failed.
+- Verified every matched family's control equality and signed losses and
+  retained policy/file hashes. Reconstructed all 108 archived sustained-three
+  episodes and verified residual exposure timing with a separate audit fixture.
+  Final detector labels, dataset collection, fitting and held-out evaluation
+  remain pending. [Report and evidence](../output/review2/candidate-j-confirmation/README.md)
+- [Decision 0021](decisions/0021-candidate-j-seed-47-budget-check.md) ran the
+  clean-only seed-47 budget check on eight separate development layouts.
+  The full-policy mean rose from 32.13 at 300k requested transitions to
+  100.00 at 600k. The equally budgeted masked policy scored 77.79 and 75.04.
+  This one-seed follow-up motivates a fresh multi-seed budget comparison.
+  The pinned Python 3.12.14 CPU suite passed 183 tests.
+
 ### Final-main ESA material audit — 2026-11-15
 
 Checked the current Canva deck and ESA report/study note against remote main

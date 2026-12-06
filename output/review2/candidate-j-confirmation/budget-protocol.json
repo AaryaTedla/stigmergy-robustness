@@ -1,0 +1,24 @@
+{
+  "decision_sha256": "77353b8ebf55310f511c14a211b9d9374e996d587861ffcdb98e126cb933fbc1",
+  "parent_protocol_sha256": "9e97f87298b3e4c1aa816e545dada3f66e00bade1f8969bb734349b6b0621101",
+  "map_seeds": [
+    1017,
+    1028,
+    1041,
+    1044,
+    1046,
+    1051,
+    1061,
+    1068
+  ],
+  "training_seed": 47,
+  "action_seeds": [
+    701,
+    1701,
+    2701
+  ],
+  "requested_budgets": [
+    300000,
+    600000
+  ]
+}

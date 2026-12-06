@@ -1,0 +1,45 @@
+{
+  "protocol_sha256": "da96296766e17834929754761e5baf16f53cde9fd0c9a2f1494420622dafe3be",
+  "runner_sha256": "bf550fb8473bf1644a10ab2ecbc4b08fcb1f24a91f1bbe6b74b52d8a8ea3a90e",
+  "episodes": 96,
+  "results": {
+    "300000-full": {
+      "mean_deliveries": 32.125,
+      "completed": 0
+    },
+    "300000-no_pheromone": {
+      "mean_deliveries": 77.79166666666667,
+      "completed": 5
+    },
+    "600000-full": {
+      "mean_deliveries": 100.0,
+      "completed": 24
+    },
+    "600000-no_pheromone": {
+      "mean_deliveries": 75.04166666666667,
+      "completed": 17
+    }
+  },
+  "checkpoints": {
+    "300000-full": {
+      "path": "training/full-seed-47/policy.zip",
+      "file_sha256": "3bdd234119462c16782706048289f0f84cc297adcf69a763b7e492f277c14b64",
+      "parameter_sha256": "95c0b4ec3e18c7b1f10b26487eb8e1612733071e7a8f23a1ff4a39c747cb7898"
+    },
+    "300000-no_pheromone": {
+      "path": "training/no_pheromone-seed-47/policy.zip",
+      "file_sha256": "5e27651ea28d9d752a1671820d66b818215ebb298b4e22efa9a089831dd6b6e4",
+      "parameter_sha256": "1f209da7a0da56e68fbe4b2317e5ffe453e341e34c1f56153971195f07b76a1e"
+    },
+    "600000-full": {
+      "path": "budget-check/full-seed-47/policy.zip",
+      "file_sha256": "a21bd3f9b3a714b35b14db7b223db89f980aa0d5b842c0668003b011b15a1d49",
+      "parameter_sha256": "b2354ea17ee70eac3fb8c6a4b2b459651f36ded8ea31c29cd45388b6b4fa7829"
+    },
+    "600000-no_pheromone": {
+      "path": "budget-check/no_pheromone-seed-47/policy.zip",
+      "file_sha256": "ecb6c25bfa52f0300f7acc6bfbb3d65bb32c03665cd4fa4031f61bbb43bbb9db",
+      "parameter_sha256": "44925800c17b44574aeaf97dc2c263b37a4e87a7f8de5d0b82f1e8eefb861ffd"
+    }
+  }
+}
