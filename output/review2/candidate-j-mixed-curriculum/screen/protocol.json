@@ -1,0 +1,1382 @@
+{
+  "training_protocol": {
+    "decision_sha256": "ecbd904e0c092a7b6a42e6c99c27938c154a74e598a32fbe8562c6404fc610cb",
+    "runner_sha256": "3c9e6812a22a877585db3e6b5820e35929cba103db8761d55ad05ba836a4baff",
+    "curriculum_protocol_sha256": "d45f6e0ec06433e02217e64da4dc2f6dc348ae1accefba1ac4d5a19b64b5e914",
+    "previous_training_protocol_sha256": "406fd42d9841ee9eeb7683b0fb3f6d768b38bef9ea45f34c0cf140e42060361b",
+    "original_parameter_sha256": {
+      "207": "4552ea4f7293a7e6e2c519ad27c8bd1c9a8504118fe338e3f153626cd2617731",
+      "217": "f08acaf280534e9a9e21b5a438967447cf0b03c7f90d4c3391372615c179af03"
+    },
+    "grid": {
+      "size": 12,
+      "n_agents": 4,
+      "horizon": 1100,
+      "food_per_patch": 50,
+      "deposit": 1.0,
+      "field_cap": 10.0,
+      "evaporation": 0.02,
+      "home_decay": 0.95,
+      "food_layout": "distant_cluster"
+    },
+    "warmup_panels": {
+      "near": [
+        {
+          "seed": 20000,
+          "food": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              4
+            ]
+          ]
+        },
+        {
+          "seed": 20001,
+          "food": [
+            [
+              1,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "seed": 20002,
+          "food": [
+            [
+              1,
+              4
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "seed": 20003,
+          "food": [
+            [
+              1,
+              5
+            ],
+            [
+              1,
+              6
+            ]
+          ]
+        },
+        {
+          "seed": 20004,
+          "food": [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        },
+        {
+          "seed": 20005,
+          "food": [
+            [
+              4,
+              0
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "seed": 20006,
+          "food": [
+            [
+              5,
+              0
+            ],
+            [
+              5,
+              1
+            ]
+          ]
+        },
+        {
+          "seed": 20007,
+          "food": [
+            [
+              5,
+              1
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        },
+        {
+          "seed": 20008,
+          "food": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ]
+        },
+        {
+          "seed": 20009,
+          "food": [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              4
+            ]
+          ]
+        },
+        {
+          "seed": 20010,
+          "food": [
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ]
+        },
+        {
+          "seed": 20011,
+          "food": [
+            [
+              2,
+              2
+            ],
+            [
+              3,
+              2
+            ]
+          ]
+        },
+        {
+          "seed": 20012,
+          "food": [
+            [
+              2,
+              4
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        },
+        {
+          "seed": 20013,
+          "food": [
+            [
+              3,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        },
+        {
+          "seed": 20014,
+          "food": [
+            [
+              4,
+              2
+            ],
+            [
+              5,
+              2
+            ]
+          ]
+        },
+        {
+          "seed": 20015,
+          "food": [
+            [
+              5,
+              1
+            ],
+            [
+              6,
+              1
+            ]
+          ]
+        }
+      ],
+      "medium": [
+        {
+          "seed": 21000,
+          "food": [
+            [
+              0,
+              7
+            ],
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        {
+          "seed": 21001,
+          "food": [
+            [
+              0,
+              8
+            ],
+            [
+              0,
+              9
+            ]
+          ]
+        },
+        {
+          "seed": 21002,
+          "food": [
+            [
+              4,
+              7
+            ],
+            [
+              4,
+              8
+            ]
+          ]
+        },
+        {
+          "seed": 21003,
+          "food": [
+            [
+              5,
+              6
+            ],
+            [
+              5,
+              7
+            ]
+          ]
+        },
+        {
+          "seed": 21004,
+          "food": [
+            [
+              7,
+              1
+            ],
+            [
+              7,
+              2
+            ]
+          ]
+        },
+        {
+          "seed": 21005,
+          "food": [
+            [
+              7,
+              3
+            ],
+            [
+              7,
+              4
+            ]
+          ]
+        },
+        {
+          "seed": 21006,
+          "food": [
+            [
+              8,
+              2
+            ],
+            [
+              8,
+              3
+            ]
+          ]
+        },
+        {
+          "seed": 21007,
+          "food": [
+            [
+              10,
+              0
+            ],
+            [
+              10,
+              1
+            ]
+          ]
+        },
+        {
+          "seed": 21008,
+          "food": [
+            [
+              0,
+              8
+            ],
+            [
+              1,
+              8
+            ]
+          ]
+        },
+        {
+          "seed": 21009,
+          "food": [
+            [
+              2,
+              6
+            ],
+            [
+              3,
+              6
+            ]
+          ]
+        },
+        {
+          "seed": 21010,
+          "food": [
+            [
+              2,
+              9
+            ],
+            [
+              3,
+              9
+            ]
+          ]
+        },
+        {
+          "seed": 21011,
+          "food": [
+            [
+              4,
+              4
+            ],
+            [
+              5,
+              4
+            ]
+          ]
+        },
+        {
+          "seed": 21012,
+          "food": [
+            [
+              4,
+              6
+            ],
+            [
+              5,
+              6
+            ]
+          ]
+        },
+        {
+          "seed": 21013,
+          "food": [
+            [
+              6,
+              5
+            ],
+            [
+              7,
+              5
+            ]
+          ]
+        },
+        {
+          "seed": 21014,
+          "food": [
+            [
+              7,
+              2
+            ],
+            [
+              8,
+              2
+            ]
+          ]
+        },
+        {
+          "seed": 21015,
+          "food": [
+            [
+              10,
+              0
+            ],
+            [
+              11,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "thresholds": [
+      100352,
+      200704
+    ],
+    "actual_agent_transitions": 500224,
+    "layouts": {
+      "distant": [
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((10, 9), (10, 10))",
+          "seed": 1132,
+          "food": [
+            [
+              10,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "distance": 17,
+          "orientation": "horizontal",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((5, 11), (6, 11))",
+          "seed": 1187,
+          "food": [
+            [
+              5,
+              11
+            ],
+            [
+              6,
+              11
+            ]
+          ],
+          "distance": 14,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((7, 10), (8, 10))",
+          "seed": 1188,
+          "food": [
+            [
+              7,
+              10
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "distance": 15,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((9, 10), (10, 10))",
+          "seed": 1296,
+          "food": [
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "distance": 17,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((8, 8), (8, 9))",
+          "seed": 1329,
+          "food": [
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "distance": 14,
+          "orientation": "horizontal",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        }
+      ],
+      "shorter": [
+        {
+          "seed": 30000,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30001,
+          "food": [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30002,
+          "food": [
+            [
+              2,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30003,
+          "food": [
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30004,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30005,
+          "food": [
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30006,
+          "food": [
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30007,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical",
+          "band": "shorter"
+        }
+      ]
+    },
+    "actions": {
+      "distant": [
+        801,
+        1801,
+        2801,
+        3801
+      ],
+      "shorter": [
+        902,
+        1902,
+        2902
+      ]
+    },
+    "training": {
+      "seed-207_original_full": {
+        "seed": 207,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-207_mixed_full": {
+        "seed": 207,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-217_original_full": {
+        "seed": 217,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-217_mixed_full": {
+        "seed": 217,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-257_mixed_full": {
+        "seed": 257,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-257_mixed_no_pheromone": {
+        "seed": 257,
+        "observation_mode": "no_pheromone",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-267_mixed_full": {
+        "seed": 267,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-267_mixed_no_pheromone": {
+        "seed": 267,
+        "observation_mode": "no_pheromone",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-277_mixed_full": {
+        "seed": 277,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-277_mixed_no_pheromone": {
+        "seed": 277,
+        "observation_mode": "no_pheromone",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-287_mixed_full": {
+        "seed": 287,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-287_mixed_no_pheromone": {
+        "seed": 287,
+        "observation_mode": "no_pheromone",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-297_mixed_full": {
+        "seed": 297,
+        "observation_mode": "full",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      },
+      "seed-297_mixed_no_pheromone": {
+        "seed": 297,
+        "observation_mode": "no_pheromone",
+        "total_transitions": 500000,
+        "n_steps": 128,
+        "batch_size": 64,
+        "n_epochs": 4,
+        "learning_rate": 0.0003,
+        "gamma": 0.99,
+        "train_map_seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "diagnostic_map_seeds": [
+          100,
+          101,
+          102,
+          103
+        ]
+      }
+    },
+    "mixed_reset_period": 4,
+    "early_target_snapshot": 250368,
+    "pickup_and_return_gate": 0.8,
+    "seed_217_max_clean_cost": 5
+  },
+  "training_protocol_sha256": "57f9e7f34c143f56f28907a2f3ef8f98c3601b5506766c206821a8bc3e93d8b2",
+  "stage": "screen",
+  "layouts": {
+    "distant": 5,
+    "shorter": 8
+  },
+  "checkpoints": {
+    "seed-207_original_full": {
+      "snapshots": {
+        "medium_entry": {
+          "transitions": 102400,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 152,
+            "target": 0,
+            "late_medium": 0
+          },
+          "parameter_sha256": "5d1328c9ce2b29ae6d3325672f462619c496d4850ca22129d39647b680a218d0",
+          "file_sha256": "9d6a1f93d5dc1f85cfa25fc77d9c7b3fa28fda03edb713b57b3cb57138111524"
+        },
+        "late_entry": {
+          "transitions": 202240,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 99780,
+            "target": 212,
+            "late_medium": 0
+          },
+          "parameter_sha256": "58db252f1b6d1e3f2d29d745f6734c15b35180ad034a1375f7ee3052da0c2111",
+          "file_sha256": "5a9064b823273f19120eab21e511f3a4887dd8f7295811f34f294a3802869b0d"
+        },
+        "early_target": {
+          "transitions": 250368,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 99780,
+            "target": 48340,
+            "late_medium": 0
+          },
+          "parameter_sha256": "0fc78eb560fa47c3aa143a33a2afc41dbb83a1ce84c2fd9d1bceced995df25c2",
+          "file_sha256": "ec60a4966cff8360c746c780bda928c3cfbf20d737eb11a3cd77127c9e4543c6"
+        },
+        "final": {
+          "transitions": 500224,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 99780,
+            "target": 298196,
+            "late_medium": 0
+          },
+          "parameter_sha256": "4552ea4f7293a7e6e2c519ad27c8bd1c9a8504118fe338e3f153626cd2617731",
+          "file_sha256": "46329d56fab07e8aef180cff7af153d25c95ffd1f4653c719dc733fb0f2a4eaf"
+        }
+      },
+      "late_resets": 68,
+      "late_medium_resets": 0
+    },
+    "seed-207_mixed_full": {
+      "snapshots": {
+        "medium_entry": {
+          "transitions": 102400,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 152,
+            "target": 0,
+            "late_medium": 0
+          },
+          "parameter_sha256": "5d1328c9ce2b29ae6d3325672f462619c496d4850ca22129d39647b680a218d0",
+          "file_sha256": "813d0983e5fe4365d1328a48df177109e63e5add9626c69b1564983ee494e458"
+        },
+        "late_entry": {
+          "transitions": 202240,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 99780,
+            "target": 0,
+            "late_medium": 212
+          },
+          "parameter_sha256": "65ceade466d1d581a26fbfaad1d9d1f89d320d15959ba30c599ac683f3d58ded",
+          "file_sha256": "06c82f53becf7ebf865107541b8bb5a81367dc080c85cade3fe2ea7ee2c6acca"
+        },
+        "early_target": {
+          "transitions": 250368,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 99780,
+            "target": 39600,
+            "late_medium": 8740
+          },
+          "parameter_sha256": "ece77c7dd972702222965d5089977312823029e3d477a32c348b15003a3d0e11",
+          "file_sha256": "0c888daf6fad84dae601e51e4862406b287564aaa74032dab48a5e39ca5b4fe0"
+        },
+        "final": {
+          "transitions": 500224,
+          "phase_transitions": {
+            "near": 102248,
+            "medium": 99780,
+            "target": 234212,
+            "late_medium": 63984
+          },
+          "parameter_sha256": "9220f78ab66533ffc1ba5e6b060e1e0b8d13806b0b193b71650ccd73023bf27f",
+          "file_sha256": "2c76e8bbc2b400ff40be094b849aadecf5291b5d61702636ecb8d3d600422539"
+        }
+      },
+      "late_resets": 81,
+      "late_medium_resets": 21
+    },
+    "seed-217_original_full": {
+      "snapshots": {
+        "medium_entry": {
+          "transitions": 101888,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 84,
+            "target": 0,
+            "late_medium": 0
+          },
+          "parameter_sha256": "c45e7b77fe3f8e33760f09ab1ba8b4ceb89d21f2e325101d0be7d5c81f044825",
+          "file_sha256": "4dd1d8ff75d2fbb91bb2e833dd952a3fc0a00dd399f91507798cbdaaaf462487"
+        },
+        "late_entry": {
+          "transitions": 201216,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 98916,
+            "target": 496,
+            "late_medium": 0
+          },
+          "parameter_sha256": "e7331cfb0987f0426ec369420551cf0e951782ff7aed05faa46933a6db5c23ca",
+          "file_sha256": "4ef16b39f74dc6a1f28324d9b4ee1b41cdc38746ff0089ddb8bc53fcaf20bc35"
+        },
+        "early_target": {
+          "transitions": 250368,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 98916,
+            "target": 49648,
+            "late_medium": 0
+          },
+          "parameter_sha256": "b10a5fae3e1194cd60d467e0e14f9ebb5a96e02d93dc0a4ea71138c065c27edf",
+          "file_sha256": "df50763be85b8d397361f5207213e7ce47fcfbe48c07ba700ab230e470060f40"
+        },
+        "final": {
+          "transitions": 500224,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 98916,
+            "target": 299504,
+            "late_medium": 0
+          },
+          "parameter_sha256": "f08acaf280534e9a9e21b5a438967447cf0b03c7f90d4c3391372615c179af03",
+          "file_sha256": "a3243c65b7f09e3c36baf214ea267947d6a633d0d695f2c08defe610e35ba10b"
+        }
+      },
+      "late_resets": 79,
+      "late_medium_resets": 0
+    },
+    "seed-217_mixed_full": {
+      "snapshots": {
+        "medium_entry": {
+          "transitions": 101888,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 84,
+            "target": 0,
+            "late_medium": 0
+          },
+          "parameter_sha256": "c45e7b77fe3f8e33760f09ab1ba8b4ceb89d21f2e325101d0be7d5c81f044825",
+          "file_sha256": "9f1cfae919d4e8e203a78b148502dec5c87c4f3e1218309d89a47304ed8890c1"
+        },
+        "late_entry": {
+          "transitions": 201216,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 98916,
+            "target": 0,
+            "late_medium": 496
+          },
+          "parameter_sha256": "e7331cfb0987f0426ec369420551cf0e951782ff7aed05faa46933a6db5c23ca",
+          "file_sha256": "f807f1e322c3ddb7167cf49f4274f9969a448cbe17b6211183a99cf737ad2d1d"
+        },
+        "early_target": {
+          "transitions": 250368,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 98916,
+            "target": 36468,
+            "late_medium": 13180
+          },
+          "parameter_sha256": "180091bee38ccf29239777f7263bdcd68f81b63867f85d4b7e228d4eeefa86b9",
+          "file_sha256": "4d4d5f0d935098c564ebdb3dee3c334421d4a8cd31648fe017ad084031bb8996"
+        },
+        "final": {
+          "transitions": 500224,
+          "phase_transitions": {
+            "near": 101804,
+            "medium": 98916,
+            "target": 231464,
+            "late_medium": 68040
+          },
+          "parameter_sha256": "1bc1c53ee5a184a043d88125e72a2931ea36538bdf5632cff95c381f4641c05f",
+          "file_sha256": "a541e68583497274ba21fa4f3a6564dcfad54807c80ba5bb77d6502b900f9d5a"
+        }
+      },
+      "late_resets": 82,
+      "late_medium_resets": 21
+    }
+  }
+}

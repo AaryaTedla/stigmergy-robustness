@@ -1,0 +1,15 @@
+job,phase,completed_episodes,episodes_with_pickups,mean_deliveries
+seed-207_original_full,medium,30,25,72.0
+seed-207_original_full,near,34,34,84.61764705882354
+seed-207_original_full,target,67,0,0.0
+seed-207_mixed_full,late_medium,20,20,94.25
+seed-207_mixed_full,medium,30,25,72.0
+seed-207_mixed_full,near,34,34,84.61764705882354
+seed-207_mixed_full,target,60,54,79.56666666666666
+seed-217_original_full,medium,31,30,78.3225806451613
+seed-217_original_full,near,36,36,85.97222222222223
+seed-217_original_full,target,78,75,91.43589743589743
+seed-217_mixed_full,late_medium,21,18,66.85714285714286
+seed-217_mixed_full,medium,31,30,78.3225806451613
+seed-217_mixed_full,near,36,36,85.97222222222223
+seed-217_mixed_full,target,60,60,94.5

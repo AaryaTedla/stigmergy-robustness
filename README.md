@@ -14,11 +14,17 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The mixed curriculum restored seed 207's pickup and return on all 44
+development cases. Seed 217 cleared those rate checks and fell short of
+the additional delivery safeguard. An independent clean comparison was
+frozen to check transfer across five new seeds. Full labelled collection
+remains pending.
+[Mixed curriculum screen](output/review2/candidate-j-mixed-curriculum/README.md)
+
 The timeout failure audit found that seed 207 reached no food view on
 either development panel after its target-stage training stalled. Seed
 217 lost pickups with the gentler timeout under the fixed perturbation
-on both panels. The next proposed experiment tests a mixed late-stage
-curriculum. Full labelled collection remains pending.
+on both panels. Full labelled collection remains pending.
 [Failure audit and next experiments](output/review2/candidate-j-timeout-failure-audit/README.md)
 
 The gentler timeout fell short on eight fresh shorter layouts with five

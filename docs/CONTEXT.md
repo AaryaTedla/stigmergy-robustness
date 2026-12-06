@@ -92,6 +92,20 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J mixed curriculum screen — 2026-12-07
+
+- [Decision 0036](decisions/0036-candidate-j-mixed-curriculum-screen.md)
+  reproduced the two original checkpoints and compared them with two
+  mixed jobs at 500,224 transitions. Mixed seed 207 reached pickup and
+  return on all 44 clean development cases.
+- Mixed seed 217 met the pickup and return rate targets but lost
+  45.10 distant and 25.88 shorter mean deliveries. The original
+  screen's additional five-unit delivery safeguard failed.
+- Verified 16 checkpoint roundtrips, 48 overlapping archived outcomes
+  and byte-identical scoring across 332 cases. All 222 tests passed.
+  Full labelled collection remains pending.
+  [Screen results](../output/review2/candidate-j-mixed-curriculum/README.md)
+
 ### Candidate J search and timeout failure audit — 2026-12-07
 
 - [Decision 0035](decisions/0035-candidate-j-timeout-failure-audit.md)

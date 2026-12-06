@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J mixed curriculum screen — 2026-12-07
+
+- Reproduced two original PPO checkpoints and verified two mixed
+  curriculum jobs. Mixed seed 207 restored pickup and return on all
+  44 clean cases.
+- Mixed seed 217 reached the pickup and return targets and fell
+  short of the screen's delivery safeguard. Reproduced 332 clean
+  episode scores and passed all 222 tests.
+
 ### Candidate J search and timeout failure audit — 2026-12-07
 
 - Verified 440 development replays and matched 272 archived
