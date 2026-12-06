@@ -92,6 +92,26 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J five-seed training-budget comparison — 2026-12-06
+
+- [Decision 0022](decisions/0022-candidate-j-multi-seed-budget-comparison.md)
+  locked five fresh training seeds and 12 unused physical layouts. All 20
+  independent full and masked PPO jobs passed checkpoint roundtrip checks
+  at 300,032 or 600,064 actual agent transitions. Verified all 720 sampled
+  and 240 deterministic episode keys and the frozen checkpoint hashes.
+- Full PPO averaged 53.96 deliveries at 300k and 58.54 at 600k. The paired
+  gain of +4.58 had an exploratory 95% interval of [−2.57, +15.76], with
+  positive gains for two of five seeds. Masked PPO gained +14.33. The
+  sampled full-minus-masked gap narrowed by 9.75 deliveries.
+- Full PPO beat the 600k masked policy on three of five seeds. Seeds 67 and
+  77 recorded zero deliveries at both budgets. Their full policies recorded
+  one first pickup across 144 sampled trials, locating the main observed
+  failure before the first pickup. The new seeds varied substantially
+  compared with the seed-47 diagnostic. Both advancement gates failed
+  and the detector dataset remains pending.
+- The pinned Python 3.12.14 CPU suite passed 186 tests.
+  [Report, scores and commands](../output/review2/candidate-j-multiseed-budget/README.md)
+
 ### Candidate J fresh-layout confirmation — 2026-12-06
 
 - [Decision 0020](decisions/0020-candidate-j-fresh-layout-confirmation.md)

@@ -14,6 +14,11 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The five-seed Candidate J budget comparison found a mean full PPO gain of
+4.58 deliveries at 600k, with improvement on two of five seeds. Both the
+budget-improvement and all-seed clean gates failed. The detector dataset
+remains pending. See the [five-seed budget report](output/review2/candidate-j-multiseed-budget/README.md).
+
 The 6 December Candidate J confirmation tested eight new physical layouts.
 Full PPO beat masked PPO in four of five training seeds. The fixed sustained
 setting averaged 11.49 fewer honest deliveries across 120 pairs, with a

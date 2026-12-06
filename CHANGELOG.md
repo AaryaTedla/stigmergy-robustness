@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J five-seed budget comparison — 2026-12-06
+
+- Added the frozen 20-job training and scoring matrix with checkpoint
+  provenance, paired analysis and a reproducible report.
+- Verified 960 clean episodes across 12 fresh layouts. The full policy's
+  +4.58 mean delivery gain and two positive seeds fell short of the budget
+  gate. Seed 67 and seed 77 also failed the 600k comparison with masked PPO.
+  The pinned suite passed 186 tests.
+
 ### Candidate J fresh-layout confirmation — 2026-12-06
 
 - Added a physical-layout inventory and frozen panel allocation, clean
