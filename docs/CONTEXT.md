@@ -92,6 +92,17 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J seed 317 retrieval-decision audit — 2026-12-07
+
+[Decision 0046](decisions/0046-candidate-j-seed-317-retrieval-decisions.md)
+matched the 12 archived episodes and audited agent 2's local rows.
+In case 1902, PPO sampled west at decision 82 while north could
+pick up stocked food. In 2902 both local rows and south proposals
+matched at decision 51, and the timeout executed east. The audit
+reproduced exactly and all 240 tests passed. Full labelled collection
+and final evaluation remain pending.
+[Decision traces and proposed probes](../output/review2/candidate-j-seed-317-retrieval-audit/README.md)
+
 ### Candidate J three-move local search escape — 2026-12-07
 
 [Decision 0045](decisions/0045-candidate-j-local-search-escape.md)

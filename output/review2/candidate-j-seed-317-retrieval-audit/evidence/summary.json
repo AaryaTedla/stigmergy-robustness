@@ -1,0 +1,43 @@
+{
+  "archived_episodes_matched": 12,
+  "decision_rows": 240,
+  "second_route_splits": [
+    {
+      "kind": "observation",
+      "decision": 52,
+      "same_position": false,
+      "changed_observation_fields": [
+        "food_pheromone",
+        "home_pheromone",
+        "boundary"
+      ],
+      "undefended_proposed": "south",
+      "escape_proposed": "south",
+      "undefended_executed": "south",
+      "escape_executed": "south"
+    },
+    {
+      "kind": "proposal",
+      "decision": 53,
+      "same_position": false,
+      "changed_observation_fields": [
+        "food_pheromone",
+        "home_pheromone"
+      ],
+      "undefended_proposed": "east",
+      "escape_proposed": "south",
+      "undefended_executed": "east",
+      "escape_executed": "south"
+    },
+    {
+      "kind": "executed",
+      "decision": 51,
+      "same_position": true,
+      "changed_observation_fields": [],
+      "undefended_proposed": "south",
+      "escape_proposed": "south",
+      "undefended_executed": "south",
+      "escape_executed": "east"
+    }
+  ]
+}

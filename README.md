@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The seed-317 decision audit found that PPO sampled a move past
+reachable food in case 1902. In case 2902, the timeout changed the
+first differing post-delivery move despite identical local inputs
+and PPO proposals. Full labelled collection remains pending.
+[Visible-food and second-trip audit](output/review2/candidate-j-seed-317-retrieval-audit/README.md)
+
 The three-move local search escape left both seed-317 failures in
 place and recovered 19.13 more honest deliveries per case than the
 cooldown on seed 337's archived panel. This is a development check.

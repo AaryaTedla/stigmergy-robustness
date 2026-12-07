@@ -1,0 +1,5 @@
+action_seed,arm,anchor,stop,visible_decisions,one_move_food_decisions,proposed_food_moves,executed_food_moves,own_overrides,first_own_override,first_corner_state,corner_states,agent,honest,search_steps,first_sighting_state,first_pickup_transition,first_delivery_transition,pickups,deliveries,distinct_cells,moving_steps,revisit_moves,outer_boundary_states,min_food_distance,dominant_row,dominant_column,dominant_cell_states,second_pickup_transition,next_search_steps,next_search_distinct_cells,next_search_boundary_states,next_search_food_sighting_state
+1902,undefended,64,67,3,2,1,1,0,,,0,2,True,67,64,67,78,25,25,36,67,32,45,0,11,11,14,200,122,35,104,197
+1902,three_move_local_escape,80,1100,4,2,0,0,69,131,120,871,2,True,1100,80,,,0,0,58,1075,1018,1006,1,11,11,417,,,,,
+2902,undefended,43,105,5,3,1,1,0,,69,26,2,True,32,28,32,43,25,25,32,31,0,15,0,11,2,2,105,62,39,40,100
+2902,three_move_local_escape,43,1100,0,0,0,0,115,51,69,1015,2,True,32,28,32,43,1,1,32,31,0,15,0,11,2,2,,1057,30,973,

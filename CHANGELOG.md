@@ -4,6 +4,14 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J seed 317 retrieval-decision audit — 2026-12-07
+
+- Verified the sampled west move past reachable food in case 1902
+  and the south-to-east override at decision 51 in case 2902.
+- Matched 12 archived episodes, exported 240 focused decisions and
+  reproduced every evidence file independently. All 240 tests passed.
+  Full labelled collection remains pending.
+
 ### Candidate J three-move local search escape — 2026-12-07
 
 - Tested an opt-in local escape capped at three moves. Both seed-317

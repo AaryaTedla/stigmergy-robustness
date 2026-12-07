@@ -1,0 +1,5 @@
+arm,decision,input,food_action_probability,p_stay,p_north,p_east,p_south,p_west
+undefended,64,recorded,0.0,0.00415784,0.01113141,2.128e-05,0.0,0.98468947
+undefended,64,food_pheromone_zeroed,0.0,0.00414733,0.01611571,2.212e-05,0.0,0.97971481
+three_move_local_escape,80,recorded,0.0,0.00414839,0.01642993,2.212e-05,0.0,0.97939956
+three_move_local_escape,80,food_pheromone_zeroed,0.0,0.00414839,0.01642993,2.212e-05,0.0,0.97939956
