@@ -92,6 +92,18 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J seed 317 one-move probes — 2026-12-07
+
+[Decision 0047](decisions/0047-candidate-j-seed-317-one-move-probes.md)
+changed one executed move in each of two archived escape runs. In
+1902, agent 2 picked up at transition 83 and delivered at 94. Honest
+deliveries rose from zero to six. Preserving PPO's south proposal in
+2902 left the second pickup absent and honest deliveries at one.
+Both exact-prefix probes and four archived references reproduced.
+The pinned suite passed 243 tests. Full labelled collection remains
+pending.
+[Episode milestones and proposed next checks](../output/review2/candidate-j-seed-317-one-move-probes/README.md)
+
 ### Candidate J seed 317 retrieval-decision audit — 2026-12-07
 
 [Decision 0046](decisions/0046-candidate-j-seed-317-retrieval-decisions.md)

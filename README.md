@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The seed-317 one-move probes recovered a pickup and return in case
+1902, raising honest deliveries from zero to six. In 2902, preserving
+PPO's south move at decision 51 left the agent at one delivery.
+Full labelled collection remains pending.
+[One-move probe results](output/review2/candidate-j-seed-317-one-move-probes/README.md)
+
 The seed-317 decision audit found that PPO sampled a move past
 reachable food in case 1902. In case 2902, the timeout changed the
 first differing post-delivery move despite identical local inputs

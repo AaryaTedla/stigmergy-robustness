@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J seed 317 one-move probes — 2026-12-07
+
+- Moved north on decision 82 in case 1902. Agent 2 picked up at 83,
+  delivered at 94 and the honest episode total rose from zero to six.
+- Preserved PPO's south move at decision 51 in case 2902. The
+  second pickup remained absent and honest deliveries stayed at one.
+- Verified four archived episodes, both exact forks and a byte-for-byte
+  repeat. All 243 tests passed. Full labelled collection remains pending.
+
 ### Candidate J seed 317 retrieval-decision audit — 2026-12-07
 
 - Verified the sampled west move past reachable food in case 1902
