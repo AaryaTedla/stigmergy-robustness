@@ -92,6 +92,18 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J exact timeout override audit — 2026-12-07
+
+[Decision 0042](decisions/0042-candidate-j-timeout-override-audit.md)
+reproduced all 234 archived perturbed episodes for seeds 317 and 337.
+Compared with undefended PPO, the frozen alarm gate changed honest
+deliveries by −148 and +481 across their 39 cases each. Changes in
+repeated pickups account for most of that difference. Exact-prefix
+probes found both helpful and harmful single-decision effects. The
+four independently repeated cases matched exactly and the pinned
+suite passed 231 tests. Full labelled collection remains pending.
+[Evidence and next experiment](../output/review2/candidate-j-override-audit/README.md)
+
 ### Candidate J alarm-gate transfer and multi-step trail calibration — 2026-12-07
 
 [Decision 0041](decisions/0041-candidate-j-alarm-gate-and-multistep-trails.md)

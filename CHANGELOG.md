@@ -4,6 +4,17 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J exact timeout override audit — 2026-12-07
+
+- Verified 234 archived perturbed episodes for seeds 317 and 337 and
+  reconciled 39,690 exact overrides. The alarm gate changed repeated
+  pickups by −142 and +476 and honest deliveries by −148 and +481.
+- Replayed 97 single-decision suppression branches with matched
+  prefixes. Effects varied by case. Four independent matched cases
+  reproduced exactly. The pinned suite passed 231 tests.
+- Recorded a longer initial-search cooldown as the next experiment.
+  Full labelled collection remains pending.
+
 ### Candidate J alarm-gate transfer and multi-step trail calibration — 2026-12-07
 
 - Evaluated the frozen gate and stricter timeout against undefended PPO

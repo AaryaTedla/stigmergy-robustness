@@ -1,0 +1,57 @@
+{
+  "archived_episodes_matched": 234,
+  "cases": 78,
+  "override_events": 39690,
+  "probe_comparisons": 128,
+  "additional_probe_episodes": 97,
+  "probe_summary": [
+    {
+      "training_seed": 317,
+      "probe": "first_joint",
+      "cases": 39,
+      "honest_target_cases": 24,
+      "kept_better": 0,
+      "ties": 36,
+      "kept_worse": 3,
+      "mean_kept_minus_skipped": -1.3333333333333333,
+      "honest_pickup_change_32": 0,
+      "honest_visible_steps_change_32": 5
+    },
+    {
+      "training_seed": 317,
+      "probe": "first_repeated",
+      "cases": 22,
+      "honest_target_cases": 16,
+      "kept_better": 0,
+      "ties": 20,
+      "kept_worse": 2,
+      "mean_kept_minus_skipped": -0.09090909090909091,
+      "honest_pickup_change_32": 0,
+      "honest_visible_steps_change_32": 0
+    },
+    {
+      "training_seed": 337,
+      "probe": "first_joint",
+      "cases": 38,
+      "honest_target_cases": 23,
+      "kept_better": 15,
+      "ties": 15,
+      "kept_worse": 8,
+      "mean_kept_minus_skipped": 1.5263157894736843,
+      "honest_pickup_change_32": 0,
+      "honest_visible_steps_change_32": 20
+    },
+    {
+      "training_seed": 337,
+      "probe": "first_repeated",
+      "cases": 29,
+      "honest_target_cases": 22,
+      "kept_better": 8,
+      "ties": 15,
+      "kept_worse": 6,
+      "mean_kept_minus_skipped": 1.2413793103448276,
+      "honest_pickup_change_32": -2,
+      "honest_visible_steps_change_32": 10
+    }
+  ]
+}

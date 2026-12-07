@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The exact-override audit found that seed 317 lost 142 repeated
+pickups under the frozen alarm gate, while seed 337 gained 476.
+Single-decision replays showed opposite effects across cases.
+Full labelled collection remains pending.
+[Override audit and next experiment](output/review2/candidate-j-override-audit/README.md)
+
 On five fresh PPO seeds, the frozen alarm-gated timeout recovered
 2.65 mean honest deliveries versus undefended PPO. The paired interval
 spanned zero. Multi-step local trail features increased clean alarm

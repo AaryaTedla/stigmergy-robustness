@@ -1,0 +1,13 @@
+training_seed,band,arm,reference,cases,honest_delivered_change,honest_first_pickups_change,honest_repeat_pickups_change,unfinished_honest_trips_change
+317,distant,alarm_and_strict,persistent_search_loop,15,0,0,0,0
+317,distant,alarm_and_strict,undefended,15,13,0,13,0
+317,distant,persistent_search_loop,undefended,15,13,0,13,0
+317,shorter,alarm_and_strict,persistent_search_loop,24,0,0,0,0
+317,shorter,alarm_and_strict,undefended,24,-161,-8,-155,-2
+317,shorter,persistent_search_loop,undefended,24,-161,-8,-155,-2
+337,distant,alarm_and_strict,persistent_search_loop,15,0,0,0,0
+337,distant,alarm_and_strict,undefended,15,314,7,317,10
+337,distant,persistent_search_loop,undefended,15,314,7,317,10
+337,shorter,alarm_and_strict,persistent_search_loop,24,-3,0,-1,2
+337,shorter,alarm_and_strict,undefended,24,167,9,159,1
+337,shorter,persistent_search_loop,undefended,24,170,9,160,-1
