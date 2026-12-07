@@ -92,6 +92,18 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J three-move local search escape — 2026-12-07
+
+[Decision 0045](decisions/0045-candidate-j-local-search-escape.md)
+tested a bounded first-search escape with a visible-food handoff.
+The new rule retained zero and one deliveries on the two seed-317
+failures. It gained 19.13 honest deliveries per case on seed 337's
+39 cases versus the cooldown, with identical clean trajectories.
+Second-trip records separate first pickup from repeat retrieval.
+The 369-episode diagnostic, 18-episode repeat and 238-test suite
+passed. Full labelled collection and final evaluation are pending.
+[Escape evidence and next check](../output/review2/candidate-j-local-escape/README.md)
+
 ### Candidate J seed 317 search-path audit — 2026-12-07
 
 [Decision 0044](decisions/0044-candidate-j-seed-317-search-path-audit.md)

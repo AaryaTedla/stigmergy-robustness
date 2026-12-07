@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J three-move local search escape — 2026-12-07
+
+- Tested an opt-in local escape capped at three moves. Both seed-317
+  failures stayed at zero and one honest deliveries. Seed 337 gained
+  19.13 mean honest deliveries versus the cooldown at zero clean cost.
+- Verified 246 archived references, 123 new escape episodes, an exact
+  18-episode repeat and 238 passing tests. The panel is diagnostic.
+  Full labelled collection remains pending.
+
 ### Candidate J seed 317 search-path audit — 2026-12-07
 
 - Replayed 18 archived episodes on layout 30001. In the two failures,

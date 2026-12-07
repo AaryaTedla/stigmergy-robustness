@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The three-move local search escape left both seed-317 failures in
+place and recovered 19.13 more honest deliveries per case than the
+cooldown on seed 337's archived panel. This is a development check.
+Full labelled collection remains pending.
+[Local escape results](output/review2/candidate-j-local-escape/README.md)
+
 In seed 317's two cooldown failures, agents returned to the cell
 they had just left in 163 of 165 initial-search pauses. Suppressing the
 first redirect once recovered 52 honest deliveries on one case.

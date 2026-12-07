@@ -1,0 +1,13 @@
+training_seed,band,arm,cases,mean_honest_attacked,mean_honest_clean,honest_pickup_cases,honest_first_pickups,honest_repeat_pickups,honest_second_pickup_agents,honest_second_delivery_agents,honest_escape_starts,honest_escape_moves,honest_three_move_escapes
+317,all,undefended,2,74.5,75.0,2,6,143,6,6,0,0,0
+317,all,alarm_initial_cooldown_32,2,0.5,75.0,1,1,0,0,0,0,0,0
+317,all,three_move_local_escape,2,0.5,75.0,1,1,0,0,0,154,462,154
+337,all,undefended,39,22.794871794871796,74.1025641025641,25,56,837,51,51,0,0,0
+337,all,alarm_initial_cooldown_32,39,38.69230769230769,74.07692307692308,33,72,1454,67,67,0,0,0
+337,all,three_move_local_escape,39,57.82051282051282,74.07692307692308,39,116,2156,108,108,365,1088,360
+337,distant,undefended,15,37.333333333333336,74.73333333333333,11,33,528,33,33,0,0,0
+337,distant,alarm_initial_cooldown_32,15,59.2,74.8,15,41,858,40,40,0,0,0
+337,distant,three_move_local_escape,15,63.86666666666667,74.8,15,45,923,43,43,27,80,26
+337,shorter,undefended,24,13.708333333333334,73.70833333333333,14,23,309,18,18,0,0,0
+337,shorter,alarm_initial_cooldown_32,24,25.875,73.625,18,31,596,27,27,0,0,0
+337,shorter,three_move_local_escape,24,54.041666666666664,73.625,24,71,1233,65,65,338,1008,334
