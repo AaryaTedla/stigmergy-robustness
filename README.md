@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+In seed 317's two cooldown failures, agents returned to the cell
+they had just left in 163 of 165 initial-search pauses. Suppressing the
+first redirect once recovered 52 honest deliveries on one case.
+The other case stayed at one. Full labelled collection remains pending.
+[Seed 317 path audit](output/review2/candidate-j-seed-317-paths/README.md)
+
 The 32-step initial-search cooldown left seed 317's two failures
 in place and increased seed 337's recorded recovery. On five fresh
 policies and eight new shorter layouts it recovered 3.38 mean honest

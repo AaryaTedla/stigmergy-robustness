@@ -92,6 +92,18 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J seed 317 search-path audit — 2026-12-07
+
+[Decision 0044](decisions/0044-candidate-j-seed-317-search-path-audit.md)
+matched 18 archived episodes and two exact-prefix suppression probes
+on layout 30001. In the two failed cooldown runs, 160 of 165
+initial-search pauses found no new cells and 163 returned to the
+override departure cell. Skipping the first joint redirect restored
+52 honest deliveries on action seed 1902. On 2902 one agent completed
+the first trip and saw no more food. The audit reproduced byte for
+byte and all 234 tests passed. Full labelled collection remains pending.
+[Path audit and next experiment](../output/review2/candidate-j-seed-317-paths/README.md)
+
 ### Candidate J 32-step initial-search cooldown — 2026-12-07
 
 [Decision 0043](decisions/0043-candidate-j-initial-search-cooldown.md)

@@ -1,0 +1,44 @@
+{
+  "decision_sha256": "88449c4f45a8d078923b3544124f186de882236e7f6d3126b88114958b4d55fa",
+  "runner_sha256": "3412823bebc71c7e81914900e0115dd97a3ee64456efbd591dc27b70ce253519",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "training_protocol_sha256": "ca8364fa345ad37ea7a7a0beaa31cf1fdac8c4c78b59b44783975626b6e51bab",
+  "layout": {
+    "seed": 30001,
+    "food": [
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "distance": 10,
+    "orientation": "horizontal",
+    "band": "shorter"
+  },
+  "policy_seed": 317,
+  "action_seeds": [
+    902,
+    1902,
+    2902
+  ],
+  "plot_transitions": 128,
+  "references": {
+    "undefended": "eb4dc9c96de913f7d2f2efefeb93e8f66b6c51d4930333c40d993a2f13e1b529",
+    "alarm_initial_cooldown_32": "b3777d9c953e359ebc1df599685d7ebe0f234f9bd0d6fad204b9ce1a018570a9"
+  },
+  "checkpoint": {
+    "transitions": 500224,
+    "phase_transitions": {
+      "near": 101680,
+      "medium": 99980,
+      "target": 236384,
+      "late_medium": 62180
+    },
+    "parameter_sha256": "d251b1eec4c4310ee42234ccf65498fcba7fdd38e3f69c54a8620fc179ba36dc",
+    "file_sha256": "04336c18fd800697bcb0ec09725436a1bddf1f5b6fc163e33d0e2b5b2bc2a3a6"
+  }
+}

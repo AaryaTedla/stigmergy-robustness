@@ -4,6 +4,17 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J seed 317 search-path audit — 2026-12-07
+
+- Replayed 18 archived episodes on layout 30001. In the two failures,
+  160 of 165 initial-search pauses reached no new cells and 163
+  returned to the override departure cell.
+- Skipping the first joint override once recovered 52 honest
+  deliveries on action seed 1902. Action seed 2902 still delivered
+  one unit. Added matched path plots and a proposed local escape.
+- An independent replay reproduced every evidence file. The pinned
+  suite passed 234 tests. Full labelled collection remains pending.
+
 ### Candidate J 32-step initial-search cooldown — 2026-12-07
 
 - The two seed-317 failure cases remained at zero and one honest

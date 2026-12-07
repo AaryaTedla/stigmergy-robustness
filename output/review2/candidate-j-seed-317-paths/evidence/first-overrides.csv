@@ -1,0 +1,5 @@
+action_seed,decision,agent,honest,prior_pickup,prior_delivery,row,column,proposal,override,steps_since_progress,recent_revisits,older_revisits,food_visible_before,proposed_cell_has_food,override_cell_has_food,visible_strength,proposed_strength,override_strength
+1902,34,1,True,False,False,11,11,west,north,34,6,3,False,False,False,0.9800000190734863,0.9800000190734863,0.4615075886249542
+1902,34,3,False,False,False,11,10,east,north,34,7,3,False,False,False,0.9800000190734863,0.9603999853134155,0.0
+2902,35,1,True,False,False,11,10,east,west,35,8,3,False,False,False,0.9800000190734863,0.9603999853134155,0.0
+2902,35,3,False,False,False,11,10,east,north,35,8,3,False,False,False,0.9800000190734863,0.9603999853134155,0.4622611701488495

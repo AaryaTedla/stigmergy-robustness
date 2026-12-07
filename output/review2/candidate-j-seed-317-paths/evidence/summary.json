@@ -1,0 +1,23 @@
+{
+  "archived_episodes_matched": 18,
+  "new_probe_episodes": 2,
+  "pause_windows": 165,
+  "forks": [
+    {
+      "action_seed": 1902,
+      "first_override_decision": 34,
+      "redirected_agents": "1,3",
+      "skip_first_honest_pickup": 683,
+      "skip_first_honest_delivered": 52,
+      "skip_first_trace_sha256": "f8da7ac4d26d560e2c39201ab409ecd664a3332368099c6d36acd7d6b3061be2"
+    },
+    {
+      "action_seed": 2902,
+      "first_override_decision": 35,
+      "redirected_agents": "1,3",
+      "skip_first_honest_pickup": 32,
+      "skip_first_honest_delivered": 1,
+      "skip_first_trace_sha256": "463fefbdd82c1c28a11d0165590c5d7a45ecb9936cbeab42ef56634cff1ce87a"
+    }
+  ]
+}
