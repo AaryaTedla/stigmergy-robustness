@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The 32-step initial-search cooldown left seed 317's two failures
+in place and increased seed 337's recorded recovery. On five fresh
+policies and eight new shorter layouts it recovered 3.38 mean honest
+deliveries with near-zero clean cost and fell short of the recovery
+gate. Full labelled collection remains pending.
+[Cooldown comparison](output/review2/candidate-j-initial-cooldown/README.md)
+
 The exact-override audit found that seed 317 lost 142 repeated
 pickups under the frozen alarm gate, while seed 337 gained 476.
 Single-decision replays showed opposite effects across cases.

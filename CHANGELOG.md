@@ -4,6 +4,18 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J 32-step initial-search cooldown — 2026-12-07
+
+- The two seed-317 failure cases remained at zero and one honest
+  deliveries. Seed 337 gained 139 deliveries over the original gate.
+- On five new policies and eight unused shorter-route layouts, the
+  cooldown recovered 3.38 mean honest deliveries versus undefended
+  PPO, with a paired 95% interval of [−1.14, +9.45] and a mean clean
+  cost of −0.06. It fell short of the recovery gate.
+- Verified 1,314 new episode keys, 594 contrasts, actual cooldown
+  spacing, checkpoint fingerprints and two independently repeated
+  families. All 233 tests passed. Full labelled collection pending.
+
 ### Candidate J exact timeout override audit — 2026-12-07
 
 - Verified 234 archived perturbed episodes for seeds 317 and 337 and

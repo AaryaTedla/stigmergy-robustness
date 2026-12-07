@@ -1,0 +1,730 @@
+{
+  "decision_sha256": "7137cc495195b86a4a044145659a3113a96ba5f3becab1826533a3b0ed1079fa",
+  "runner_sha256": "112b35e21cb6050500b0e393f850e240464a36a3ec8fad344b914ba439e5d4a8",
+  "fresh_training_protocol_sha256": "47790426f6d7cd0e8c867745b97a2ed60d6cb83b6944a1f800da8158027796a3",
+  "runtime_training_protocol_sha256": "47790426f6d7cd0e8c867745b97a2ed60d6cb83b6944a1f800da8158027796a3",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "stage": "fresh",
+  "repeat": false,
+  "panels": [
+    [
+      357,
+      "shorter",
+      [
+        {
+          "seed": 31000,
+          "food": [
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31001,
+          "food": [
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31002,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31003,
+          "food": [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      357,
+      "shorter",
+      [
+        {
+          "seed": 31004,
+          "food": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31005,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31006,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31007,
+          "food": [
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      367,
+      "shorter",
+      [
+        {
+          "seed": 31000,
+          "food": [
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31001,
+          "food": [
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31002,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31003,
+          "food": [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      367,
+      "shorter",
+      [
+        {
+          "seed": 31004,
+          "food": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31005,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31006,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31007,
+          "food": [
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      377,
+      "shorter",
+      [
+        {
+          "seed": 31000,
+          "food": [
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31001,
+          "food": [
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31002,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31003,
+          "food": [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      377,
+      "shorter",
+      [
+        {
+          "seed": 31004,
+          "food": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31005,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31006,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31007,
+          "food": [
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      387,
+      "shorter",
+      [
+        {
+          "seed": 31000,
+          "food": [
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31001,
+          "food": [
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31002,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31003,
+          "food": [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      387,
+      "shorter",
+      [
+        {
+          "seed": 31004,
+          "food": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31005,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31006,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31007,
+          "food": [
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      397,
+      "shorter",
+      [
+        {
+          "seed": 31000,
+          "food": [
+            [
+              6,
+              6
+            ],
+            [
+              6,
+              7
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31001,
+          "food": [
+            [
+              9,
+              3
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31002,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              5,
+              8
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31003,
+          "food": [
+            [
+              7,
+              5
+            ],
+            [
+              8,
+              5
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical"
+        }
+      ]
+    ],
+    [
+      397,
+      "shorter",
+      [
+        {
+          "seed": 31004,
+          "food": [
+            [
+              6,
+              7
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31005,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal"
+        },
+        {
+          "seed": 31006,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        },
+        {
+          "seed": 31007,
+          "food": [
+            [
+              7,
+              6
+            ],
+            [
+              8,
+              6
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical"
+        }
+      ]
+    ]
+  ],
+  "reference_episode_sha256": "eb4dc9c96de913f7d2f2efefeb93e8f66b6c51d4930333c40d993a2f13e1b529",
+  "reference_pickup_audit_sha256": "aafddd36389da9138bf533859b5f1250dd68f1c580374e7dfaa415f9cc62a6d4",
+  "checkpoints": {
+    "357": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100532,
+        "medium": 101384,
+        "target": 245628,
+        "late_medium": 52680
+      },
+      "parameter_sha256": "8397ce1864fe3f945ab158ada029888c2d63e043a6f3598ac9ab1e585d7d42b4",
+      "file_sha256": "7e9b5d0200f0c7f345290e3588a44ba4d6f944e7e3d59b064981641acecb5afd"
+    },
+    "367": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100948,
+        "medium": 100752,
+        "target": 234656,
+        "late_medium": 63868
+      },
+      "parameter_sha256": "ac933cb21133883905097b63acc3129af19cb0f4096c6fe1a455bb9a56526f65",
+      "file_sha256": "eb828f2a9bb076f90c6a5b336dfe84a661ac10476a70886ca57487473eced709"
+    },
+    "377": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101596,
+        "medium": 101372,
+        "target": 228492,
+        "late_medium": 68764
+      },
+      "parameter_sha256": "da9642e8432ca7dbcd19c2fe85eb81261266909464e2b9154c05bb29d5fb9f59",
+      "file_sha256": "b8e52a622f3daa5481a5fb0a3b97ce28b3e72c1815145eb0b68133e6fcf84f15"
+    },
+    "387": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101084,
+        "medium": 103780,
+        "target": 228236,
+        "late_medium": 67124
+      },
+      "parameter_sha256": "9708c61114de482dfe9a98b28a49e8eace4c36f89f7d5dbfb518f1dd7cfdaf14",
+      "file_sha256": "c0f0a651d543f251d2654c92b84c249475abd441910740fc57b31d64e9f10b27"
+    },
+    "397": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101320,
+        "medium": 101904,
+        "target": 232972,
+        "late_medium": 64028
+      },
+      "parameter_sha256": "7eafff84b1227a6f59b669a6e131c225b2f0981b56613000ba09ccb0e7ca7c2a",
+      "file_sha256": "148982e7ec481a1044cd9d7d5db10cf2b9a44a8cf3123fc7c610528e9539c888"
+    }
+  }
+}

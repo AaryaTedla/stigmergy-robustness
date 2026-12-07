@@ -1,0 +1,507 @@
+{
+  "decision_sha256": "7137cc495195b86a4a044145659a3113a96ba5f3becab1826533a3b0ed1079fa",
+  "runner_sha256": "112b35e21cb6050500b0e393f850e240464a36a3ec8fad344b914ba439e5d4a8",
+  "fresh_training_protocol_sha256": "47790426f6d7cd0e8c867745b97a2ed60d6cb83b6944a1f800da8158027796a3",
+  "runtime_training_protocol_sha256": "ca8364fa345ad37ea7a7a0beaa31cf1fdac8c4c78b59b44783975626b6e51bab",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "stage": "diagnostic",
+  "repeat": false,
+  "panels": [
+    [
+      317,
+      "distant",
+      [
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((10, 9), (10, 10))",
+          "seed": 1132,
+          "food": [
+            [
+              10,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "distance": 17,
+          "orientation": "horizontal",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((5, 11), (6, 11))",
+          "seed": 1187,
+          "food": [
+            [
+              5,
+              11
+            ],
+            [
+              6,
+              11
+            ]
+          ],
+          "distance": 14,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((7, 10), (8, 10))",
+          "seed": 1188,
+          "food": [
+            [
+              7,
+              10
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "distance": 15,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((9, 10), (10, 10))",
+          "seed": 1296,
+          "food": [
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "distance": 17,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((8, 8), (8, 9))",
+          "seed": 1329,
+          "food": [
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "distance": 14,
+          "orientation": "horizontal",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        }
+      ]
+    ],
+    [
+      317,
+      "shorter",
+      [
+        {
+          "seed": 30000,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30001,
+          "food": [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30002,
+          "food": [
+            [
+              2,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30003,
+          "food": [
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30004,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30005,
+          "food": [
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30006,
+          "food": [
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30007,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical",
+          "band": "shorter"
+        }
+      ]
+    ],
+    [
+      337,
+      "distant",
+      [
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((10, 9), (10, 10))",
+          "seed": 1132,
+          "food": [
+            [
+              10,
+              9
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "distance": 17,
+          "orientation": "horizontal",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((5, 11), (6, 11))",
+          "seed": 1187,
+          "food": [
+            [
+              5,
+              11
+            ],
+            [
+              6,
+              11
+            ]
+          ],
+          "distance": 14,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((7, 10), (8, 10))",
+          "seed": 1188,
+          "food": [
+            [
+              7,
+              10
+            ],
+            [
+              8,
+              10
+            ]
+          ],
+          "distance": 15,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((9, 10), (10, 10))",
+          "seed": 1296,
+          "food": [
+            [
+              9,
+              10
+            ],
+            [
+              10,
+              10
+            ]
+          ],
+          "distance": 17,
+          "orientation": "vertical",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        },
+        {
+          "layout_id": "12x12|nest=((0, 0), (0, 1), (1, 0), (1, 1))|food=((8, 8), (8, 9))",
+          "seed": 1329,
+          "food": [
+            [
+              8,
+              8
+            ],
+            [
+              8,
+              9
+            ]
+          ],
+          "distance": 14,
+          "orientation": "horizontal",
+          "previous_seeds": [],
+          "allocation": "available",
+          "band": "distant"
+        }
+      ]
+    ],
+    [
+      337,
+      "shorter",
+      [
+        {
+          "seed": 30000,
+          "food": [
+            [
+              4,
+              8
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30001,
+          "food": [
+            [
+              10,
+              2
+            ],
+            [
+              10,
+              3
+            ]
+          ],
+          "distance": 10,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30002,
+          "food": [
+            [
+              2,
+              10
+            ],
+            [
+              3,
+              10
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30003,
+          "food": [
+            [
+              8,
+              4
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "distance": 10,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30004,
+          "food": [
+            [
+              5,
+              8
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30005,
+          "food": [
+            [
+              9,
+              4
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "distance": 11,
+          "orientation": "horizontal",
+          "band": "shorter"
+        },
+        {
+          "seed": 30006,
+          "food": [
+            [
+              4,
+              9
+            ],
+            [
+              5,
+              9
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical",
+          "band": "shorter"
+        },
+        {
+          "seed": 30007,
+          "food": [
+            [
+              8,
+              5
+            ],
+            [
+              9,
+              5
+            ]
+          ],
+          "distance": 11,
+          "orientation": "vertical",
+          "band": "shorter"
+        }
+      ]
+    ]
+  ],
+  "reference_episode_sha256": "eb4dc9c96de913f7d2f2efefeb93e8f66b6c51d4930333c40d993a2f13e1b529",
+  "reference_pickup_audit_sha256": "aafddd36389da9138bf533859b5f1250dd68f1c580374e7dfaa415f9cc62a6d4",
+  "checkpoints": {
+    "317": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101680,
+        "medium": 99980,
+        "target": 236384,
+        "late_medium": 62180
+      },
+      "parameter_sha256": "d251b1eec4c4310ee42234ccf65498fcba7fdd38e3f69c54a8620fc179ba36dc",
+      "file_sha256": "04336c18fd800697bcb0ec09725436a1bddf1f5b6fc163e33d0e2b5b2bc2a3a6"
+    },
+    "337": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100776,
+        "medium": 103256,
+        "target": 236244,
+        "late_medium": 59948
+      },
+      "parameter_sha256": "5893a6486fe7752b8a074d2171594e56347168cb4643bb7e360394783709e0c9",
+      "file_sha256": "1899ab051d7ad6127b376c4f7c477164190115844b3c5a6accea84c2849e7076"
+    }
+  }
+}

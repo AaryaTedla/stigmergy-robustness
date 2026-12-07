@@ -1,0 +1,33 @@
+{
+  "episodes": 234,
+  "results": {
+    "317": {
+      "undefended": {
+        "mean_recovery": -3.076923076923077,
+        "mean_clean_cost": 0.1794871794871795
+      },
+      "persistent_search_loop": {
+        "mean_recovery": 0.717948717948718,
+        "mean_clean_cost": -0.05128205128205128
+      },
+      "alarm_and_strict": {
+        "mean_recovery": 0.717948717948718,
+        "mean_clean_cost": 0.0
+      }
+    },
+    "337": {
+      "undefended": {
+        "mean_recovery": 15.897435897435898,
+        "mean_clean_cost": 0.02564102564102564
+      },
+      "persistent_search_loop": {
+        "mean_recovery": 3.4871794871794872,
+        "mean_clean_cost": 0.8974358974358975
+      },
+      "alarm_and_strict": {
+        "mean_recovery": 3.5641025641025643,
+        "mean_clean_cost": 0.0
+      }
+    }
+  }
+}

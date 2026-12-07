@@ -92,6 +92,21 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J 32-step initial-search cooldown — 2026-12-07
+
+[Decision 0043](decisions/0043-candidate-j-initial-search-cooldown.md)
+verified the longer pause before an agent's first pickup. The two
+seed-317 failures persisted. Seed 337 gained 139 honest deliveries
+over the original gate across its 39 cases. The separate fresh
+development panel used five new policy seeds and eight unused
+shorter layouts. Recovery was 3.38 mean honest deliveries versus
+undefended PPO and mean clean cost was −0.06. Three seeds improved
+and the interval included zero, so the recovery gate failed.
+The 1,314 new episodes, 594 contrasts and two repeated families
+reconciled. All 233 tests passed. Full labelled collection and
+final evaluation remain pending.
+[Cooldown evidence and commands](../output/review2/candidate-j-initial-cooldown/README.md)
+
 ### Candidate J exact timeout override audit — 2026-12-07
 
 [Decision 0042](decisions/0042-candidate-j-timeout-override-audit.md)
