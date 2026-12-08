@@ -1,0 +1,9 @@
+training_seed,arm,cases,mean_honest_attacked,mean_honest_clean,total_honest_attacked,attacked_repeat_pickups,clean_repeat_pickups,attacked_second_delivery_agents,attacked_direct_changes,clean_direct_changes
+317,undefended,2,74.5,75.0,149,143,144,6,0,0
+317,alarm_initial_cooldown_32,2,0.5,75.0,1,0,144,0,0,0
+317,three_move_local_escape,2,0.5,75.0,1,0,144,0,0,0
+317,direct_pickup_escape,2,7.5,75.0,15,12,144,2,7,9
+337,undefended,39,22.794871794871796,74.1025641025641,889,837,2776,51,0,0
+337,alarm_initial_cooldown_32,39,38.69230769230769,74.07692307692308,1509,1454,2776,67,0,0
+337,three_move_local_escape,39,57.82051282051282,74.07692307692308,2255,2156,2776,108,0,0
+337,direct_pickup_escape,39,57.64102564102564,73.41025641025641,2248,2139,2749,107,584,267

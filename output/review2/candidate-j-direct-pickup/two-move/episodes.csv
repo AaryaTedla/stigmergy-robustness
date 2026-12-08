@@ -1,0 +1,5 @@
+variant,action_seed,steps,honest_delivered,total_delivered,local_sha256,audit_selected_agents,first_honest_pickup,first_honest_delivery,agent_pickups,agent_deliveries,agent_first_pickup,agent_first_delivery,agent_second_pickup,agent_second_delivery,agent_next_food_sighting
+undefended,2902,696,74,100,d66f97ee29b479042c040b0ccc7586a2d4ecf1c6b22c90c180b23e6865ff78f2,agent_3,32,43,25,25,32,43,105,116,100
+three_move_local_escape,2902,1100,1,1,198a5afd1b91831c38225e7e994f056c6d4a36fa982fc46b73847c01ba62b676,agent_3,32,43,1,1,32,43,,,
+one_move_probe,2902,1100,1,1,8adf11b471b043cc91583e0d37e9dc7a835214ea5c577e6332ac47ef0e107a64,agent_3,32,43,1,1,32,43,,,
+south_then_west,2902,1100,1,1,928b54afcdd6f119268ad0c6ef77e658a4f0d5ebb64aeeae27d61ebd66025534,agent_3,32,43,1,1,32,43,,,

@@ -92,6 +92,18 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J direct pickup and second-trip probe — 2026-12-08
+
+[Decision 0048](decisions/0048-candidate-j-direct-pickup-and-second-trip.md)
+cleared the existing development gate for direct pickup against
+undefended PPO on 120 cases. It gained 2.58 mean honest deliveries
+versus the escape with a paired interval spanning zero and a clean
+cost of −1.35. Repeat pickups increased by 303 against the escape.
+The 2902 south-then-west probe still delivered one unit. Checks
+covered 1,932 episode rows, 644 contrasts and 247 passing tests.
+Full labelled collection and final evaluation remain pending.
+[Verified results and next decision](../output/review2/candidate-j-direct-pickup/README.md)
+
 ### Candidate J seed 317 one-move probes — 2026-12-07
 
 [Decision 0047](decisions/0047-candidate-j-seed-317-one-move-probes.md)

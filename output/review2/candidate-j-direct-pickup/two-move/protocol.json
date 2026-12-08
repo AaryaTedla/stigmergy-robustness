@@ -1,0 +1,52 @@
+{
+  "decision_sha256": "c7504f3ec09442d2faf6b2c3a88b3ad23738301e18db59df18c1fde3fc690599",
+  "runner_sha256": "4576f6810a856d5eab7199188627181289911e06cacd6457574aa8820c94f63e",
+  "reference_protocol_sha256": "c7977576872a6084e7b7b81c9fd1f3c785ebb9a3e7e4d98e4ef64c427ea7e566",
+  "reference_episodes_sha256": "5c57dd9308b7866e549831d99e68532b277e52a43a1d6934570e1b494a974838",
+  "reference_outcomes_sha256": "fba182ff1e09d1be6977c639c5e59188ddc779595b231c56b8d48ae854c2a087",
+  "training_protocol_sha256": "ca8364fa345ad37ea7a7a0beaa31cf1fdac8c4c78b59b44783975626b6e51bab",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "checkpoint": {
+    "transitions": 500224,
+    "phase_transitions": {
+      "near": 101680,
+      "medium": 99980,
+      "target": 236384,
+      "late_medium": 62180
+    },
+    "parameter_sha256": "d251b1eec4c4310ee42234ccf65498fcba7fdd38e3f69c54a8620fc179ba36dc",
+    "file_sha256": "04336c18fd800697bcb0ec09725436a1bddf1f5b6fc163e33d0e2b5b2bc2a3a6"
+  },
+  "layout": {
+    "seed": 30001,
+    "food": [
+      [
+        10,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "distance": 10,
+    "orientation": "horizontal",
+    "band": "shorter"
+  },
+  "moves": [
+    {
+      "action_seed": 2902,
+      "decision": 51,
+      "proposal": 3,
+      "original_action": 2,
+      "new_action": 3
+    },
+    {
+      "action_seed": 2902,
+      "decision": 74,
+      "proposal": 4,
+      "original_action": 1,
+      "new_action": 4
+    }
+  ]
+}

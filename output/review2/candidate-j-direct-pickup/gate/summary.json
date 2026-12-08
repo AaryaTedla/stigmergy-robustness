@@ -1,0 +1,380 @@
+{
+  "episodes": 1440,
+  "scored_episodes": 720,
+  "results": {
+    "three_move_local_escape_vs_undefended": {
+      "honest_decisions": 278694,
+      "honest_overrides": 3925,
+      "honest_carrying_overrides": 0,
+      "honest_override_fraction": 0.014083546829138769,
+      "honest_recovery": {
+        "mean": 7.533333333333333,
+        "paired_95_percent_interval": [
+          -2.716666666666667,
+          21.892083333333296
+        ],
+        "positive": 41,
+        "tied": 52,
+        "negative": 27,
+        "per_policy": {
+          "357": 0.7916666666666666,
+          "367": 25.291666666666668,
+          "377": 14.375,
+          "387": -0.041666666666666664,
+          "397": -2.75
+        }
+      },
+      "honest_clean_cost": {
+        "mean": -0.03333333333333333,
+        "paired_95_percent_interval": [
+          -0.24166666666666667,
+          0.16666666666666666
+        ],
+        "positive": 17,
+        "tied": 86,
+        "negative": 17,
+        "per_policy": {
+          "357": 0.125,
+          "367": -0.08333333333333333,
+          "377": -0.041666666666666664,
+          "387": 0.041666666666666664,
+          "397": -0.20833333333333334
+        }
+      },
+      "honest_disabled_gain": {
+        "mean": 0.03333333333333333,
+        "paired_95_percent_interval": [
+          -0.16666666666666666,
+          0.24166666666666667
+        ],
+        "positive": 17,
+        "tied": 86,
+        "negative": 17,
+        "per_policy": {
+          "357": -0.125,
+          "367": 0.08333333333333333,
+          "377": 0.041666666666666664,
+          "387": -0.041666666666666664,
+          "397": 0.20833333333333334
+        }
+      },
+      "team_recovery": {
+        "mean": 8.95,
+        "paired_95_percent_interval": [
+          -3.4835416666666665,
+          26.50854166666665
+        ],
+        "positive": 32,
+        "tied": 69,
+        "negative": 19,
+        "per_policy": {
+          "357": 2.0,
+          "367": 33.291666666666664,
+          "377": 14.083333333333334,
+          "387": -0.041666666666666664,
+          "397": -4.583333333333333
+        }
+      },
+      "team_clean_cost": {
+        "mean": 0.0,
+        "paired_95_percent_interval": [
+          -0.041666666666666664,
+          0.041666666666666664
+        ],
+        "positive": 1,
+        "tied": 118,
+        "negative": 1,
+        "per_policy": {
+          "357": 0.0,
+          "367": 0.0,
+          "377": 0.0,
+          "387": 0.0,
+          "397": 0.0
+        }
+      },
+      "meets_mean_targets": true,
+      "positive_policy_seeds": 3,
+      "cleared_gate": false
+    },
+    "direct_pickup_escape_vs_undefended": {
+      "honest_decisions": 276969,
+      "honest_overrides": 4226,
+      "honest_carrying_overrides": 0,
+      "honest_override_fraction": 0.015258025266365549,
+      "honest_recovery": {
+        "mean": 10.116666666666667,
+        "paired_95_percent_interval": [
+          0.5916666666666667,
+          21.941874999999982
+        ],
+        "positive": 49,
+        "tied": 52,
+        "negative": 19,
+        "per_policy": {
+          "357": 11.416666666666666,
+          "367": 18.583333333333332,
+          "377": 20.625,
+          "387": 0.041666666666666664,
+          "397": -0.08333333333333333
+        }
+      },
+      "honest_clean_cost": {
+        "mean": -1.3833333333333333,
+        "paired_95_percent_interval": [
+          -5.9,
+          1.2583333333333333
+        ],
+        "positive": 21,
+        "tied": 71,
+        "negative": 28,
+        "per_policy": {
+          "357": -0.9583333333333334,
+          "367": -7.458333333333333,
+          "377": 0.0,
+          "387": 0.0,
+          "397": 1.5
+        }
+      },
+      "honest_disabled_gain": {
+        "mean": 1.3833333333333333,
+        "paired_95_percent_interval": [
+          -1.2583333333333333,
+          5.9
+        ],
+        "positive": 28,
+        "tied": 71,
+        "negative": 21,
+        "per_policy": {
+          "357": 0.9583333333333334,
+          "367": 7.458333333333333,
+          "377": 0.0,
+          "387": 0.0,
+          "397": -1.5
+        }
+      },
+      "team_recovery": {
+        "mean": 11.975,
+        "paired_95_percent_interval": [
+          0.475,
+          25.908333333333335
+        ],
+        "positive": 36,
+        "tied": 69,
+        "negative": 15,
+        "per_policy": {
+          "357": 14.333333333333334,
+          "367": 25.166666666666668,
+          "377": 22.208333333333332,
+          "387": 0.041666666666666664,
+          "397": -1.875
+        }
+      },
+      "team_clean_cost": {
+        "mean": -1.65,
+        "paired_95_percent_interval": [
+          -7.625,
+          1.3006249999999455
+        ],
+        "positive": 1,
+        "tied": 113,
+        "negative": 6,
+        "per_policy": {
+          "357": 0.0,
+          "367": -9.75,
+          "377": 0.0,
+          "387": 0.0,
+          "397": 1.5
+        }
+      },
+      "meets_mean_targets": true,
+      "positive_policy_seeds": 4,
+      "cleared_gate": true
+    },
+    "direct_pickup_escape_vs_alarm_initial_cooldown_32": {
+      "honest_decisions": 276969,
+      "honest_overrides": 4226,
+      "honest_carrying_overrides": 0,
+      "honest_override_fraction": 0.015258025266365549,
+      "honest_recovery": {
+        "mean": 6.741666666666666,
+        "paired_95_percent_interval": [
+          -0.9668749999999998,
+          15.858541666666648
+        ],
+        "positive": 43,
+        "tied": 57,
+        "negative": 20,
+        "per_policy": {
+          "357": 6.958333333333333,
+          "367": 12.458333333333334,
+          "377": 13.708333333333334,
+          "387": 0.041666666666666664,
+          "397": 0.5416666666666666
+        }
+      },
+      "honest_clean_cost": {
+        "mean": -1.325,
+        "paired_95_percent_interval": [
+          -5.866666666666666,
+          1.35
+        ],
+        "positive": 22,
+        "tied": 74,
+        "negative": 24,
+        "per_policy": {
+          "357": -1.0833333333333333,
+          "367": -7.375,
+          "377": 0.125,
+          "387": -0.041666666666666664,
+          "397": 1.75
+        }
+      },
+      "honest_disabled_gain": {
+        "mean": 1.325,
+        "paired_95_percent_interval": [
+          -1.35,
+          5.866666666666666
+        ],
+        "positive": 24,
+        "tied": 74,
+        "negative": 22,
+        "per_policy": {
+          "357": 1.0833333333333333,
+          "367": 7.375,
+          "377": -0.125,
+          "387": 0.041666666666666664,
+          "397": -1.75
+        }
+      },
+      "team_recovery": {
+        "mean": 8.583333333333334,
+        "paired_95_percent_interval": [
+          -0.9668749999999998,
+          19.741666666666667
+        ],
+        "positive": 36,
+        "tied": 70,
+        "negative": 14,
+        "per_policy": {
+          "357": 10.541666666666666,
+          "367": 17.416666666666668,
+          "377": 15.083333333333334,
+          "387": 0.041666666666666664,
+          "397": -0.16666666666666666
+        }
+      },
+      "team_clean_cost": {
+        "mean": -1.65,
+        "paired_95_percent_interval": [
+          -7.65,
+          1.3004166666666304
+        ],
+        "positive": 1,
+        "tied": 113,
+        "negative": 6,
+        "per_policy": {
+          "357": 0.0,
+          "367": -9.75,
+          "377": 0.0,
+          "387": 0.0,
+          "397": 1.5
+        }
+      },
+      "meets_mean_targets": true,
+      "positive_policy_seeds": 5
+    },
+    "direct_pickup_escape_vs_three_move_local_escape": {
+      "honest_decisions": 276969,
+      "honest_overrides": 4226,
+      "honest_carrying_overrides": 0,
+      "honest_override_fraction": 0.015258025266365549,
+      "honest_recovery": {
+        "mean": 2.5833333333333335,
+        "paired_95_percent_interval": [
+          -4.033541666666666,
+          11.0
+        ],
+        "positive": 29,
+        "tied": 75,
+        "negative": 16,
+        "per_policy": {
+          "357": 10.625,
+          "367": -6.708333333333333,
+          "377": 6.25,
+          "387": 0.08333333333333333,
+          "397": 2.6666666666666665
+        }
+      },
+      "honest_clean_cost": {
+        "mean": -1.35,
+        "paired_95_percent_interval": [
+          -5.883333333333334,
+          1.3166666666666667
+        ],
+        "positive": 21,
+        "tied": 73,
+        "negative": 26,
+        "per_policy": {
+          "357": -1.0833333333333333,
+          "367": -7.375,
+          "377": 0.041666666666666664,
+          "387": -0.041666666666666664,
+          "397": 1.7083333333333333
+        }
+      },
+      "honest_disabled_gain": {
+        "mean": 1.35,
+        "paired_95_percent_interval": [
+          -1.3166666666666667,
+          5.883333333333334
+        ],
+        "positive": 26,
+        "tied": 73,
+        "negative": 21,
+        "per_policy": {
+          "357": 1.0833333333333333,
+          "367": 7.375,
+          "377": -0.041666666666666664,
+          "387": 0.041666666666666664,
+          "397": -1.7083333333333333
+        }
+      },
+      "team_recovery": {
+        "mean": 3.025,
+        "paired_95_percent_interval": [
+          -5.016666666666667,
+          12.658333333333333
+        ],
+        "positive": 21,
+        "tied": 87,
+        "negative": 12,
+        "per_policy": {
+          "357": 12.333333333333334,
+          "367": -8.125,
+          "377": 8.125,
+          "387": 0.08333333333333333,
+          "397": 2.7083333333333335
+        }
+      },
+      "team_clean_cost": {
+        "mean": -1.65,
+        "paired_95_percent_interval": [
+          -7.65,
+          1.3004166666666304
+        ],
+        "positive": 1,
+        "tied": 113,
+        "negative": 6,
+        "per_policy": {
+          "357": 0.0,
+          "367": -9.75,
+          "377": 0.0,
+          "387": 0.0,
+          "397": 1.5
+        }
+      },
+      "meets_mean_targets": false,
+      "positive_policy_seeds": 4
+    }
+  }
+}

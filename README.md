@@ -14,6 +14,13 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+Direct pickup cleared the five-policy development gate against
+undefended PPO at 10.12 mean honest deliveries recovered. It gained
+2.58 versus the three-move escape with an interval spanning zero.
+The 2902 south-then-west probe still ended at one delivery. Full
+labelled collection remains pending.
+[Direct pickup and second-trip results](output/review2/candidate-j-direct-pickup/README.md)
+
 The seed-317 one-move probes recovered a pickup and return in case
 1902, raising honest deliveries from zero to six. In 2902, preserving
 PPO's south move at decision 51 left the agent at one delivery.

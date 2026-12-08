@@ -1,0 +1,15 @@
+{
+  "shared_prefix_decisions": 74,
+  "preserved_south_decision": 51,
+  "preserved_west_decision": 74,
+  "agent": 2,
+  "west_fork_position": [
+    11,
+    11
+  ],
+  "west_destination": [
+    11,
+    10
+  ],
+  "honest_delivery_gain": 0
+}

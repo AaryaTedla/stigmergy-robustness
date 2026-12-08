@@ -4,6 +4,18 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J direct pickup and second-trip probe — 2026-12-08
+
+- Compared direct pickup and the three-move escape on the archived
+  diagnostic and five-policy development panels. Direct pickup cleared
+  the development gate versus undefended PPO at +10.12 deliveries.
+  The head-to-head mean was +2.58 with a paired interval spanning zero.
+- Preserved south and west at decisions 51 and 74 in the seed-317
+  2902 probe. The second pickup remained absent.
+- Verified 1,932 episode rows, 644 paired contrasts, both panel
+  reruns and the repeated probe. All 247 tests passed. Full labelled
+  collection remains pending.
+
 ### Candidate J seed 317 one-move probes — 2026-12-07
 
 - Moved north on decision 82 in case 1902. Agent 2 picked up at 83,
