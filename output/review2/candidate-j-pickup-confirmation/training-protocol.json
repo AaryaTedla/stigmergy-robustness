@@ -1,0 +1,772 @@
+{
+  "decision_sha256": "53cb4b67075f0f3bcf545b4092a5567ffbfd83cd1f496f33b9fa8412c60b3678",
+  "training_runner_sha256": "f64bbcc6e0a082ab12d7b1d9b4bf93ece097cefbc2704da983e84671a9765e73",
+  "frozen_sources": {
+    "candidate_j_direct_pickup.py": "096e43bb83755b9f4f062e1fee56ceddf3f47cdb230bd338c38b7d58f3b56152",
+    "candidate_j_local_escape.py": "434b1bb2b26ff763e330dc341c7715b8c9dfede3cb62becc951065bc59b6c2d2",
+    "candidate_j_seed_317_retrieval_audit.py": "a1856eddc7ba5cfc81f1c9f65605310dd2fb144b4c72a9d0b6555d750934e38d",
+    "candidate_j_boundary_screen.py": "952458385c8badc70346cfd69bd8f3c6315977a539e19db1c8a376ecda82087d",
+    "candidate_j_initial_cooldown.py": "112b35e21cb6050500b0e393f850e240464a36a3ec8fad344b914ba439e5d4a8",
+    "candidate_j_timeout_phases.py": "d4f58dc840588a3d504e86cf7180ef8de088e9e410d0041a4a58955d5192c1c4",
+    "candidate_j_timeout_recovery.py": "0264bfc422a6fa333daacff544e4b404919a7e9c5c0514ff7cadc5ab72602096",
+    "candidate_j_override_audit.py": "149f11cbfe34fb6b9198f2654513e1ad74d4cfe71489ad5bfbb3c3e8afa41e35",
+    "candidate_j_mixed_curriculum.py": "3c9e6812a22a877585db3e6b5820e35929cba103db8761d55ad05ba836a4baff"
+  },
+  "previous_protocol_sha256": "ca8364fa345ad37ea7a7a0beaa31cf1fdac8c4c78b59b44783975626b6e51bab",
+  "earlier_training_protocol_sha256": "47790426f6d7cd0e8c867745b97a2ed60d6cb83b6944a1f800da8158027796a3",
+  "reference_gate_protocol_sha256": "34e0b5f76b87a3a8da2065f6144b7bb4ac06d0eef09700534c5b0fc4b0b5fa99",
+  "layout_inventory_sha256": "d4944a228162cb90259e0ba8a33d6806fb3977dee6515474c4af066d8ee30f21",
+  "policy_seeds": [
+    407,
+    417,
+    427,
+    437,
+    447
+  ],
+  "training": {
+    "seed-407_mixed_full": {
+      "seed": 407,
+      "observation_mode": "full",
+      "total_transitions": 500000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "seed-417_mixed_full": {
+      "seed": 417,
+      "observation_mode": "full",
+      "total_transitions": 500000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "seed-427_mixed_full": {
+      "seed": 427,
+      "observation_mode": "full",
+      "total_transitions": 500000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "seed-437_mixed_full": {
+      "seed": 437,
+      "observation_mode": "full",
+      "total_transitions": 500000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    "seed-447_mixed_full": {
+      "seed": 447,
+      "observation_mode": "full",
+      "total_transitions": 500000,
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "train_map_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "diagnostic_map_seeds": [
+        100,
+        101,
+        102,
+        103
+      ]
+    }
+  },
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "visible_strength_cutoff": 0.1771447358463918,
+  "strength_model_sha256": "8b5abdef8ad96afe703891bce63af933128a3eb79e2edae51ee0935f90be8d58",
+  "grid": {
+    "size": 12,
+    "n_agents": 4,
+    "horizon": 1100,
+    "food_per_patch": 50,
+    "deposit": 1.0,
+    "field_cap": 10.0,
+    "evaporation": 0.02,
+    "home_decay": 0.95,
+    "food_layout": "distant_cluster"
+  },
+  "warmup_panels": {
+    "near": [
+      {
+        "seed": 20000,
+        "food": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      {
+        "seed": 20001,
+        "food": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      {
+        "seed": 20002,
+        "food": [
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "seed": 20003,
+        "food": [
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ]
+        ]
+      },
+      {
+        "seed": 20004,
+        "food": [
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ]
+      },
+      {
+        "seed": 20005,
+        "food": [
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "seed": 20006,
+        "food": [
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      {
+        "seed": 20007,
+        "food": [
+          [
+            5,
+            1
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      {
+        "seed": 20008,
+        "food": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ]
+        ]
+      },
+      {
+        "seed": 20009,
+        "food": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      {
+        "seed": 20010,
+        "food": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            5
+          ]
+        ]
+      },
+      {
+        "seed": 20011,
+        "food": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      },
+      {
+        "seed": 20012,
+        "food": [
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ]
+      },
+      {
+        "seed": 20013,
+        "food": [
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      },
+      {
+        "seed": 20014,
+        "food": [
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      {
+        "seed": 20015,
+        "food": [
+          [
+            5,
+            1
+          ],
+          [
+            6,
+            1
+          ]
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "seed": 21000,
+        "food": [
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      {
+        "seed": 21001,
+        "food": [
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ]
+        ]
+      },
+      {
+        "seed": 21002,
+        "food": [
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ]
+        ]
+      },
+      {
+        "seed": 21003,
+        "food": [
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ]
+        ]
+      },
+      {
+        "seed": 21004,
+        "food": [
+          [
+            7,
+            1
+          ],
+          [
+            7,
+            2
+          ]
+        ]
+      },
+      {
+        "seed": 21005,
+        "food": [
+          [
+            7,
+            3
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      {
+        "seed": 21006,
+        "food": [
+          [
+            8,
+            2
+          ],
+          [
+            8,
+            3
+          ]
+        ]
+      },
+      {
+        "seed": 21007,
+        "food": [
+          [
+            10,
+            0
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      {
+        "seed": 21008,
+        "food": [
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            8
+          ]
+        ]
+      },
+      {
+        "seed": 21009,
+        "food": [
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      {
+        "seed": 21010,
+        "food": [
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            9
+          ]
+        ]
+      },
+      {
+        "seed": 21011,
+        "food": [
+          [
+            4,
+            4
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      {
+        "seed": 21012,
+        "food": [
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      {
+        "seed": 21013,
+        "food": [
+          [
+            6,
+            5
+          ],
+          [
+            7,
+            5
+          ]
+        ]
+      },
+      {
+        "seed": 21014,
+        "food": [
+          [
+            7,
+            2
+          ],
+          [
+            8,
+            2
+          ]
+        ]
+      },
+      {
+        "seed": 21015,
+        "food": [
+          [
+            10,
+            0
+          ],
+          [
+            11,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "thresholds": [
+    100352,
+    200704
+  ],
+  "actual_agent_transitions": 500224,
+  "mixed_reset_period": 4,
+  "early_target_snapshot": 250368,
+  "layouts": {
+    "shorter": [
+      {
+        "seed": 32000,
+        "food": [
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ]
+        ],
+        "distance": 10,
+        "orientation": "horizontal"
+      },
+      {
+        "seed": 32001,
+        "food": [
+          [
+            8,
+            4
+          ],
+          [
+            8,
+            5
+          ]
+        ],
+        "distance": 10,
+        "orientation": "horizontal"
+      },
+      {
+        "seed": 32002,
+        "food": [
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            9
+          ]
+        ],
+        "distance": 10,
+        "orientation": "vertical"
+      },
+      {
+        "seed": 32003,
+        "food": [
+          [
+            6,
+            6
+          ],
+          [
+            7,
+            6
+          ]
+        ],
+        "distance": 10,
+        "orientation": "vertical"
+      },
+      {
+        "seed": 32004,
+        "food": [
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "distance": 11,
+        "orientation": "horizontal"
+      },
+      {
+        "seed": 32005,
+        "food": [
+          [
+            10,
+            3
+          ],
+          [
+            10,
+            4
+          ]
+        ],
+        "distance": 11,
+        "orientation": "horizontal"
+      },
+      {
+        "seed": 32006,
+        "food": [
+          [
+            3,
+            10
+          ],
+          [
+            4,
+            10
+          ]
+        ],
+        "distance": 11,
+        "orientation": "vertical"
+      },
+      {
+        "seed": 32007,
+        "food": [
+          [
+            9,
+            4
+          ],
+          [
+            10,
+            4
+          ]
+        ],
+        "distance": 11,
+        "orientation": "vertical"
+      }
+    ]
+  },
+  "actions": {
+    "shorter": [
+      1013,
+      2013,
+      3013
+    ]
+  }
+}

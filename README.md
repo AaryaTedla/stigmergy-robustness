@@ -14,6 +14,14 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+On five fresh PPO seeds and eight unused shorter-route development
+layouts, direct pickup recovered 12.97 mean honest deliveries with a
+clean cost of 0.45. The paired interval crossed zero. It gained 0.83
+deliveries over the three-move escape and also had an interval spanning
+zero. Seed 427 lost repeat pickups under both rules. Full labelled
+collection remains pending.
+[Independent direct-pickup confirmation](output/review2/candidate-j-pickup-confirmation/README.md)
+
 Direct pickup cleared the five-policy development gate against
 undefended PPO at 10.12 mean honest deliveries recovered. It gained
 2.58 versus the three-move escape with an interval spanning zero.

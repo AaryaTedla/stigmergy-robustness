@@ -92,6 +92,21 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J independent direct-pickup confirmation — 2026-12-09
+
+[Decision 0049](decisions/0049-candidate-j-direct-pickup-confirmation.md)
+tested the frozen rules on 120 families from five newly trained policies
+and eight unused shorter-route development layouts. Direct pickup
+recovered 12.97 mean honest deliveries (95% paired interval
+[−8.28, +31.87]) at a clean cost of 0.45. Escape recovered 12.13 at a
+clean cost of 0.60. Neither passed the uncertainty requirement. Direct
+pickup gained 0.83 and added 91 repeat pickups versus escape, with a
+recovery interval spanning zero. Seed 427 lost 568 repeat pickups under
+direct pickup versus undefended PPO. All five checkpoint roundtrips,
+45 repeated episode rows and 247 tests passed. Full labelled collection
+and final evaluation remain pending.
+[Results and repeat-trip audit proposal](../output/review2/candidate-j-pickup-confirmation/README.md)
+
 ### Candidate J direct pickup and second-trip probe — 2026-12-08
 
 [Decision 0048](decisions/0048-candidate-j-direct-pickup-and-second-trip.md)

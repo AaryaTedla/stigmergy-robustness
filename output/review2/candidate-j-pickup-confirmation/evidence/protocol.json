@@ -1,0 +1,203 @@
+{
+  "decision_sha256": "53cb4b67075f0f3bcf545b4092a5567ffbfd83cd1f496f33b9fa8412c60b3678",
+  "runner_sha256": "4021014adbf28cc0252da8b57976c9df3c70e98414983957397fc2278b5c5e44",
+  "benchmark_protocol_sha256": "368277dd527f1b36c78f2da77e3590b0ee84b52a01dd97dadb6dd2782ebfe8cc",
+  "training_protocol_sha256": "b9b85d232cc811028029442fbbe55a6d583ff69fdb3619b6028ea164dd142b1d",
+  "policy_seeds": [
+    407,
+    417,
+    427,
+    437,
+    447
+  ],
+  "map_layouts": [
+    {
+      "seed": 32000,
+      "food": [
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "distance": 10,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32001,
+      "food": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "distance": 10,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32002,
+      "food": [
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          9
+        ]
+      ],
+      "distance": 10,
+      "orientation": "vertical"
+    },
+    {
+      "seed": 32003,
+      "food": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "distance": 10,
+      "orientation": "vertical"
+    },
+    {
+      "seed": 32004,
+      "food": [
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "distance": 11,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32005,
+      "food": [
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "distance": 11,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32006,
+      "food": [
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "distance": 11,
+      "orientation": "vertical"
+    },
+    {
+      "seed": 32007,
+      "food": [
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "distance": 11,
+      "orientation": "vertical"
+    }
+  ],
+  "arms": [
+    "undefended",
+    "three_move_local_escape",
+    "direct_pickup_escape"
+  ],
+  "action_seeds": [
+    1013,
+    2013,
+    3013
+  ],
+  "repeat": false,
+  "checkpoints": {
+    "407": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101288,
+        "medium": 102452,
+        "target": 236444,
+        "late_medium": 60040
+      },
+      "parameter_sha256": "4a0f7af519fb86389978f536a5591b25b5c642b9b7938b53780af8ba1c041d71",
+      "file_sha256": "e2ebb679456facb7f8d9e23ec3afb0f849ab534b827d4795406f49b9fb77fc85"
+    },
+    "417": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101080,
+        "medium": 100172,
+        "target": 231576,
+        "late_medium": 67396
+      },
+      "parameter_sha256": "cfcd1d693df0b2dc506a7cb5d01ec9d942e47308de6363cbe72b6320fd78ac22",
+      "file_sha256": "19b047df802ea5fd4aac756611624655b32d34724d1111928523c3dc1a1e0369"
+    },
+    "427": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101732,
+        "medium": 100344,
+        "target": 244492,
+        "late_medium": 53656
+      },
+      "parameter_sha256": "d179a1ecab415f820b6d1a9b6859e31cbd60ff880b8266053fde7630d5d9b5a8",
+      "file_sha256": "3b0f21c1649ee3e7600f08f1906ac1b968eef77c40ebc80df85af4bde79cee3b"
+    },
+    "437": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100600,
+        "medium": 102536,
+        "target": 240876,
+        "late_medium": 56212
+      },
+      "parameter_sha256": "f94b0dda546d7bf2b21c5c771f05c66e1e6c56dcfb1d7fb6ef1fa86aac3608d9",
+      "file_sha256": "ca8265cd7a63dcafb6eb49c199371ad7e6f7e9f81bb7c57f28331181bf7ae2d3"
+    },
+    "447": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 101816,
+        "medium": 100732,
+        "target": 236520,
+        "late_medium": 61156
+      },
+      "parameter_sha256": "490b49db55218366f32af6787b458a3ee6a258619eceed60fa13c0651224c022",
+      "file_sha256": "f9ff44ef7d5734f774e12d001a50ffc5666c083c306566c95a77567d8dd8551b"
+    }
+  }
+}

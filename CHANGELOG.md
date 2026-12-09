@@ -4,6 +4,20 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J independent direct-pickup confirmation — 2026-12-09
+
+- Froze direct pickup and compared it with the three-move escape and
+  undefended PPO on five new training seeds and eight unused physical
+  layouts. Direct pickup recovered 12.97 mean honest deliveries at a
+  clean cost of 0.45. Escape recovered 12.13 at a clean cost of 0.60.
+  Both paired recovery intervals crossed zero.
+- Direct pickup gained 0.83 deliveries and 91 repeat pickups over the
+  escape. The head-to-head recovery interval crossed zero. Seed 427
+  lost about 24 deliveries per case under either rule.
+- Verified five checkpoint roundtrips, 1,080 episode keys, 360 paired
+  contrasts, a 45-episode exact repeat and 247 passing tests. Full
+  labelled collection and final evaluation remain pending.
+
 ### Candidate J direct pickup and second-trip probe — 2026-12-08
 
 - Compared direct pickup and the three-move escape on the archived
