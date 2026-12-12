@@ -4,6 +4,17 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J medium practice and repeat escape — 2026-12-12
+
+- Trained two bounded medium-promotion policies, verified eight checkpoint
+  reloads and compared both schedules on 176 clean episodes. Seed 497
+  improved on the shorter panel only. The working control stayed unchanged.
+- Tested a separate local one-move escape in 48 matched development
+  triplets. It tied progress handoff on deliveries. Confirmed 14 independent
+  repeats across the two screens, verified the regenerated tables and
+  passed all 267 pinned tests. No detector dataset was collected.
+  [Results and reproduction](output/review2/candidate-j-promotion-and-escape/README.md)
+
 ### Candidate J clean search and repeat trips — 2026-12-12
 
 - Replayed four clean checkpoints each for seeds 497 and 477 and all

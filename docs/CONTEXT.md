@@ -92,6 +92,26 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J medium practice and repeat escape — 2026-12-12
+
+[Decision 0055](decisions/0055-candidate-j-medium-promotion.md) delayed
+the mixed stage until 8/10 medium pickups or a fixed deadline. Seed 497
+missed promotion at 6/10. At the same 500,224-transition budget it
+delivered in 14/24 shorter cases and 0/20 distant cases. Even the closest
+approach on distant routes was five moves away. Seed 477 qualified
+immediately and reproduced the original final parameters and 100 units
+in all 44 clean cases. The schedule failed the clean screen.
+
+[Decision 0056](decisions/0056-candidate-j-repeat-escape.md) separately
+tested one repeat-search escape using the original policies 467 and 477.
+All 22 honest redirects returned to the recent area within two decisions.
+The controller tied handoff on all 48 perturbed delivery totals and
+averaged −1.75 recovery and +0.10 clean cost versus PPO. Both panels
+are reused development cases. Retain the reference. Intermediate training
+distances and short reversal prevention remain proposals. Full labelled
+collection and final evaluation remain pending.
+[Evidence and commands](../output/review2/candidate-j-promotion-and-escape/README.md)
+
 ### Candidate J clean search and repeat trips — 2026-12-12
 
 [Decision 0053](decisions/0053-candidate-j-search-audit.md) reproduced

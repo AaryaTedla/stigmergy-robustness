@@ -1,0 +1,10 @@
+{
+  "training": "e93fdfeac1cf94350c245035a974709481d55c7c3cb985f6bf781da058ae9b39",
+  "runner": "6f65560c4b6752be725c7c27c89e23feecc61ca741b6e74d3a834b924abc85da",
+  "checkpoints": {
+    "497-mixed": "53d313d5dbae02426cac2d76796488ad823a5e3644efb98e5be38710bce2185d",
+    "497-promotion": "451ebd73d04e8eecb55e45300e534a9fae2f56d8e782d2ca91d7d66141ca8888",
+    "477-mixed": "ed804dfd6cf27d74ede6ddc9012ebdeb30931691a551d4f45dc61c5f76181270",
+    "477-promotion": "fbcab2cebfc99dea9af9cfc9eae3ca2ed6b4b73156081b19cd176cfcfd4103d0"
+  }
+}

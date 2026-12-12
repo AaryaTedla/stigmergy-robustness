@@ -1,0 +1,9 @@
+seed,band,mode,cases,sighted,pickups,returns,mean_delivered,delta,wait_fraction,clean_rates_pass
+497,shorter,mixed,24,0,0,0,0.0,0.0,0.959403409090909,False
+497,shorter,promotion,24,14,14,14,18.25,18.25,0.0442038068032763,False
+497,distant,mixed,20,0,0,0,0.0,0.0,0.9563977272727273,False
+497,distant,promotion,20,0,0,0,0.0,0.0,0.041647727272727274,False
+477,shorter,mixed,24,24,24,24,100.0,0.0,0.033047346679377185,True
+477,shorter,promotion,24,24,24,24,100.0,0.0,0.033047346679377185,True
+477,distant,mixed,20,20,20,20,100.0,0.0,0.03693623639191291,True
+477,distant,promotion,20,20,20,20,100.0,0.0,0.03693623639191291,True

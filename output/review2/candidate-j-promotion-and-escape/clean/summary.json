@@ -1,0 +1,15 @@
+{
+  "entries": {
+    "497": {
+      "end": 304616,
+      "successes": 6,
+      "passed": false
+    },
+    "477": {
+      "end": 203056,
+      "successes": 10,
+      "passed": true
+    }
+  },
+  "advance": false
+}

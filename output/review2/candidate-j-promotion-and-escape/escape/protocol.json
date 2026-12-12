@@ -1,0 +1,25 @@
+{
+  "decision": "44dbf487fcafc32c2e41c746c82a364c7f94041810e4dab9e314f118b66ac324",
+  "runner": "5a93d24a49354f24bc6170b763f83fb544d1dac302318f28003730330181cda9",
+  "archive": "c2ceeaaef4ffb1d519df05add5730c70b758ecc814021fca9d7d259606044a9f",
+  "original": "4f90079c165495c87645a5493e1ccd109ff02fab0b4fc6081750e1de36bb9fe5",
+  "actions": [
+    1019,
+    2019,
+    3019
+  ],
+  "maps": [
+    33000,
+    33001,
+    33002,
+    33003,
+    33004,
+    33005,
+    33006,
+    33007
+  ],
+  "checkpoints": {
+    "467": "2bf8a42c09417f1a464eeee564bfd138290935e3a4a6376064b82d0812026fc6",
+    "477": "ed804dfd6cf27d74ede6ddc9012ebdeb30931691a551d4f45dc61c5f76181270"
+  }
+}

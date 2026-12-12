@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The [medium practice and loop escape experiments](output/review2/candidate-j-promotion-and-escape/README.md)
+improved seed 497 from zero to 14/24 shorter-route returns but left it
+at 0/20 on distant routes. Seed 477 preserved full retrieval. A separate
+one-step escape yielded zero extra deliveries over the handoff on 48
+cases. Both changes remain experimental. Full labelled collection is pending.
+
 The [checkpoint and repeat-search audit](output/review2/candidate-j-search-audit/README.md)
 found that final seed 497 waited on 95.9% of clean decisions and never
 saw food. On the 48 selected cases for 467 and 477, two prolonged loops
