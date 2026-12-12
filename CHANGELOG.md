@@ -4,6 +4,15 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J review comparison — 2026-12-13
+
+- Added a portable five-chapter viewer and a silent 1080p comparison
+  video under `output/demo/comparison/`. Preserved the original demo.
+- Verified the eight current trajectories against archived hashes and
+  totals, checked the two original replays and tested navigation and
+  playback. The shorter-route gain and the distant-route failure are
+  both visible. The one-step escape tied the prior handoff in all 48 pairs.
+
 ### Candidate J medium practice and repeat escape — 2026-12-12
 
 - Trained two bounded medium-promotion policies, verified eight checkpoint

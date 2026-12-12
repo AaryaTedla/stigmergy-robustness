@@ -92,6 +92,16 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J review comparison — 2026-12-13
+
+The [comparison viewer](../output/demo/comparison/README.md) shows
+two original review trajectories and eight verified December trajectories
+from revision `7d8ae59`. The clean panels show seed 497. The trail and
+escape panels use the original 467 checkpoint. These are illustrative
+replays from different development panels. The two review averages
+cannot establish a change in robustness over time. No training, held-out
+evaluation or full labelled collection was added.
+
 ### Candidate J medium practice and repeat escape — 2026-12-12
 
 [Decision 0055](decisions/0055-candidate-j-medium-promotion.md) delayed

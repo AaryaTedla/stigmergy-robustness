@@ -1,5 +1,9 @@
 # Project demonstration
 
+[December comparison viewer and instructions](comparison/README.md) · [Watch the comparison video](comparison/candidate_j_comparison.mp4)
+
+## Original review
+
 [Watch or download the captioned demo video](capstone_demo.mp4)
 
 [Read the full demo guide](DEMO_GUIDE.md)

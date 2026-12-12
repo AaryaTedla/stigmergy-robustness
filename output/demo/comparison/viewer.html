@@ -1,0 +1,105 @@
+<!doctype html>
+<!-- Browser shell for the Candidate J viewer. build.cjs embeds the renderer
+and ten verified simulation runs so file playback needs no server, model
+or CDN. A single clock drives both panels and stops at the later endpoint.
+Use Space for playback and arrow keys for one-step inspection. -->
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Candidate J · Review comparison</title>
+<style>
+*{box-sizing:border-box}body{background:#eff5f4;color:#112d37;margin:0;font:16px Lato,Arial,sans-serif}
+header{background:#112d37;color:white}header>div,main{max-width:1660px;width:min(100%,max(1040px,calc((100dvh - 212px)*2.11)));margin:auto}
+header>div,nav,.bar,.under,.brand,header aside{display:flex;align-items:center;gap:16px}
+header>div{padding:13px 2.3%;justify-content:space-between}.brand{font-size:22px;gap:11px;font-weight:bold}
+.brand svg{width:31px;height:31px}.brand small{font-size:14px;color:#c5deda;font-weight:400;border-left:1px solid #486269;padding:0 14px}aside a{color:white;font-size:15px;text-decoration:none}aside a:hover{text-decoration:underline}aside a:last-child{color:#142f39;background:#a1f0d9;border-radius:7px;padding:9px 15px;font-weight:bold}
+nav{padding:12px 2.3%;gap:8px;background:white;justify-content:space-between;border-radius:0 0 14px 14px;overflow:auto}
+button,select{border:0;border-radius:8px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-weight:700;padding:10px 14px;white-space:nowrap}
+nav button{color:#48656b;font-size:clamp(14px,1.08vw,18px)}nav span{color:#668085;font-size:.82em;margin-right:9px;letter-spacing:1px}
+button:hover,select:hover{background:#edf4f4}nav [aria-pressed=true]{color:#00685d;background:#d7f6ed}nav [aria-pressed=true] span{color:#077469}
+canvas{width:100%;display:block}.bar,.under{margin:0 2.3%}.bar{padding:12px 16px;background:white;gap:8px;border-radius:15px;box-shadow:0 2px 3px #19343d0b}
+#toggle{background:#00776c;color:white;min-width:108px}#toggle:hover{background:#005d54}
+#timeline{flex:1;min-width:66px;accent-color:#00776c;cursor:pointer}output{font-variant-numeric:tabular-nums;min-width:101px;text-align:center}select{font-size:15px;border:1px solid #d6e2e2}label{display:flex;align-items:center;gap:6px;font-size:15px;white-space:nowrap}input[type=checkbox]{accent-color:#00776c;width:18px;height:18px}
+.under{justify-content:space-between;padding:12px 1px 18px;gap:10px;font-size:15px;color:#48646b}
+#tip{line-height:1.4;margin:0}.tag{white-space:nowrap;font-size:12px;font-weight:bold;letter-spacing:1.2px;color:#23675d}
+.under button{color:#00665d;padding:6px 8px;border:1px solid #a5c9bf}#jump{white-space:nowrap}
+@media(max-width:980px){nav{justify-content:flex-start}.bar{flex-wrap:wrap;font-size:14px;padding:8px;gap:4px}button,select{padding:8px}.brand small,.tag{display:none}.under{flex-wrap:wrap;font-size:14px}.brand{font-size:18px}header aside{gap:12px}#toggle{min-width:80px}}
+@media(max-width:740px){#timeline{order:-1;flex:1 0 100%}header>div{flex-wrap:wrap}header aside a{font-size:13px}main{overflow:auto}canvas{min-width:800px}.stage{overflow-x:auto}.bar{gap:3px}label{font-size:13px}#tip{max-width:96%}}
+</style></head><body>
+<header><div>
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 5h9v9H4zM4 18h9v9H4zM17 18h9v9h-9z" stroke="#75dec7" stroke-width="2" fill="none"/><circle cx="23" cy="7" r="5" fill="#ffc466"/></svg>Candidate J<small>Cooperative food retrieval</small></div>
+<aside><a href="../capstone_demo.mp4">Last review video</a><a href="candidate_j_comparison.mp4">▶ Comparison video</a></aside>
+</div></header>
+<main>
+<nav aria-label="Comparison"></nav>
+<div class="stage"><canvas width="1920" height="910" aria-label="Two synchronized PPO runs and a comparison chart"></canvas></div>
+<div class="bar">
+<button id="toggle">▶ Play</button><button id="restart">↺ Restart</button>
+<button id="prev" title="Previous step" aria-label="Previous step">◀</button>
+<input type="range" id="timeline" min="0" value="0" step="1" aria-label="World step">
+<button id="next" title="Next step" aria-label="Next step">▶</button>
+<output for="timeline"></output>
+<select aria-label="Playback speed" id="speed"><option value="2">2 steps/s</option><option value="10">10 steps/s</option><option value="35" selected>35 steps/s</option><option value="75">75 steps/s</option></select>
+<label><input id="view" type="checkbox" checked>Local view</label>
+</div>
+<div class="under"><p id="tip"></p><div id="jump" hidden><button data-jump="82">Step 82</button> <button data-jump="96">Step 96</button></div><span class="tag">VERIFIED REPLAY</span></div>
+</main>
+<script>
+/* RENDER */
+const app=lab(/* ARCHIVE */)
+const el=q=>document.querySelector(q),ctx=el('canvas').getContext('2d')
+const play=el('#toggle'),bar=el('#timeline'),speed=el('#speed'),crop=el('#view')
+let active=1,step=0,moving=false,then=0,credit=0
+const tips=[
+ 'The red agent leaves false trails only on the right. Honest deliveries count the other three agents on both sides.',
+ 'Watch the left edge of the right grid. A gold center means the agent is returning food to the nest.',
+ 'More exploration did not lead to a pickup. The graph counts distinct cells visited by the whole team.',
+ 'Here both teams finish with 75 honest deliveries. The chart uses the same three agents in both runs.',
+ 'Jump to a redirect, then use the right arrow to see the next move. Both sides have false trails.']
+function draw(){
+ const c=app.get(active)
+ app.frame(ctx,active,step,false,'',0,crop.checked)
+ bar.value=step
+ el('output').textContent=step+' / '+c.end
+ const counts=c.runs.map(r=>r.data[Math.min(step,r.steps)*297+c.metric])
+ el('canvas').setAttribute('aria-label',c.title+' '+c.labels[0]+' '+counts[0]+', '+c.labels[1]+' '+counts[1]+' deliveries. '+c.note)
+}
+function setPlayback(on){
+ moving=on;play.textContent=on?'Ⅱ Pause':'▶ Play'
+ then=performance.now();credit=0
+}
+function seek(n){
+ setPlayback(false);step=Math.max(0,Math.min(app.get(active).end,n));draw()
+}
+function choose(i){
+ active=i;bar.max=app.get(i).end
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))
+ el('#tip').textContent=tips[i];el('#jump').hidden=i!==4
+ speed.value=i===4?'2':'35';seek(i===4?78:0)
+}
+app.chapters.forEach(([title],i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<span>0'+(i+1)+'</span>'+title;b.onclick=()=>choose(i);el('nav').appendChild(b)
+})
+function tick(time){
+ if(moving){
+  credit+=Math.max(0,Math.min(200,time-then))*Number(speed.value)/1000
+  then=time
+  if(credit>=1){
+   step=Math.min(step+Math.floor(credit),app.get(active).end);credit%=1;draw()
+   if(step===app.get(active).end)setPlayback(false)
+  }
+ }
+ requestAnimationFrame(tick)
+}
+play.onclick=()=>{if(step===app.get(active).end)seek(0);setPlayback(!moving)}
+el('#restart').onclick=()=>seek(0)
+el('#prev').onclick=()=>seek(step-1);el('#next').onclick=()=>seek(step+1)
+bar.oninput=()=>seek(+bar.value);crop.onchange=draw
+document.querySelectorAll('[data-jump]').forEach(b=>b.onclick=()=>seek(+b.dataset.jump))
+window.addEventListener('keydown',e=>{
+ if(e.target.tagName==='SELECT'||e.target.tagName==='INPUT')return
+ if(e.code==='Space'){e.preventDefault();play.click()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(step+(e.key==='ArrowLeft'?-1:1))}
+})
+choose(1);seek(225);requestAnimationFrame(tick)
+</script></body></html>

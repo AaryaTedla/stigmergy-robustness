@@ -14,6 +14,10 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+[Compare the previous review with December’s development runs](output/demo/comparison/README.md)
+in a synchronized viewer or [watch the 2 min 18 s video](output/demo/comparison/candidate_j_comparison.mp4).
+Run `python3 output/demo/comparison/serve.py` and open [the local comparison](http://127.0.0.1:8766/).
+
 The [medium practice and loop escape experiments](output/review2/candidate-j-promotion-and-escape/README.md)
 improved seed 497 from zero to 14/24 shorter-route returns but left it
 at 0/20 on distant routes. Seed 477 preserved full retrieval. A separate
