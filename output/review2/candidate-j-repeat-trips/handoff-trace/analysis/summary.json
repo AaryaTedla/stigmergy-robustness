@@ -1,0 +1,17 @@
+{
+  "decisions": 69747,
+  "pickups": 1231,
+  "deliveries": 1228,
+  "carry_steps": 15084,
+  "first_search_steps": 20176,
+  "repeat_steps": 34487,
+  "stocked_steps": 34279,
+  "repeat_attempts": 1211,
+  "saw": 1178,
+  "reached": 1176,
+  "repeats": 1176,
+  "redirects": 0,
+  "no_sighting_steps": 16902,
+  "reversals": 7677,
+  "before_sighting": 31245
+}

@@ -1,0 +1,140 @@
+{
+  "decision_sha256": "cdfbb55778c436c734dbdd6a5303b27181470da2ef7d6173855362ca4d768f4b",
+  "runner_sha256": "686fb83b56caede906142f6d6bf65583d50ec520a6f6be750c5b701d42c21bba",
+  "archive_sha256": "8587906bb260138e57a5d3bc041f2cacb32c44ede9c522dc748df910d1256035",
+  "protocol_sha256": "ecd0e5d372fd0a55a8068324f51b0380fbadc25046d4cdda4851f2181929c97c",
+  "layouts": [
+    {
+      "seed": 32000,
+      "food": [
+        [
+          5,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "distance": 10,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32001,
+      "food": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ]
+      ],
+      "distance": 10,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32002,
+      "food": [
+        [
+          3,
+          9
+        ],
+        [
+          4,
+          9
+        ]
+      ],
+      "distance": 10,
+      "orientation": "vertical"
+    },
+    {
+      "seed": 32003,
+      "food": [
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "distance": 10,
+      "orientation": "vertical"
+    },
+    {
+      "seed": 32004,
+      "food": [
+        [
+          4,
+          9
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "distance": 11,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32005,
+      "food": [
+        [
+          10,
+          3
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "distance": 11,
+      "orientation": "horizontal"
+    },
+    {
+      "seed": 32006,
+      "food": [
+        [
+          3,
+          10
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "distance": 11,
+      "orientation": "vertical"
+    },
+    {
+      "seed": 32007,
+      "food": [
+        [
+          9,
+          4
+        ],
+        [
+          10,
+          4
+        ]
+      ],
+      "distance": 11,
+      "orientation": "vertical"
+    }
+  ],
+  "actions": [
+    1013,
+    2013,
+    3013
+  ],
+  "arms": [
+    "undefended",
+    "three_move_local_escape",
+    "direct_pickup_escape"
+  ],
+  "repeat": false,
+  "training_seed": 427
+}

@@ -14,6 +14,14 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The [seed 427 replay and progress handoff](output/review2/candidate-j-repeat-trips/README.md)
+traced the repeat-trip loss to long searches without another food sighting.
+Letting PPO choose the route after an agent's first return recovered
+17.36 mean honest deliveries versus undefended PPO on 120 reused cases.
+The development screen passed, but the comparison with direct pickup
+remains uncertain. Independent confirmation and full labelled collection
+remain pending.
+
 On five fresh PPO seeds and eight unused shorter-route development
 layouts, direct pickup recovered 12.97 mean honest deliveries with a
 clean cost of 0.45. The paired interval crossed zero. It gained 0.83

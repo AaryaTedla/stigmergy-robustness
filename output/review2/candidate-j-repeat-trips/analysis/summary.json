@@ -1,0 +1,53 @@
+{
+  "undefended": {
+    "decisions": 70497,
+    "pickups": 1373,
+    "deliveries": 1372,
+    "carry_steps": 16672,
+    "first_search_steps": 19433,
+    "repeat_steps": 34392,
+    "stocked_steps": 34174,
+    "repeat_attempts": 1352,
+    "saw": 1325,
+    "reached": 1322,
+    "repeats": 1317,
+    "redirects": 0,
+    "no_sighting_steps": 10474,
+    "reversals": 7298,
+    "before_sighting": 27472
+  },
+  "three_move_local_escape": {
+    "decisions": 74823,
+    "pickups": 817,
+    "deliveries": 812,
+    "carry_steps": 9855,
+    "first_search_steps": 20213,
+    "repeat_steps": 44755,
+    "stocked_steps": 44678,
+    "repeat_attempts": 801,
+    "saw": 769,
+    "reached": 766,
+    "repeats": 762,
+    "redirects": 3933,
+    "no_sighting_steps": 26623,
+    "reversals": 12025,
+    "before_sighting": 39003
+  },
+  "direct_pickup_escape": {
+    "decisions": 74697,
+    "pickups": 804,
+    "deliveries": 802,
+    "carry_steps": 9723,
+    "first_search_steps": 20208,
+    "repeat_steps": 44766,
+    "stocked_steps": 44695,
+    "repeat_attempts": 791,
+    "saw": 749,
+    "reached": 749,
+    "repeats": 749,
+    "redirects": 4090,
+    "no_sighting_steps": 31639,
+    "reversals": 12305,
+    "before_sighting": 43625
+  }
+}

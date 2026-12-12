@@ -92,6 +92,23 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J repeat searches and progress handoff — 2026-12-12
+
+[Decision 0050](decisions/0050-candidate-j-repeat-trip-replay.md) reproduced
+216 seed-427 episodes. Direct pickup collected food on all 749 repeat
+searches with a sighting. Searches without one consumed 31,639 stocked
+decisions versus 10,474 under PPO.
+[Decision 0051](decisions/0051-candidate-j-progress-handoff.md) left route
+choice to PPO after each agent's first delivery while retaining direct
+pickup. The 120 reused development families yielded +17.36 honest deliveries
+versus PPO [1.82, 32.86], four positive seeds and −0.025 mean clean cost.
+The gain over direct pickup was +4.39 [−3.17, 15.39]. Seed 427 gained
+427 repeat pickups versus direct pickup but still lost six deliveries per
+case versus PPO. Case 32005/1013 fell from 100 to 3. All 252 tests passed.
+Freeze the rule for independent confirmation. Full labelled collection
+and final evaluation remain pending.
+[Report, movement logs and commands](../output/review2/candidate-j-repeat-trips/README.md)
+
 ### Candidate J independent direct-pickup confirmation — 2026-12-09
 
 [Decision 0049](decisions/0049-candidate-j-direct-pickup-confirmation.md)

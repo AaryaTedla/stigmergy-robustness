@@ -4,6 +4,17 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J repeat searches and progress handoff — 2026-12-12
+
+- Verified 216 archived seed-427 episodes and recorded movement logs,
+  repeat searches and first changed decisions under Decision 0050.
+- Scored 360 handoff episodes under Decision 0051 and verified all 24
+  perturbed seed-427 handoff traces. Mean honest recovery was +17.36
+  versus PPO with −0.025 clean cost on the reused development panel.
+  Added recovery versus direct pickup remains uncertain.
+- Verified 42 independently repeated episode rows and 252 tests.
+  [Evidence and limitations](output/review2/candidate-j-repeat-trips/README.md)
+
 ### Candidate J independent direct-pickup confirmation — 2026-12-09
 
 - Froze direct pickup and compared it with the three-move escape and
