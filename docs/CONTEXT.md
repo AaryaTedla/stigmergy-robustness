@@ -92,6 +92,21 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J independent progress handoff confirmation — 2026-12-12
+
+[Decision 0052](decisions/0052-candidate-j-progress-confirmation.md)
+tested the frozen handoff on five new full-input PPO policies and eight
+unused shorter development layouts. On 120 matched families, recovery
+versus PPO averaged +1.83 [−3.94, +8.57] with two positive seed means
+and +0.08 clean cost. Added recovery versus direct pickup was +0.74
+[−0.76, +4.03]. Neither rule cleared the recovery gate. Undefended
+mean loss was 36.59 with 77 cases harmed, but seed 497 had no clean
+deliveries and negative mean loss. Audit that seed's clean checkpoints
+and repeat retrieval in seeds 467 and 477 before changing the rules.
+All 1,080 episode keys and 45 repeated records verified. The full
+labelled dataset and final evaluation remain pending.
+[Records and reproduction](../output/review2/candidate-j-progress-confirmation/README.md)
+
 ### Candidate J repeat searches and progress handoff — 2026-12-12
 
 [Decision 0050](decisions/0050-candidate-j-repeat-trip-replay.md) reproduced

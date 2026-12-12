@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The [progress handoff confirmation](output/review2/candidate-j-progress-confirmation/README.md)
+found +1.83 honest deliveries versus PPO on 120 new development cases
+(95% interval −3.94 to +8.57). Only two of five policies improved.
+Mean clean cost was 0.08. Seed 497 returned no food in clean evaluation.
+The recovery gain did not replicate. Full labelled collection remains pending.
+
 The [seed 427 replay and progress handoff](output/review2/candidate-j-repeat-trips/README.md)
 traced the repeat-trip loss to long searches without another food sighting.
 Letting PPO choose the route after an agent's first return recovered

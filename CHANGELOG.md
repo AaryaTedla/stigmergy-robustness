@@ -4,6 +4,16 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J independent progress handoff confirmation — 2026-12-12
+
+- Trained five fresh mixed-curriculum policies under Decision 0052.
+  Verified 20 checkpoint roundtrips, 1,080 matched episode records
+  and 45 repeated records across the frozen controllers. All 255 tests passed.
+- The handoff gained 1.83 deliveries versus PPO with 0.08 clean cost.
+  Recovery remained uncertain against both references. Recorded the
+  seed 497 clean failure and the largest repeat-trip losses.
+  [Results and limitations](output/review2/candidate-j-progress-confirmation/README.md)
+
 ### Candidate J repeat searches and progress handoff — 2026-12-12
 
 - Verified 216 archived seed-427 episodes and recorded movement logs,

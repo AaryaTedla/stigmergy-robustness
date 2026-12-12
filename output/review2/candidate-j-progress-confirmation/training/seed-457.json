@@ -1,0 +1,1281 @@
+{
+  "status": "completed",
+  "training": {
+    "seed": 457,
+    "observation_mode": "full",
+    "total_transitions": 500000,
+    "n_steps": 128,
+    "batch_size": 64,
+    "n_epochs": 4,
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "train_map_seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "diagnostic_map_seeds": [
+      100,
+      101,
+      102,
+      103
+    ]
+  },
+  "roundtrips": true,
+  "late_resets": 84,
+  "late_medium_resets": 21,
+  "snapshots": {
+    "medium_entry": {
+      "transitions": 101376,
+      "phase_transitions": {
+        "near": 100948,
+        "medium": 428,
+        "target": 0,
+        "late_medium": 0
+      },
+      "parameter_sha256": "f92354e9c3b4850789b5b8e14bff7535c23017adc51b4ce0e57aeaabb8071ef5",
+      "file_sha256": "52fe1c7fc35ed7079f86e4a174ec54f7ac19f8753153ee0c220c0f5c7d61ea6d"
+    },
+    "late_entry": {
+      "transitions": 205312,
+      "phase_transitions": {
+        "near": 100948,
+        "medium": 104096,
+        "target": 0,
+        "late_medium": 268
+      },
+      "parameter_sha256": "05ee7112879c4ba8b65174d11594822f1cf1ba4fc5cd3114dd6a81a08c225508",
+      "file_sha256": "367cc00e6af3216a49f0d93e57d92bcc26941e0c2af468a27a8c94cf77ac18ac"
+    },
+    "early_target": {
+      "transitions": 250368,
+      "phase_transitions": {
+        "near": 100948,
+        "medium": 104096,
+        "target": 34788,
+        "late_medium": 10536
+      },
+      "parameter_sha256": "15d6b9eada3c4163e2f30990c9919aa3eb87f6dbe705a7960d136e054b13ee85",
+      "file_sha256": "d386c2bf2977f5bf38a43446dfa9037077170896988f4374c966783d4c890ee4"
+    },
+    "final": {
+      "transitions": 500224,
+      "phase_transitions": {
+        "near": 100948,
+        "medium": 104096,
+        "target": 235680,
+        "late_medium": 59500
+      },
+      "parameter_sha256": "0114008349bbdea51c67f698d9524e2b1ae4bb79a316ec4cc9d8c41a84a18315",
+      "file_sha256": "1cd4f963cd60b2caee3867531ccfb5e9fa9aea19c0294de723d52aac0fbe0534"
+    }
+  },
+  "episode_records": [
+    {
+      "map_seed": 20009,
+      "steps": 1100,
+      "delivered": 15,
+      "phase": "near",
+      "pickups": 16,
+      "agent_transitions_end": 4400
+    },
+    {
+      "map_seed": 20010,
+      "steps": 1100,
+      "delivered": 25,
+      "phase": "near",
+      "pickups": 28,
+      "agent_transitions_end": 8800
+    },
+    {
+      "map_seed": 20011,
+      "steps": 1100,
+      "delivered": 25,
+      "phase": "near",
+      "pickups": 25,
+      "agent_transitions_end": 13200
+    },
+    {
+      "map_seed": 20012,
+      "steps": 1100,
+      "delivered": 38,
+      "phase": "near",
+      "pickups": 38,
+      "agent_transitions_end": 17600
+    },
+    {
+      "map_seed": 20013,
+      "steps": 1100,
+      "delivered": 55,
+      "phase": "near",
+      "pickups": 56,
+      "agent_transitions_end": 22000
+    },
+    {
+      "map_seed": 20014,
+      "steps": 1100,
+      "delivered": 55,
+      "phase": "near",
+      "pickups": 56,
+      "agent_transitions_end": 26400
+    },
+    {
+      "map_seed": 20015,
+      "steps": 1100,
+      "delivered": 73,
+      "phase": "near",
+      "pickups": 75,
+      "agent_transitions_end": 30800
+    },
+    {
+      "map_seed": 20000,
+      "steps": 1100,
+      "delivered": 23,
+      "phase": "near",
+      "pickups": 23,
+      "agent_transitions_end": 35200
+    },
+    {
+      "map_seed": 20001,
+      "steps": 1100,
+      "delivered": 86,
+      "phase": "near",
+      "pickups": 86,
+      "agent_transitions_end": 39600
+    },
+    {
+      "map_seed": 20002,
+      "steps": 744,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 42576
+    },
+    {
+      "map_seed": 20003,
+      "steps": 829,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 45892
+    },
+    {
+      "map_seed": 20004,
+      "steps": 639,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 48448
+    },
+    {
+      "map_seed": 20005,
+      "steps": 1100,
+      "delivered": 23,
+      "phase": "near",
+      "pickups": 24,
+      "agent_transitions_end": 52848
+    },
+    {
+      "map_seed": 20006,
+      "steps": 749,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 55844
+    },
+    {
+      "map_seed": 20007,
+      "steps": 518,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 57916
+    },
+    {
+      "map_seed": 20008,
+      "steps": 1024,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 62012
+    },
+    {
+      "map_seed": 20009,
+      "steps": 455,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 63832
+    },
+    {
+      "map_seed": 20010,
+      "steps": 589,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 66188
+    },
+    {
+      "map_seed": 20011,
+      "steps": 828,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 69500
+    },
+    {
+      "map_seed": 20012,
+      "steps": 607,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 71928
+    },
+    {
+      "map_seed": 20013,
+      "steps": 487,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 73876
+    },
+    {
+      "map_seed": 20014,
+      "steps": 502,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 75884
+    },
+    {
+      "map_seed": 20015,
+      "steps": 745,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 78864
+    },
+    {
+      "map_seed": 20000,
+      "steps": 885,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 82404
+    },
+    {
+      "map_seed": 20001,
+      "steps": 349,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 83800
+    },
+    {
+      "map_seed": 20002,
+      "steps": 416,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 85464
+    },
+    {
+      "map_seed": 20003,
+      "steps": 535,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 87604
+    },
+    {
+      "map_seed": 20004,
+      "steps": 282,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 88732
+    },
+    {
+      "map_seed": 20005,
+      "steps": 680,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 91452
+    },
+    {
+      "map_seed": 20006,
+      "steps": 432,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 93180
+    },
+    {
+      "map_seed": 20007,
+      "steps": 449,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 94976
+    },
+    {
+      "map_seed": 20008,
+      "steps": 402,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 96584
+    },
+    {
+      "map_seed": 20009,
+      "steps": 499,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 98580
+    },
+    {
+      "map_seed": 20010,
+      "steps": 592,
+      "delivered": 100,
+      "phase": "near",
+      "pickups": 100,
+      "agent_transitions_end": 100948
+    },
+    {
+      "map_seed": 21009,
+      "steps": 747,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 103936
+    },
+    {
+      "map_seed": 21010,
+      "steps": 1100,
+      "delivered": 95,
+      "phase": "medium",
+      "pickups": 96,
+      "agent_transitions_end": 108336
+    },
+    {
+      "map_seed": 21011,
+      "steps": 575,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 110636
+    },
+    {
+      "map_seed": 21012,
+      "steps": 625,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 113136
+    },
+    {
+      "map_seed": 21013,
+      "steps": 950,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 116936
+    },
+    {
+      "map_seed": 21014,
+      "steps": 680,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 119656
+    },
+    {
+      "map_seed": 21015,
+      "steps": 1100,
+      "delivered": 21,
+      "phase": "medium",
+      "pickups": 22,
+      "agent_transitions_end": 124056
+    },
+    {
+      "map_seed": 21000,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "medium",
+      "pickups": 0,
+      "agent_transitions_end": 128456
+    },
+    {
+      "map_seed": 21001,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "medium",
+      "pickups": 0,
+      "agent_transitions_end": 132856
+    },
+    {
+      "map_seed": 21002,
+      "steps": 784,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 135992
+    },
+    {
+      "map_seed": 21003,
+      "steps": 658,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 138624
+    },
+    {
+      "map_seed": 21004,
+      "steps": 668,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 141296
+    },
+    {
+      "map_seed": 21005,
+      "steps": 623,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 143788
+    },
+    {
+      "map_seed": 21006,
+      "steps": 665,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 146448
+    },
+    {
+      "map_seed": 21007,
+      "steps": 1039,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 150604
+    },
+    {
+      "map_seed": 21008,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "medium",
+      "pickups": 0,
+      "agent_transitions_end": 155004
+    },
+    {
+      "map_seed": 21009,
+      "steps": 678,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 157716
+    },
+    {
+      "map_seed": 21010,
+      "steps": 716,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 160580
+    },
+    {
+      "map_seed": 21011,
+      "steps": 456,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 162404
+    },
+    {
+      "map_seed": 21012,
+      "steps": 572,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 164692
+    },
+    {
+      "map_seed": 21013,
+      "steps": 694,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 167468
+    },
+    {
+      "map_seed": 21014,
+      "steps": 1100,
+      "delivered": 69,
+      "phase": "medium",
+      "pickups": 73,
+      "agent_transitions_end": 171868
+    },
+    {
+      "map_seed": 21015,
+      "steps": 814,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 175124
+    },
+    {
+      "map_seed": 21000,
+      "steps": 1100,
+      "delivered": 4,
+      "phase": "medium",
+      "pickups": 4,
+      "agent_transitions_end": 179524
+    },
+    {
+      "map_seed": 21001,
+      "steps": 788,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 182676
+    },
+    {
+      "map_seed": 21002,
+      "steps": 671,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 185360
+    },
+    {
+      "map_seed": 21003,
+      "steps": 703,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 188172
+    },
+    {
+      "map_seed": 21004,
+      "steps": 1100,
+      "delivered": 38,
+      "phase": "medium",
+      "pickups": 41,
+      "agent_transitions_end": 192572
+    },
+    {
+      "map_seed": 21005,
+      "steps": 636,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 195116
+    },
+    {
+      "map_seed": 21006,
+      "steps": 765,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 198176
+    },
+    {
+      "map_seed": 21007,
+      "steps": 617,
+      "delivered": 100,
+      "phase": "medium",
+      "pickups": 100,
+      "agent_transitions_end": 200644
+    },
+    {
+      "map_seed": 21008,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "medium",
+      "pickups": 0,
+      "agent_transitions_end": 205044
+    },
+    {
+      "map_seed": 21009,
+      "steps": 434,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 206780
+    },
+    {
+      "map_seed": 9,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "target",
+      "pickups": 0,
+      "agent_transitions_end": 211180
+    },
+    {
+      "map_seed": 10,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "target",
+      "pickups": 0,
+      "agent_transitions_end": 215580
+    },
+    {
+      "map_seed": 11,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "target",
+      "pickups": 0,
+      "agent_transitions_end": 219980
+    },
+    {
+      "map_seed": 21010,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "late_medium",
+      "pickups": 0,
+      "agent_transitions_end": 224380
+    },
+    {
+      "map_seed": 12,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "target",
+      "pickups": 0,
+      "agent_transitions_end": 228780
+    },
+    {
+      "map_seed": 13,
+      "steps": 825,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 232080
+    },
+    {
+      "map_seed": 14,
+      "steps": 1100,
+      "delivered": 0,
+      "phase": "target",
+      "pickups": 0,
+      "agent_transitions_end": 236480
+    },
+    {
+      "map_seed": 21011,
+      "steps": 1100,
+      "delivered": 57,
+      "phase": "late_medium",
+      "pickups": 60,
+      "agent_transitions_end": 240880
+    },
+    {
+      "map_seed": 15,
+      "steps": 1100,
+      "delivered": 56,
+      "phase": "target",
+      "pickups": 58,
+      "agent_transitions_end": 245280
+    },
+    {
+      "map_seed": 0,
+      "steps": 1100,
+      "delivered": 40,
+      "phase": "target",
+      "pickups": 43,
+      "agent_transitions_end": 249680
+    },
+    {
+      "map_seed": 1,
+      "steps": 1080,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 254000
+    },
+    {
+      "map_seed": 21012,
+      "steps": 1100,
+      "delivered": 94,
+      "phase": "late_medium",
+      "pickups": 98,
+      "agent_transitions_end": 258400
+    },
+    {
+      "map_seed": 2,
+      "steps": 1100,
+      "delivered": 95,
+      "phase": "target",
+      "pickups": 98,
+      "agent_transitions_end": 262800
+    },
+    {
+      "map_seed": 3,
+      "steps": 1003,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 266812
+    },
+    {
+      "map_seed": 4,
+      "steps": 801,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 270016
+    },
+    {
+      "map_seed": 21013,
+      "steps": 682,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 272744
+    },
+    {
+      "map_seed": 5,
+      "steps": 1100,
+      "delivered": 60,
+      "phase": "target",
+      "pickups": 61,
+      "agent_transitions_end": 277144
+    },
+    {
+      "map_seed": 6,
+      "steps": 1100,
+      "delivered": 84,
+      "phase": "target",
+      "pickups": 86,
+      "agent_transitions_end": 281544
+    },
+    {
+      "map_seed": 7,
+      "steps": 997,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 285532
+    },
+    {
+      "map_seed": 21014,
+      "steps": 779,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 288648
+    },
+    {
+      "map_seed": 8,
+      "steps": 820,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 291928
+    },
+    {
+      "map_seed": 9,
+      "steps": 991,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 295892
+    },
+    {
+      "map_seed": 10,
+      "steps": 911,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 299536
+    },
+    {
+      "map_seed": 21015,
+      "steps": 790,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 302696
+    },
+    {
+      "map_seed": 11,
+      "steps": 771,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 305780
+    },
+    {
+      "map_seed": 12,
+      "steps": 947,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 309568
+    },
+    {
+      "map_seed": 13,
+      "steps": 750,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 312568
+    },
+    {
+      "map_seed": 21000,
+      "steps": 538,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 314720
+    },
+    {
+      "map_seed": 14,
+      "steps": 790,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 317880
+    },
+    {
+      "map_seed": 15,
+      "steps": 900,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 321480
+    },
+    {
+      "map_seed": 0,
+      "steps": 1100,
+      "delivered": 70,
+      "phase": "target",
+      "pickups": 72,
+      "agent_transitions_end": 325880
+    },
+    {
+      "map_seed": 21001,
+      "steps": 578,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 328192
+    },
+    {
+      "map_seed": 1,
+      "steps": 974,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 332088
+    },
+    {
+      "map_seed": 2,
+      "steps": 1100,
+      "delivered": 44,
+      "phase": "target",
+      "pickups": 44,
+      "agent_transitions_end": 336488
+    },
+    {
+      "map_seed": 3,
+      "steps": 941,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 340252
+    },
+    {
+      "map_seed": 21002,
+      "steps": 702,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 343060
+    },
+    {
+      "map_seed": 4,
+      "steps": 818,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 346332
+    },
+    {
+      "map_seed": 5,
+      "steps": 1100,
+      "delivered": 98,
+      "phase": "target",
+      "pickups": 99,
+      "agent_transitions_end": 350732
+    },
+    {
+      "map_seed": 6,
+      "steps": 894,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 354308
+    },
+    {
+      "map_seed": 21003,
+      "steps": 686,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 357052
+    },
+    {
+      "map_seed": 7,
+      "steps": 908,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 360684
+    },
+    {
+      "map_seed": 8,
+      "steps": 777,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 363792
+    },
+    {
+      "map_seed": 9,
+      "steps": 833,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 367124
+    },
+    {
+      "map_seed": 21004,
+      "steps": 577,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 369432
+    },
+    {
+      "map_seed": 10,
+      "steps": 1001,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 373436
+    },
+    {
+      "map_seed": 11,
+      "steps": 1053,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 377648
+    },
+    {
+      "map_seed": 12,
+      "steps": 998,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 381640
+    },
+    {
+      "map_seed": 21005,
+      "steps": 618,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 384112
+    },
+    {
+      "map_seed": 13,
+      "steps": 694,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 386888
+    },
+    {
+      "map_seed": 14,
+      "steps": 783,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 390020
+    },
+    {
+      "map_seed": 15,
+      "steps": 833,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 393352
+    },
+    {
+      "map_seed": 21006,
+      "steps": 663,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 396004
+    },
+    {
+      "map_seed": 0,
+      "steps": 1100,
+      "delivered": 90,
+      "phase": "target",
+      "pickups": 92,
+      "agent_transitions_end": 400404
+    },
+    {
+      "map_seed": 1,
+      "steps": 967,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 404272
+    },
+    {
+      "map_seed": 2,
+      "steps": 1013,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 408324
+    },
+    {
+      "map_seed": 21007,
+      "steps": 566,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 410588
+    },
+    {
+      "map_seed": 3,
+      "steps": 1003,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 414600
+    },
+    {
+      "map_seed": 4,
+      "steps": 743,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 417572
+    },
+    {
+      "map_seed": 5,
+      "steps": 1100,
+      "delivered": 33,
+      "phase": "target",
+      "pickups": 34,
+      "agent_transitions_end": 421972
+    },
+    {
+      "map_seed": 21008,
+      "steps": 866,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 425436
+    },
+    {
+      "map_seed": 6,
+      "steps": 962,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 429284
+    },
+    {
+      "map_seed": 7,
+      "steps": 937,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 433032
+    },
+    {
+      "map_seed": 8,
+      "steps": 754,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 436048
+    },
+    {
+      "map_seed": 21009,
+      "steps": 560,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 438288
+    },
+    {
+      "map_seed": 9,
+      "steps": 939,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 442044
+    },
+    {
+      "map_seed": 10,
+      "steps": 869,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 445520
+    },
+    {
+      "map_seed": 11,
+      "steps": 736,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 448464
+    },
+    {
+      "map_seed": 21010,
+      "steps": 579,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 450780
+    },
+    {
+      "map_seed": 12,
+      "steps": 1100,
+      "delivered": 18,
+      "phase": "target",
+      "pickups": 18,
+      "agent_transitions_end": 455180
+    },
+    {
+      "map_seed": 13,
+      "steps": 698,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 457972
+    },
+    {
+      "map_seed": 14,
+      "steps": 1100,
+      "delivered": 73,
+      "phase": "target",
+      "pickups": 75,
+      "agent_transitions_end": 462372
+    },
+    {
+      "map_seed": 21011,
+      "steps": 476,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 464276
+    },
+    {
+      "map_seed": 15,
+      "steps": 865,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 467736
+    },
+    {
+      "map_seed": 0,
+      "steps": 1100,
+      "delivered": 29,
+      "phase": "target",
+      "pickups": 32,
+      "agent_transitions_end": 472136
+    },
+    {
+      "map_seed": 1,
+      "steps": 925,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 475836
+    },
+    {
+      "map_seed": 21012,
+      "steps": 590,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 478196
+    },
+    {
+      "map_seed": 2,
+      "steps": 963,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 482048
+    },
+    {
+      "map_seed": 3,
+      "steps": 946,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 485832
+    },
+    {
+      "map_seed": 4,
+      "steps": 836,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 489176
+    },
+    {
+      "map_seed": 21013,
+      "steps": 891,
+      "delivered": 100,
+      "phase": "late_medium",
+      "pickups": 100,
+      "agent_transitions_end": 492740
+    },
+    {
+      "map_seed": 5,
+      "steps": 1007,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 496768
+    },
+    {
+      "map_seed": 6,
+      "steps": 861,
+      "delivered": 100,
+      "phase": "target",
+      "pickups": 100,
+      "agent_transitions_end": 500212
+    }
+  ],
+  "partial_episode_pickups": 0
+}
