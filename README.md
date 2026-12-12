@@ -14,6 +14,12 @@ The project asks whether a lightweight defense based only on an agent's local ph
 
 ## Current status
 
+The [checkpoint and repeat-search audit](output/review2/candidate-j-search-audit/README.md)
+found that final seed 497 waited on 95.9% of clean decisions and never
+saw food. On the 48 selected cases for 467 and 477, two prolonged loops
+accounted for most lost repeat pickups. The audit leaves the five-policy
+decision unchanged. Full labelled collection remains pending.
+
 The [progress handoff confirmation](output/review2/candidate-j-progress-confirmation/README.md)
 found +1.83 honest deliveries versus PPO on 120 new development cases
 (95% interval −3.94 to +8.57). Only two of five policies improved.

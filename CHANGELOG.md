@@ -4,6 +4,17 @@ This file records verified project changes. Planned work belongs in `docs/CONTEX
 
 ## Unreleased
 
+### Candidate J clean search and repeat trips — 2026-12-12
+
+- Replayed four clean checkpoints each for seeds 497 and 477 and all
+  48 matched development families for 467 and 477. Recorded 600 distinct
+  rollouts, 456 exact archived matches and 25 matching independent repeats.
+- Documented seed 497's clean waiting behavior and the 87 lost repeat
+  pickups across the selected perturbed pairs. Checked local stalls on
+  clean and perturbed paths without changing policies or collecting labels.
+  [Audit and reproduction](output/review2/candidate-j-search-audit/README.md).
+  The pinned CPU suite passed all 260 tests.
+
 ### Candidate J independent progress handoff confirmation — 2026-12-12
 
 - Trained five fresh mixed-curriculum policies under Decision 0052.

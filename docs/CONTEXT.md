@@ -92,6 +92,25 @@ These are agreed implementation requirements, not proof that code already exists
 
 ## Current verified repository state
 
+### Candidate J clean search and repeat trips — 2026-12-12
+
+[Decision 0053](decisions/0053-candidate-j-search-audit.md) reproduced
+456 archived final episodes and added 144 clean snapshot diagnostics.
+In the [audit](../output/review2/candidate-j-search-audit/README.md),
+497 delivered in 0, 8, 12 and 0 of 24 cases at successive snapshots.
+The final policy chose to wait on 101,313 of 105,600 decisions. No
+agent saw stock. The training cause remains unresolved.
+
+Across the 48 perturbed 467/477 pairs the handoff gained four first
+pickups, lost 87 repeat pickups and left one extra unfinished carry
+versus PPO. Two cases lost 143 honest deliveries combined. The other
+46 gained 59. The [exploratory local check](decisions/0054-candidate-j-local-stall-counts.md)
+found 27 prolonged reversal searches after delivery in 20 handoff
+cases with no subsequent pickup. Earlier clean snapshots also show
+productive reversals. No rules changed. Test clean curriculum stability
+and a bounded repeat-search intervention separately before reconsidering
+collection. Reserved evaluation and full labelled collection remain pending.
+
 ### Candidate J independent progress handoff confirmation — 2026-12-12
 
 [Decision 0052](decisions/0052-candidate-j-progress-confirmation.md)
